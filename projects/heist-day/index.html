@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heist Day — Mateo Scarpetta</title>
+  <link rel="canonical" href="https://leikyz.github.io/projects/heist-day/" />
+  <meta name="description" content="Shooter 2v2 multijoueur sous Unreal Engine 5, avec un matchmaker Go qui lance un serveur dédié pour chaque partie.">
+  <link rel="stylesheet" href="/style/style.css?v=20261211" />
+  <link rel="stylesheet" href="/style/theme.css?v=20261224" />
+  <link rel="stylesheet" href="/style/header-c.css?v=20261211" />
+  <link rel="stylesheet" href="/style/project.css?v=20261214" />
+  <script>
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fx-on');
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#08090b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mateo Scarpetta" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Heist Day — Mateo Scarpetta" />
+  <meta property="og:description" content="Shooter 2v2 multijoueur sous Unreal Engine 5, avec un matchmaker Go qui lance un serveur dédié pour chaque partie." />
+  <meta property="og:url" content="https://leikyz.github.io/projects/heist-day/" />
+  <meta property="og:image" content="https://leikyz.github.io/assets/images/og/heist-day.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body class="pj-page">
+  <header class="hdr-c">
+    <div class="container">
+      <a href="/about" class="nav-logo">
+        <i class="logo-diamond"></i>MS<b>//</b><span class="logo-cmt">SCARPETTA</span>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="main-nav">
+        <a href="/about"><span class="nav-num">01</span><span data-lang-fr="Profil" data-lang-en="Profile">Profil</span></a>
+        <a href="/projects" class="active"><span class="nav-num">02</span><span data-lang-fr="Projets" data-lang-en="Projects">Projets</span></a>
+        <a href="/stack"><span class="nav-num">03</span><span data-lang-fr="Stack" data-lang-en="Stack">Stack</span></a>
+        <a href="/experience"><span class="nav-num">04</span><span data-lang-fr="Parcours" data-lang-en="Experience">Parcours</span></a>
+        <a href="/contact"><span class="nav-num">05</span><span data-lang-fr="Contact" data-lang-en="Contact">Contact</span></a>
+        <div class="mobile-only-container"></div>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-toggle" aria-label="Switch language" role="button">
+          <span class="lang-option">EN</span>
+          <span class="lang-option">FR</span>
+          <span class="lang-slider"></span>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com/leikyz" target="_blank" title="GitHub">
+            <img src="/assets/images/icon/github.png" alt="GitHub Icon">
+          </a>
+          <a href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" title="LinkedIn">
+            <img src="/assets/images/icon/linkedin.png" alt="LinkedIn Icon">
+          </a>
+          <a href="/assets/CV%20FR.pdf" target="_blank" title="CV" class="cv-link" data-cv-fr="/assets/CV%20FR.pdf" data-cv-en="/assets/CV%20EN.pdf">
+            <img src="/assets/images/icon/cv.png" alt="CV Icon" class="cv-icon-img">
+          </a>
+          <a href="mailto:leikyz17@outlook.com" title="Email">
+            <img src="/assets/images/icon/email.png" alt="Mail Icon">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pj-main">
+    <div class="pj-wrap">
+      <a class="pj-back" href="/projects" data-lang-fr="← Tous les projets" data-lang-en="← All projects">← Tous les projets</a>
+
+      <!-- ===== Hero ===== -->
+      <section class="pj-hero">
+        <div class="pj-hero-text">
+        <span class="hud-lbl pj-kicker"><b>2026</b> · <span data-lang-fr="projet d'équipe · lead du projet" data-lang-en="team project · project lead">projet d'équipe · lead du projet</span></span>
+        <h1 class="pj-title">Heist<span class="o">Day</span></h1>
+        <p class="pj-lead"
+           data-lang-fr="Un shooter &lt;b&gt;2v2 en ligne&lt;/b&gt; dans un musée parisien : les voleurs pillent, la sécurité défend, puis les rôles s'inversent. Sous &lt;b&gt;Unreal Engine 5&lt;/b&gt;, avec un &lt;b&gt;matchmaker Go&lt;/b&gt; qui lance un serveur dédié pour chaque partie."
+           data-lang-en="An &lt;b&gt;online 2v2&lt;/b&gt; shooter in a Paris museum: thieves loot, security defends, then roles swap. Built in &lt;b&gt;Unreal Engine 5&lt;/b&gt;, with a &lt;b&gt;Go matchmaker&lt;/b&gt; that spins up a dedicated server for every match.">Un shooter <b>2v2 en ligne</b> dans un musée parisien : les voleurs pillent, la sécurité défend, puis les rôles s'inversent. Sous <b>Unreal Engine 5</b>, avec un <b>matchmaker Go</b> qui lance un serveur dédié pour chaque partie.</p>
+        <div class="pj-hero-row">
+          <dl class="feat-stats">
+            <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd>6</dd></div>
+            <div><dt data-lang-fr="Durée" data-lang-en="Length">Durée</dt><dd data-lang-fr="2,5 mois" data-lang-en="2.5 months">2,5 mois</dd></div>
+            <div><dt data-lang-fr="Moteur" data-lang-en="Engine">Moteur</dt><dd>UE5</dd></div>
+            <div><dt data-lang-fr="Serveur" data-lang-en="Server">Serveur</dt><dd data-lang-fr="Dédié" data-lang-en="Dedicated">Dédié</dd></div>
+          </dl>
+          <div class="pj-ctas">
+            <a class="hero-btn primary cut" href="#videos"><span data-lang-fr="Voir les vidéos" data-lang-en="Watch the videos">Voir les vidéos</span> <kbd>▶</kbd></a>
+            <a class="hero-btn cut ghost" href="https://github.com/leikyz/heist-day/releases/download/v1.0.0/HeistDay.zip" target="_blank" rel="noopener"><span data-lang-fr="Télécharger" data-lang-en="Download">Télécharger</span> <kbd>↓</kbd></a>
+          </div>
+        </div>
+        </div>
+
+        <figure class="pj-cover cut pj-cover-video">
+          <button type="button" class="yt" data-yt="hM6zAoYe4s0" aria-label="Heist Day · trailer"><img src="https://i.ytimg.com/vi/hM6zAoYe4s0/maxresdefault.jpg" alt="" decoding="async" /><span class="yt-play"></span></button>
+        </figure>
+      </section>
+    </div>
+
+    <!-- ===== Sticky sub-nav ===== -->
+    <div class="pj-subnav" role="navigation" aria-label="Sections">
+      <div class="pj-wrap">
+        <a href="#architecture"><span>Architecture</span></a>
+        <a href="#game"><i>01</i><span data-lang-fr="Jeu UE5" data-lang-en="UE5 Game">Jeu UE5</span></a>
+        <a href="#matchmaker"><i>02</i><span data-lang-fr="Matchmaker Go" data-lang-en="Go Matchmaker">Matchmaker Go</span></a>
+        <a href="#videos"><span data-lang-fr="Vidéos" data-lang-en="Videos">Vidéos</span></a>
+      </div>
+    </div>
+
+    <div class="pj-wrap">
+      <!-- ===== Architecture ===== -->
+      <section id="architecture" class="pj-sec">
+        <div class="pj-sec-head pj-rv">
+          <span class="hud-lbl">Architecture</span>
+          <h2 data-lang-fr="Comment ça s'assemble" data-lang-en="How it fits together">Comment ça s'assemble</h2>
+        </div>
+        <p class="pj-intro pj-rv"
+           data-lang-fr="Le jeu demande une partie au matchmaker. Il forme les équipes et lance un serveur Unreal dédié, puis les joueurs s'y connectent directement."
+           data-lang-en="The game asks the matchmaker for a match. It builds the teams and launches a dedicated Unreal server, then players connect to it directly.">Le jeu demande une partie au matchmaker. Il forme les équipes et lance un serveur Unreal dédié, puis les joueurs s'y connectent directement.</p>
+
+        <div class="pj-arch pj-rv">
+          <a class="pj-node" href="#game" style="--i:0">
+            <span class="n">01</span><span class="lang">UE5 · C++</span>
+            <b>Client</b>
+            <small data-lang-fr="Le jeu" data-lang-en="The game">Le jeu</small>
+          </a>
+          <div class="pj-link" style="--i:1">
+            <span class="proto">HTTP · JSON</span>
+            <span class="line"></span>
+            <span class="why" data-lang-fr="matchmaking" data-lang-en="matchmaking">matchmaking</span>
+          </div>
+          <a class="pj-node" href="#matchmaker" style="--i:2">
+            <span class="n">02</span><span class="lang">Go</span>
+            <b>Matchmaker</b>
+            <small data-lang-fr="Les équipes" data-lang-en="The teams">Les équipes</small>
+          </a>
+          <div class="pj-link" style="--i:3">
+            <span class="proto">PROCESS</span>
+            <span class="line"></span>
+            <span class="why" data-lang-fr="lance le serveur" data-lang-en="launches the server">lance le serveur</span>
+          </div>
+          <a class="pj-node core" href="#game" style="--i:4">
+            <span class="n">01</span><span class="lang">UE5 · C++</span>
+            <b data-lang-fr="Serveur" data-lang-en="Server">Serveur</b>
+            <small data-lang-fr="La partie" data-lang-en="The match">La partie</small>
+          </a>
+          <div class="pj-direct" style="--i:5">
+            <i></i>
+            <span data-lang-fr="Réplication UE &lt;em&gt;· en direct pendant la partie&lt;/em&gt;" data-lang-en="UE replication &lt;em&gt;· live during the match&lt;/em&gt;">Réplication UE <em>· en direct pendant la partie</em></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 01 Game ===== -->
+      <section id="game" class="pj-sec">
+        <div class="pj-brick">
+          <aside class="pj-brick-side pj-rv">
+            <span class="pj-num">01</span>
+            <span class="hud-lbl" data-lang-fr="Jeu multijoueur · UE5 C++" data-lang-en="Multiplayer game · UE5 C++">Jeu multijoueur · UE5 C++</span>
+            <h3>Heist Day</h3>
+            <div class="chips"><span>C++</span><span>UE5</span><span>Blueprint</span><span>EOS</span><span>OSSv1</span></div>
+            <a class="hero-btn cut ghost pj-gh" href="https://github.com/leikyz/heist-day" target="_blank" rel="noopener">GitHub <kbd>↗</kbd></a>
+          </aside>
+          <div class="pj-brick-body pj-rv">
+            <p data-lang-fr="Deux rounds chronométrés : les voleurs doivent atteindre un butin en volant des artefacts, la sécurité les intercepte avec caméras et alarme. Équipe de 6, 4 développeurs et 2 artistes : j'ai dirigé tout le projet et porté tout le réseau du jeu." data-lang-en="Two timed rounds: thieves must reach a loot target by stealing artifacts, security intercepts them with cameras and an alarm. Team of 6, 4 developers and 2 artists: I led the whole project and owned all of the game's networking.">Deux rounds chronométrés : les voleurs doivent atteindre un butin en volant des artefacts, la sécurité les intercepte avec caméras et alarme. Équipe de 6, 4 développeurs et 2 artistes : j'ai dirigé tout le projet et porté tout le réseau du jeu.</p>
+            <ul class="pj-feats" data-lang-content-fr><li>Lead du projet : dev, art et planning</li><li>Game loop réseau (GameMode, GameState, PlayerState)</li><li>Échange des rôles entre les rounds</li><li>Tir, respawns et alarme synchronisés</li><li>Objets destructibles répliqués</li><li>UI, sons et cinématiques synchronisés</li><li>Lobby 3D et invitations via EOS</li><li>Serveurs dédiés déployés à distance</li></ul>
+            <ul class="pj-feats" data-lang-content-en style="display:none"><li>Project lead: code, art and planning</li><li>Networked game loop (GameMode, GameState, PlayerState)</li><li>Role swap between rounds</li><li>Synced shooting, respawns and alarm</li><li>Replicated destructible objects</li><li>Synced UI, audio and cinematics</li><li>3D lobby and invites through EOS</li><li>Dedicated servers deployed remotely</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 02 Matchmaker ===== -->
+      <section id="matchmaker" class="pj-sec">
+        <div class="pj-brick">
+          <aside class="pj-brick-side pj-rv">
+            <span class="pj-num">02</span>
+            <span class="hud-lbl" data-lang-fr="Backend · Go" data-lang-en="Backend · Go">Backend · Go</span>
+            <h3>Heist Day Matchmaker</h3>
+            <div class="chips"><span>Go</span><span>HTTP</span><span>JSON</span><span>Goroutines</span></div>
+          </aside>
+          <div class="pj-brick-body pj-rv">
+            <p data-lang-fr="Un service Go qui forme les parties et lance un serveur Unreal dédié pour chacune, à la volée, plutôt que de garder des serveurs inactifs." data-lang-en="A Go service that builds matches and launches a dedicated Unreal server for each one on the fly, instead of keeping idle servers around.">Un service Go qui forme les parties et lance un serveur Unreal dédié pour chacune, à la volée, plutôt que de garder des serveurs inactifs.</p>
+            <ul class="pj-feats" data-lang-content-fr><li>File d'attente thread-safe</li><li>Joueurs solo et groupes</li><li>Les amis restent dans la même équipe</li><li>Serveurs Unreal lancés à la volée</li><li>Pool de ports, jusqu'à 10 serveurs</li><li>Réponse aux clients quand le serveur est prêt</li></ul>
+            <ul class="pj-feats" data-lang-content-en style="display:none"><li>Thread-safe queue</li><li>Solo players and groups</li><li>Friends stay on the same team</li><li>Unreal servers launched on the fly</li><li>Port pool, up to 10 servers</li><li>Clients answered once the server is ready</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Videos ===== -->
+      <section id="videos" class="pj-sec">
+        <div class="pj-sec-head pj-rv">
+          <span class="hud-lbl" data-lang-fr="Vidéos" data-lang-en="Videos">Vidéos</span>
+          <h2 data-lang-fr="En conditions réelles" data-lang-en="In real conditions">En conditions réelles</h2>
+        </div>
+        <p class="pj-intro pj-rv" data-lang-fr="Client en France, serveur à Francfort : toutes les vidéos tournent avec une vraie latence." data-lang-en="Client in France, server in Frankfurt: every video runs with real latency.">Client en France, serveur à Francfort : toutes les vidéos tournent avec une vraie latence.</p>
+        <div class="pj-videos">
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="uK2R9Paxd20" aria-label="Voleur · vol d'artefact"><img src="https://i.ytimg.com/vi/uK2R9Paxd20/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">01</span><b data-lang-fr="Voleur · vol d'artefact" data-lang-en="Thief · stealing an artifact">Voleur · vol d'artefact</b></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="TXbatxEeQZg" aria-label="Voleur · vol d'artefact 2"><img src="https://i.ytimg.com/vi/TXbatxEeQZg/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">02</span><b data-lang-fr="Voleur · vol d'artefact 2" data-lang-en="Thief · stealing an artifact 2">Voleur · vol d'artefact 2</b></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="kjH2oa7ZuVM" aria-label="Voleur · se cacher"><img src="https://i.ytimg.com/vi/kjH2oa7ZuVM/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">03</span><b data-lang-fr="Voleur · se cacher" data-lang-en="Thief · hiding">Voleur · se cacher</b></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="yCIaEvOVZxo" aria-label="Voleur · combat à l'étage"><img src="https://i.ytimg.com/vi/yCIaEvOVZxo/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">04</span><b data-lang-fr="Voleur · combat à l'étage" data-lang-en="Thief · top floor fight">Voleur · combat à l'étage</b></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="Gng_7ZNwUsI" aria-label="Fusillade dans le musée"><img src="https://i.ytimg.com/vi/Gng_7ZNwUsI/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">05</span><b data-lang-fr="Fusillade dans le musée" data-lang-en="Museum firefight">Fusillade dans le musée</b></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="zdrsZYJ3C_Y" aria-label="Sécurité · alarme et combat"><img src="https://i.ytimg.com/vi/zdrsZYJ3C_Y/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">06</span><b data-lang-fr="Sécurité · alarme et combat" data-lang-en="Security · alarm and fight">Sécurité · alarme et combat</b></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="B8F73TrdVKg" aria-label="Statistiques de fin de partie"><img src="https://i.ytimg.com/vi/B8F73TrdVKg/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">07</span><b data-lang-fr="Statistiques de fin de partie" data-lang-en="End of match stats">Statistiques de fin de partie</b></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <button type="button" class="yt" data-yt="Dx8-qFuH3Xs" aria-label="Invitation au lobby via EOS"><img src="https://i.ytimg.com/vi/Dx8-qFuH3Xs/maxresdefault.jpg" alt="" loading="lazy" decoding="async" /><span class="yt-play"></span></button>
+            <figcaption><span class="hud-lbl">08</span><b data-lang-fr="Invitation au lobby via EOS" data-lang-en="EOS lobby invite">Invitation au lobby via EOS</b></figcaption>
+          </figure>
+        </div>
+        <div class="pj-pics">
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/heist-day/In%20Game/Screenshot_19.png" alt="Heist Day · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/heist-day/In%20Game/Screenshot_11.png" alt="Heist Day · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/heist-day/In%20Game/Screenshot_15.png" alt="Heist Day · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/heist-day/In%20Game/Screenshot_20.png" alt="Heist Day · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/heist-day/In%20Game/Screenshot_24.png" alt="Heist Day · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/heist-day/In%20Game/Screenshot_31.png" alt="Heist Day · capture en jeu" loading="lazy"></figure>
+        </div>
+        <p class="pj-credit pj-rv" data-lang-fr="Environnement et visuels réalisés par les artistes de l'équipe." data-lang-en="Environment and visuals made by the team's artists.">Environnement et visuels réalisés par les artistes de l'équipe.</p>
+      </section>
+
+      <!-- ===== Footer nav ===== -->
+      <div class="pj-next" role="navigation" aria-label="Projets">
+        <a href="/projects/lkz-system/"><span class="hud-lbl" data-lang-fr="← Projet précédent" data-lang-en="← Previous project">← Projet précédent</span><b>LKZ Multiplayer System</b></a>
+        <a class="r" href="/projects/extraction-z/"><span class="hud-lbl" data-lang-fr="Projet suivant →" data-lang-en="Next project →">Projet suivant →</span><b>Extraction Z</b></a>
+      </div>
+    </div>
+  </main>
+
+  <a href="#" class="back-to-top" title="Retour en haut" data-lang-fr-title="Retour en haut" data-lang-en-title="Back to top">&#8679;</a>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Responsive menu
+      const menuToggle = document.getElementById('menu-toggle');
+      const mainNav = document.getElementById('main-nav');
+      const mobileOnlyContainer = document.querySelector('.mobile-only-container');
+      if (mobileOnlyContainer) {
+        mobileOnlyContainer.appendChild(document.querySelector('header .lang-toggle').cloneNode(true));
+        mobileOnlyContainer.appendChild(document.querySelector('header .social-icons').cloneNode(true));
+      }
+      menuToggle.addEventListener('click', function () {
+        const isActive = mainNav.classList.toggle('active');
+        this.setAttribute('aria-expanded', isActive);
+      });
+      mainNav.addEventListener('click', (e) => {
+        if (e.target.closest('a') && !e.target.closest('.lang-toggle')) {
+          mainNav.classList.remove('active');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Language switcher (same conventions as index.html)
+      const translatable = document.querySelectorAll('[data-lang-fr], [data-lang-en]');
+      const getLang = () => { try { return localStorage.getItem('language'); } catch (e) { return null; } };
+      const setLanguage = (lang) => {
+        const key = 'lang' + lang.charAt(0).toUpperCase() + lang.slice(1);
+        translatable.forEach(el => {
+          if (el.dataset[key] !== undefined) el.innerHTML = el.dataset[key];
+          if (el.dataset[key + 'Title']) el.title = el.dataset[key + 'Title'];
+        });
+        document.querySelectorAll('[data-lang-content-fr]').forEach(el => { el.style.display = lang === 'fr' ? '' : 'none'; });
+        document.querySelectorAll('[data-lang-content-en]').forEach(el => { el.style.display = lang === 'en' ? '' : 'none'; });
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('language', lang); } catch (e) {}
+        document.querySelectorAll('.lang-toggle').forEach(t => t.classList.toggle('lang-fr', lang === 'fr'));
+      };
+      document.body.addEventListener('click', (e) => {
+        if (e.target.closest('.lang-toggle')) setLanguage((getLang() || 'fr') === 'fr' ? 'en' : 'fr');
+      });
+      setLanguage(getLang() || 'fr');
+
+      // Back to top
+      const toTop = document.querySelector('.back-to-top');
+      addEventListener('scroll', () => toTop.classList.toggle('visible', scrollY > 300), { passive: true });
+
+      // Sub-nav: highlight the section in view
+      const links = [...document.querySelectorAll('.pj-subnav a')];
+      const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+      const syncNav = () => {
+        const y = innerHeight * 0.35;
+        let cur = -1;
+        secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < y) cur = i; });
+        links.forEach((a, i) => a.classList.toggle('on', i === cur));
+      };
+      addEventListener('scroll', syncNav, { passive: true });
+      syncNav();
+
+      // Screenshot viewer
+      const pics = [...document.querySelectorAll('.pj-pic img')];
+      if (pics.length) {
+        const lb = document.createElement('div');
+        lb.className = 'pj-lb';
+        lb.innerHTML = '<img alt=""><button class="x" aria-label="Fermer">✕</button><button class="prev" aria-label="Précédente">‹</button><button class="next" aria-label="Suivante">›</button><span class="count"></span>';
+        document.body.appendChild(lb);
+        const big = lb.querySelector('img'), count = lb.querySelector('.count');
+        let cur = 0;
+        const show = (i) => { cur = (i + pics.length) % pics.length; big.src = pics[cur].src; count.textContent = (cur + 1) + ' / ' + pics.length; };
+        const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; };
+        pics.forEach((img, i) => img.addEventListener('click', () => { show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }));
+        lb.addEventListener('click', (e) => {
+          if (e.target.closest('.prev')) show(cur - 1);
+          else if (e.target.closest('.next')) show(cur + 1);
+          else if (e.target !== big) close();
+        });
+        addEventListener('keydown', (e) => {
+          if (!lb.classList.contains('open')) return;
+          if (e.key === 'Escape') close();
+          if (e.key === 'ArrowLeft') show(cur - 1);
+          if (e.key === 'ArrowRight') show(cur + 1);
+        });
+      }
+
+      // Reveal on scroll
+      if (document.documentElement.classList.contains('fx-on')) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.pj-rv').forEach(el => io.observe(el));
+      }
+    });
+  </script>
+  <script src="/assets/js/media.js?v=20261214"></script>
+  <script src="/assets/js/cv-geo.js"></script>
+  <script src="/assets/js/net-bg.js?v=20261211"></script>
+</body>
+</html>

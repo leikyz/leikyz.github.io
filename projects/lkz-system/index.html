@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LKZ Multiplayer System — Mateo Scarpetta</title>
+  <link rel="canonical" href="https://leikyz.github.io/projects/lkz-system/" />
+  <meta name="description" content="Système multijoueur complet : moteur réseau C++ multithreadé, backend Go pour les sessions et le matchmaking, et une démo TPS sous Unity.">
+  <link rel="stylesheet" href="/style/style.css?v=20261211" />
+  <link rel="stylesheet" href="/style/theme.css?v=20261224" />
+  <link rel="stylesheet" href="/style/header-c.css?v=20261211" />
+  <link rel="stylesheet" href="/style/project.css?v=20261214" />
+  <script>
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fx-on');
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#08090b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mateo Scarpetta" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="LKZ Multiplayer System — Mateo Scarpetta" />
+  <meta property="og:description" content="Système multijoueur complet : moteur réseau C++ multithreadé, backend Go pour les sessions et le matchmaking, et une démo TPS sous Unity." />
+  <meta property="og:url" content="https://leikyz.github.io/projects/lkz-system/" />
+  <meta property="og:image" content="https://leikyz.github.io/assets/images/og/lkz-system.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body class="pj-page">
+  <header class="hdr-c">
+    <div class="container">
+      <a href="/about" class="nav-logo">
+        <i class="logo-diamond"></i>MS<b>//</b><span class="logo-cmt">SCARPETTA</span>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="main-nav">
+        <a href="/about"><span class="nav-num">01</span><span data-lang-fr="Profil" data-lang-en="Profile">Profil</span></a>
+        <a href="/projects" class="active"><span class="nav-num">02</span><span data-lang-fr="Projets" data-lang-en="Projects">Projets</span></a>
+        <a href="/stack"><span class="nav-num">03</span><span data-lang-fr="Stack" data-lang-en="Stack">Stack</span></a>
+        <a href="/experience"><span class="nav-num">04</span><span data-lang-fr="Parcours" data-lang-en="Experience">Parcours</span></a>
+        <a href="/contact"><span class="nav-num">05</span><span data-lang-fr="Contact" data-lang-en="Contact">Contact</span></a>
+        <div class="mobile-only-container"></div>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-toggle" aria-label="Switch language" role="button">
+          <span class="lang-option">EN</span>
+          <span class="lang-option">FR</span>
+          <span class="lang-slider"></span>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com/leikyz" target="_blank" title="GitHub">
+            <img src="/assets/images/icon/github.png" alt="GitHub Icon">
+          </a>
+          <a href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" title="LinkedIn">
+            <img src="/assets/images/icon/linkedin.png" alt="LinkedIn Icon">
+          </a>
+          <a href="/assets/CV%20FR.pdf" target="_blank" title="CV" class="cv-link" data-cv-fr="/assets/CV%20FR.pdf" data-cv-en="/assets/CV%20EN.pdf">
+            <img src="/assets/images/icon/cv.png" alt="CV Icon" class="cv-icon-img">
+          </a>
+          <a href="mailto:leikyz17@outlook.com" title="Email">
+            <img src="/assets/images/icon/email.png" alt="Mail Icon">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pj-main">
+    <div class="pj-wrap">
+      <a class="pj-back" href="/projects" data-lang-fr="← Tous les projets" data-lang-en="← All projects">← Tous les projets</a>
+
+      <!-- ===== Hero ===== -->
+      <section class="pj-hero">
+        <div class="pj-hero-text">
+        <span class="hud-lbl pj-kicker"><b>2026</b> · <span data-lang-fr="projet perso · solo" data-lang-en="personal project · solo">projet perso · solo</span></span>
+        <h1 class="pj-title">LKZ Multiplayer<span class="o">System</span></h1>
+        <p class="pj-lead"
+           data-lang-fr="Un système multijoueur complet : un &lt;b&gt;moteur réseau C++&lt;/b&gt; multithreadé, un &lt;b&gt;backend Go&lt;/b&gt; pour les sessions et le matchmaking, et une &lt;b&gt;démo TPS Unity&lt;/b&gt; qui relie le tout."
+           data-lang-en="A complete multiplayer system: a multithreaded &lt;b&gt;C++ network engine&lt;/b&gt;, a &lt;b&gt;Go backend&lt;/b&gt; for sessions and matchmaking, and a &lt;b&gt;Unity TPS demo&lt;/b&gt; that ties it all together.">Un système multijoueur complet : un <b>moteur réseau C++</b> multithreadé, un <b>backend Go</b> pour les sessions et le matchmaking, et une <b>démo TPS Unity</b> qui relie le tout.</p>
+        <div class="pj-hero-row">
+          <dl class="feat-stats">
+            <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd>Solo</dd></div>
+            <div><dt data-lang-fr="Briques" data-lang-en="Parts">Briques</dt><dd>3</dd></div>
+            <div><dt data-lang-fr="Réseau" data-lang-en="Network">Réseau</dt><dd>UDP · IOCP</dd></div>
+            <div><dt data-lang-fr="Serveur" data-lang-en="Server">Serveur</dt><dd>Frankfurt</dd></div>
+          </dl>
+          <div class="pj-ctas">
+            <a class="hero-btn primary cut" href="#videos"><span data-lang-fr="Voir les vidéos" data-lang-en="Watch the videos">Voir les vidéos</span> <kbd>▶</kbd></a>
+            <a class="hero-btn cut ghost" href="https://github.com/leikyz" target="_blank" rel="noopener">GitHub <kbd>↗</kbd></a>
+          </div>
+        </div>
+        </div>
+
+        <figure class="pj-cover cut">
+          <img src="/assets/images/projects/lkz-demo.png" alt="LKZ Demo — console développeur et métriques réseau">
+          <figcaption class="hud-lbl" data-lang-fr="LKZ Demo · client en France, serveur à Francfort" data-lang-en="LKZ Demo · client in France, server in Frankfurt">LKZ Demo · client en France, serveur à Francfort</figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <!-- ===== Sticky sub-nav ===== -->
+    <div class="pj-subnav" role="navigation" aria-label="Sections">
+      <div class="pj-wrap">
+        <a href="#architecture"><span>Architecture</span></a>
+        <a href="#engine"><i>01</i><span data-lang-fr="Moteur C++" data-lang-en="C++ Engine">Moteur C++</span></a>
+        <a href="#services"><i>02</i><span data-lang-fr="Services Go" data-lang-en="Go Services">Services Go</span></a>
+        <a href="#demo"><i>03</i><span data-lang-fr="Démo Unity" data-lang-en="Unity Demo">Démo Unity</span></a>
+        <a href="#videos"><span data-lang-fr="Vidéos" data-lang-en="Videos">Vidéos</span></a>
+      </div>
+    </div>
+
+    <div class="pj-wrap">
+      <!-- ===== Architecture ===== -->
+      <section id="architecture" class="pj-sec">
+        <div class="pj-sec-head pj-rv">
+          <span class="hud-lbl">Architecture</span>
+          <h2 data-lang-fr="Comment ça s'assemble" data-lang-en="How it fits together">Comment ça s'assemble</h2>
+        </div>
+        <p class="pj-intro pj-rv"
+           data-lang-fr="Trois programmes indépendants, chacun dans le langage le plus adapté à son rôle. Le client passe d'abord par les services pour trouver une partie, puis parle directement au moteur pendant le jeu."
+           data-lang-en="Three independent programs, each in the language best suited to its role. The client first goes through the services to find a match, then talks directly to the engine during play.">Trois programmes indépendants, chacun dans le langage le plus adapté à son rôle. Le client passe d'abord par les services pour trouver une partie, puis parle directement au moteur pendant le jeu.</p>
+
+        <div class="pj-arch pj-rv">
+          <a class="pj-node" href="#demo" style="--i:0">
+            <span class="n">03</span><span class="lang">C# · Unity</span>
+            <b>Client</b>
+            <small data-lang-fr="Le jeu" data-lang-en="The game">Le jeu</small>
+          </a>
+          <div class="pj-link" style="--i:1">
+            <span class="proto">TCP · TLS</span>
+            <span class="line"></span>
+            <span class="why" data-lang-fr="matchmaking" data-lang-en="matchmaking">matchmaking</span>
+          </div>
+          <a class="pj-node" href="#services" style="--i:2">
+            <span class="n">02</span><span class="lang">Go</span>
+            <b>Services</b>
+            <small data-lang-fr="Les sessions" data-lang-en="The sessions">Les sessions</small>
+          </a>
+          <div class="pj-link" style="--i:3">
+            <span class="proto">TCP</span>
+            <span class="line"></span>
+            <span class="why" data-lang-fr="sessions" data-lang-en="sessions">sessions</span>
+          </div>
+          <a class="pj-node core" href="#engine" style="--i:4">
+            <span class="n">01</span><span class="lang">C++</span>
+            <b data-lang-fr="Moteur" data-lang-en="Engine">Moteur</b>
+            <small data-lang-fr="La simulation" data-lang-en="The simulation">La simulation</small>
+          </a>
+          <div class="pj-direct" style="--i:5">
+            <i></i>
+            <span data-lang-fr="UDP + TCP &lt;em&gt;· en direct pendant la partie&lt;/em&gt;" data-lang-en="UDP + TCP &lt;em&gt;· live during the match&lt;/em&gt;">UDP + TCP <em>· en direct pendant la partie</em></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 01 Engine ===== -->
+      <section id="engine" class="pj-sec">
+        <div class="pj-brick">
+          <aside class="pj-brick-side pj-rv">
+            <span class="pj-num">01</span>
+            <span class="hud-lbl" data-lang-fr="Moteur réseau · C++" data-lang-en="Network engine · C++">Moteur réseau · C++</span>
+            <h3>LKZ Network Engine</h3>
+            <div class="chips"><span>C++</span><span>IOCP</span><span>UDP/TCP</span><span>ECS</span><span>Recast</span></div>
+            <a class="hero-btn cut ghost pj-gh" href="https://github.com/leikyz/lkz-network-engine" target="_blank" rel="noopener">GitHub <kbd>↗</kbd></a>
+          </aside>
+          <div class="pj-brick-body pj-rv">
+            <p data-lang-fr="Un serveur autoritaire multithreadé, pensé pour synchroniser un maximum d'entités avec un minimum d'overhead. Le navmesh est reconstruit côté serveur avec Recast : joueurs et IA sont entièrement simulés par le serveur." data-lang-en="A multithreaded authoritative server, built to sync as many entities as possible with minimal overhead. The navmesh is rebuilt server-side with Recast: players and AI are fully simulated by the server.">Un serveur autoritaire multithreadé, pensé pour synchroniser un maximum d'entités avec un minimum d'overhead. Le navmesh est reconstruit côté serveur avec Recast : joueurs et IA sont entièrement simulés par le serveur.</p>
+            <ul class="pj-feats" data-lang-content-fr><li>I/O asynchrones IOCP, multithread</li><li>Serveur entièrement autoritaire</li><li>UDP pour la simulation, TCP pour la fiabilité</li><li>Protocole custom avec bitpacking</li><li>Pipeline I/O zero-allocation</li><li>Batching optimisé</li><li>Entités en ECS</li><li>Pathfinding serveur avec Recast</li></ul>
+            <ul class="pj-feats" data-lang-content-en style="display:none"><li>Asynchronous IOCP I/O, multithreaded</li><li>Fully authoritative server</li><li>UDP for simulation, TCP for reliability</li><li>Custom protocol with bitpacking</li><li>Zero-allocation I/O pipeline</li><li>Optimized batching</li><li>ECS entities</li><li>Server-side pathfinding with Recast</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 02 Services ===== -->
+      <section id="services" class="pj-sec">
+        <div class="pj-brick">
+          <aside class="pj-brick-side pj-rv">
+            <span class="pj-num">02</span>
+            <span class="hud-lbl" data-lang-fr="Backend · Go" data-lang-en="Backend · Go">Backend · Go</span>
+            <h3>LKZ Online Services</h3>
+            <div class="chips"><span>Go</span><span>TCP</span><span>TLS</span></div>
+            <a class="hero-btn cut ghost pj-gh" href="https://github.com/leikyz/lkz-online-services" target="_blank" rel="noopener">GitHub <kbd>↗</kbd></a>
+          </aside>
+          <div class="pj-brick-body pj-rv">
+            <p data-lang-fr="Le pont entre le jeu et le moteur : serveur TCP pour les clients, client TCP vers le moteur. Il gère les lobbies, le matchmaking et attribue une session à chaque partie." data-lang-en="The bridge between the game and the engine: a TCP server for game clients, a TCP client to the engine. It handles lobbies, matchmaking and assigns a session to every match.">Le pont entre le jeu et le moteur : serveur TCP pour les clients, client TCP vers le moteur. Il gère les lobbies, le matchmaking et attribue une session à chaque partie.</p>
+            <ul class="pj-feats" data-lang-content-fr><li>Lobbies</li><li>Matchmaker</li><li>Attribution des sessions</li><li>Synchronisation de l'état global</li><li>Protocole custom</li><li>TCP sécurisé par TLS</li></ul>
+            <ul class="pj-feats" data-lang-content-en style="display:none"><li>Lobbies</li><li>Matchmaker</li><li>Session attribution</li><li>Global state sync</li><li>Custom protocol</li><li>TLS-secured TCP</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 03 Demo ===== -->
+      <section id="demo" class="pj-sec">
+        <div class="pj-brick">
+          <aside class="pj-brick-side pj-rv">
+            <span class="pj-num">03</span>
+            <span class="hud-lbl" data-lang-fr="Client · Unity C#" data-lang-en="Client · Unity C#">Client · Unity C#</span>
+            <h3>LKZ Demo</h3>
+            <div class="chips"><span>C#</span><span>Unity</span><span>Burst</span><span>Jobs</span></div>
+          </aside>
+          <div class="pj-brick-body pj-rv">
+            <p data-lang-fr="La vitrine du système : un sandbox TPS avec une console qui affiche les métriques du moteur en temps réel." data-lang-en="The system's showcase: a TPS sandbox with a console showing the engine's metrics in real time.">La vitrine du système : un sandbox TPS avec une console qui affiche les métriques du moteur en temps réel.</p>
+            <ul class="pj-feats" data-lang-content-fr><li>Prédiction, interpolation, réconciliation</li><li>IA pilotée par le serveur</li><li>Armes synchronisées</li><li>Animation procédurale synchronisée</li><li>Burst, Jobs et Native Arrays</li><li>Menu, lobby et matchmaking</li><li>Console de métriques réseau</li><li>Protocole C# custom</li></ul>
+            <ul class="pj-feats" data-lang-content-en style="display:none"><li>Prediction, interpolation, reconciliation</li><li>Server-driven AI</li><li>Synced weapons</li><li>Synced procedural animation</li><li>Burst, Jobs and Native Arrays</li><li>Menu, lobby and matchmaking</li><li>Network metrics console</li><li>Custom C# protocol</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Videos ===== -->
+      <section id="videos" class="pj-sec">
+        <div class="pj-sec-head pj-rv">
+          <span class="hud-lbl" data-lang-fr="Vidéos" data-lang-en="Videos">Vidéos</span>
+          <h2 data-lang-fr="En conditions réelles" data-lang-en="In real conditions">En conditions réelles</h2>
+        </div>
+        <p class="pj-intro pj-rv" data-lang-fr="Client en France, serveur à Francfort : toutes les vidéos tournent avec une vraie latence." data-lang-en="Client in France, server in Frankfurt: every video runs with real latency.">Client en France, serveur à Francfort : toutes les vidéos tournent avec une vraie latence.</p>
+        <div class="pj-videos">
+          <figure class="pj-video pj-rv">
+            <div class="yt" role="button" tabindex="0" aria-label="Lire la vidéo"><video src="/assets/videos/lkz/PREDICTION DEMO.mp4" loop playsinline preload="none" poster="/assets/images/projects/lkz/prediction.jpg"></video><span class="yt-play"></span></div>
+            <figcaption><span class="hud-lbl">01</span><b data-lang-fr="Prédiction et réconciliation" data-lang-en="Prediction and reconciliation">Prédiction et réconciliation</b><small data-lang-fr="Prédiction côté client et réconciliation serveur sur le mouvement du personnage." data-lang-en="Client-side prediction and server reconciliation on character movement.">Prédiction côté client et réconciliation serveur sur le mouvement du personnage.</small></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <div class="yt" role="button" tabindex="0" aria-label="Lire la vidéo"><video src="/assets/videos/lkz/INTERPOLATION DEMO.mp4" loop playsinline preload="none" poster="/assets/images/projects/lkz/interpolation.jpg"></video><span class="yt-play"></span></div>
+            <figcaption><span class="hud-lbl">02</span><b>Interpolation</b><small data-lang-fr="Interpolation des entités distantes, pour un rendu fluide entre deux snapshots réseau." data-lang-en="Remote entity interpolation, for smooth rendering between two network snapshots.">Interpolation des entités distantes, pour un rendu fluide entre deux snapshots réseau.</small></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <div class="yt" role="button" tabindex="0" aria-label="Lire la vidéo"><video src="/assets/videos/lkz/STRESS TEST 1.mp4" loop playsinline preload="none" poster="/assets/images/projects/lkz/stress-test-1.jpg"></video><span class="yt-play"></span></div>
+            <figcaption><span class="hud-lbl">03</span><b data-lang-fr="Stress test · 300 à 400 entités" data-lang-en="Stress test · 300 to 400 entities">Stress test · 300 à 400 entités</b><small data-lang-fr="Synchronisation de 300 à 400 entités animées en même temps." data-lang-en="Syncing 300 to 400 animated entities at once.">Synchronisation de 300 à 400 entités animées en même temps.</small></figcaption>
+          </figure>
+          <figure class="pj-video pj-rv">
+            <div class="yt" role="button" tabindex="0" aria-label="Lire la vidéo"><video src="/assets/videos/lkz/STRESS TEST 2.mp4" loop playsinline preload="none" poster="/assets/images/projects/lkz/stress-test-2.jpg"></video><span class="yt-play"></span></div>
+            <figcaption><span class="hud-lbl">04</span><b data-lang-fr="Stress test · 700 à 900 entités" data-lang-en="Stress test · 700 to 900 entities">Stress test · 700 à 900 entités</b><small data-lang-fr="Test poussé avec 700 à 900 entités animées en même temps." data-lang-en="Heavy test with 700 to 900 animated entities at once.">Test poussé avec 700 à 900 entités animées en même temps.</small></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== Footer nav ===== -->
+      <div class="pj-next" role="navigation" aria-label="Projets">
+        <a href="/projects"><span class="hud-lbl" data-lang-fr="← Retour" data-lang-en="← Back">← Retour</span><b data-lang-fr="Tous les projets" data-lang-en="All projects">Tous les projets</b></a>
+        <a class="r" href="/projects/heist-day/"><span class="hud-lbl" data-lang-fr="Projet suivant →" data-lang-en="Next project →">Projet suivant →</span><b>Heist Day</b></a>
+      </div>
+    </div>
+  </main>
+
+  <a href="#" class="back-to-top" title="Retour en haut" data-lang-fr-title="Retour en haut" data-lang-en-title="Back to top">&#8679;</a>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Responsive menu
+      const menuToggle = document.getElementById('menu-toggle');
+      const mainNav = document.getElementById('main-nav');
+      const mobileOnlyContainer = document.querySelector('.mobile-only-container');
+      if (mobileOnlyContainer) {
+        mobileOnlyContainer.appendChild(document.querySelector('header .lang-toggle').cloneNode(true));
+        mobileOnlyContainer.appendChild(document.querySelector('header .social-icons').cloneNode(true));
+      }
+      menuToggle.addEventListener('click', function () {
+        const isActive = mainNav.classList.toggle('active');
+        this.setAttribute('aria-expanded', isActive);
+      });
+      mainNav.addEventListener('click', (e) => {
+        if (e.target.closest('a') && !e.target.closest('.lang-toggle')) {
+          mainNav.classList.remove('active');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Language switcher (same conventions as index.html)
+      const translatable = document.querySelectorAll('[data-lang-fr], [data-lang-en]');
+      const getLang = () => { try { return localStorage.getItem('language'); } catch (e) { return null; } };
+      const setLanguage = (lang) => {
+        const key = 'lang' + lang.charAt(0).toUpperCase() + lang.slice(1);
+        translatable.forEach(el => {
+          if (el.dataset[key] !== undefined) el.innerHTML = el.dataset[key];
+          if (el.dataset[key + 'Title']) el.title = el.dataset[key + 'Title'];
+        });
+        document.querySelectorAll('[data-lang-content-fr]').forEach(el => { el.style.display = lang === 'fr' ? '' : 'none'; });
+        document.querySelectorAll('[data-lang-content-en]').forEach(el => { el.style.display = lang === 'en' ? '' : 'none'; });
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('language', lang); } catch (e) {}
+        document.querySelectorAll('.lang-toggle').forEach(t => t.classList.toggle('lang-fr', lang === 'fr'));
+      };
+      document.body.addEventListener('click', (e) => {
+        if (e.target.closest('.lang-toggle')) setLanguage((getLang() || 'fr') === 'fr' ? 'en' : 'fr');
+      });
+      setLanguage(getLang() || 'fr');
+
+      // Back to top
+      const toTop = document.querySelector('.back-to-top');
+      addEventListener('scroll', () => toTop.classList.toggle('visible', scrollY > 300), { passive: true });
+
+      // Sub-nav: highlight the section in view
+      const links = [...document.querySelectorAll('.pj-subnav a')];
+      const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+      const syncNav = () => {
+        const y = innerHeight * 0.35;
+        let cur = -1;
+        secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < y) cur = i; });
+        links.forEach((a, i) => a.classList.toggle('on', i === cur));
+      };
+      addEventListener('scroll', syncNav, { passive: true });
+      syncNav();
+
+      // Reveal on scroll
+      if (document.documentElement.classList.contains('fx-on')) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.pj-rv').forEach(el => io.observe(el));
+      }
+    });
+  </script>
+  <script src="/assets/js/media.js?v=20261214"></script>
+  <script src="/assets/js/cv-geo.js"></script>
+  <script src="/assets/js/net-bg.js?v=20261211"></script>
+</body>
+</html>

@@ -18,18 +18,18 @@
   font-style: normal;
 }
 :root {
-  --primary: #00d8ff;
-  --primary-deep: #7aebff;
-  --primary-soft: #7aebff;
-  --accent-warm: #f5b556;
-  --accent-warm-soft: #fbcd7c;
-  --bg: #151719;
-  --bg-soft: #111316;
+  --primary: #c4f442;
+  --primary-deep: #dcff8a;
+  --primary-soft: #dcff8a;
+  --accent-warm: #5ee7ff;
+  --accent-warm-soft: #9ff1ff;
+  --bg: #08090b;
+  --bg-soft: #0b0c0e;
   --text: #f0f0f0;
   --text-dim: rgba(240, 240, 240, 0.55);
-  --accent: #141618;
+  --accent: #0e1013;
   --border: rgba(255, 255, 255, 0.06);
-  --border-strong: rgba(0, 216, 255, 0.25);
+  --border-strong: rgba(196, 244, 66, 0.25);
 }
 
 * {
@@ -47,15 +47,15 @@ body {
   background-image:
     repeating-linear-gradient(
       to bottom, 
-      rgba(0, 216, 255, 0.025) 0, 
-      rgba(0, 216, 255, 0.025) 1px, 
+      rgba(196, 244, 66, 0.025) 0, 
+      rgba(196, 244, 66, 0.025) 1px, 
       transparent 1px,
       transparent 32px
     ),
     repeating-linear-gradient(
       to right, 
-      rgba(0, 216, 255, 0.025) 0, 
-      rgba(0, 216, 255, 0.025) 1px, 
+      rgba(196, 244, 66, 0.025) 0, 
+      rgba(196, 244, 66, 0.025) 1px, 
       transparent 1px,
       transparent 32px
     );
@@ -68,10 +68,10 @@ header {
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: #111316;
+  background: #0b0c0e;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(0, 216, 255, 0.1);
+  border-bottom: 1px solid rgba(196, 244, 66, 0.1);
 }
 
 header .container {
@@ -86,7 +86,7 @@ header .container {
 
 /* Logo */
 .nav-logo {
-  font-family: 'Courier New', 'Consolas', monospace;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
   font-size: 1.15rem;
   color: var(--text);
   text-decoration: none;
@@ -118,7 +118,7 @@ nav {
 nav a {
   color: rgba(244, 244, 244, 0.5);
   text-decoration: none;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.8rem;
   letter-spacing: 0.06em;
   display: flex;
@@ -179,10 +179,10 @@ nav a.active::after {
   transition: border-color 0.2s;
 }
 .lang-toggle:hover {
-  border-color: rgba(0, 216, 255, 0.35);
+  border-color: rgba(196, 244, 66, 0.35);
 }
 .lang-option {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   padding: 3px 10px;
   z-index: 1;
@@ -200,7 +200,7 @@ nav a.active::after {
   background: var(--primary);
   border-radius: 2px;
   transition: transform 0.3s ease-in-out;
-  box-shadow: 0 1px 6px rgba(0, 216, 255, 0.35);
+  box-shadow: 0 1px 6px rgba(196, 244, 66, 0.35);
 }
 /* EN is now first; FR is second.
    Default state (no class) = EN active → slider stays on the left. */
@@ -265,7 +265,7 @@ nav a.active::after {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
 }
 
 /* ========== RESPONSIVE HEADER ========== */
@@ -355,8 +355,8 @@ nav a.active::after {
 }
 
 @keyframes pulse-dot {
-  0%, 100% { opacity: 1; box-shadow: 0 0 8px #00d8ff; }
-  50% { opacity: 0.6; box-shadow: 0 0 16px #00d8ff; }
+  0%, 100% { opacity: 1; box-shadow: 0 0 8px #c4f442; }
+  50% { opacity: 0.6; box-shadow: 0 0 16px #c4f442; }
 }
 
 .section.about {
@@ -366,7 +366,7 @@ nav a.active::after {
 }
 
 .about-terminal-line {
-  font-family: 'Courier New', 'Consolas', monospace;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
   font-size: 0.85rem;
   margin-bottom: 52px;
   display: flex;
@@ -423,8 +423,8 @@ nav a.active::after {
   transform: translateY(-3px);
   box-shadow:
     0 32px 80px rgba(0, 0, 0, 0.65),
-    0 0 0 1px rgba(0, 216, 255, 0.12),
-    0 0 40px rgba(0, 216, 255, 0.06);
+    0 0 0 1px rgba(196, 244, 66, 0.12),
+    0 0 40px rgba(196, 244, 66, 0.06);
 }
 
 .macos-titlebar {
@@ -456,7 +456,7 @@ nav a.active::after {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   color: rgba(244, 244, 244, 0.3);
   letter-spacing: 0.05em;
@@ -478,11 +478,11 @@ nav a.active::after {
   align-items: center;
   gap: 8px;
   background: rgba(22, 26, 34, 0.9);
-  border: 1px solid rgba(0, 216, 255, 0.15);
+  border: 1px solid rgba(196, 244, 66, 0.15);
   border-radius: 20px;
   padding: 6px 14px;
   font-size: 0.78rem;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   color: rgba(244, 244, 244, 0.6);
   letter-spacing: 0.03em;
 }
@@ -491,8 +491,8 @@ nav a.active::after {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #00d8ff;
-  box-shadow: 0 0 8px #00d8ff;
+  background: #c4f442;
+  box-shadow: 0 0 8px #c4f442;
   animation: pulse-dot 2.5s ease-in-out infinite;
   flex-shrink: 0;
 }
@@ -503,11 +503,11 @@ nav a.active::after {
 }
 
 .about-name {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 3rem;
   margin: 0 0 10px 0;
   line-height: 1.1;
-  background: linear-gradient(90deg, var(--primary), #00d8ff, var(--primary));
+  background: linear-gradient(90deg, var(--primary), #c4f442, var(--primary));
   background-size: 200% auto;
   background-clip: text;
   -webkit-background-clip: text;
@@ -516,7 +516,7 @@ nav a.active::after {
 }
 
 .about-role {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.9rem;
   color: rgba(244, 244, 244, 0.45);
   margin: 0 0 28px 0;
@@ -546,20 +546,20 @@ nav a.active::after {
 }
 
 .dev-tag {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
   padding: 4px 10px;
-  border: 1px solid rgba(0, 216, 255, 0.25);
+  border: 1px solid rgba(196, 244, 66, 0.25);
   border-radius: 3px;
   color: var(--primary);
-  background: rgba(0, 216, 255, 0.05);
+  background: rgba(196, 244, 66, 0.05);
   letter-spacing: 0.04em;
   transition: background 0.2s, border-color 0.2s;
 }
 
 .dev-tag:hover {
-  background: rgba(0, 216, 255, 0.12);
-  border-color: rgba(0, 216, 255, 0.5);
+  background: rgba(196, 244, 66, 0.12);
+  border-color: rgba(196, 244, 66, 0.5);
 }
 
 .about-stats {
@@ -579,7 +579,7 @@ nav a.active::after {
 }
 
 .stat-num {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 1.8rem;
   color: var(--primary);
   line-height: 1;
@@ -589,7 +589,7 @@ nav a.active::after {
   font-size: 0.72rem;
   color: rgba(244, 244, 244, 0.35);
   text-align: center;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -650,13 +650,13 @@ nav a.active::after {
 }
 /* ========== PROJECTS ========== */
 .section h2, .footer h2 {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 2.5rem;
   text-align: center;
   position: relative;
   padding-bottom: 20px;
   margin-bottom: 50px;
-  background: linear-gradient(90deg, var(--primary), #b3f0ff);
+  background: linear-gradient(90deg, var(--primary), #e6ffb0);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -669,9 +669,9 @@ nav a.active::after {
   transform: translateX(-50%);
   width: 80px;
   height: 3px;
-  background: linear-gradient(90deg, var(--primary), #00d8ff);
+  background: linear-gradient(90deg, var(--primary), #c4f442);
   border-radius: 2px;
-  box-shadow: 0 0 10px rgba(0, 216, 255, 0.5);
+  box-shadow: 0 0 10px rgba(196, 244, 66, 0.5);
 }
 
 .projects {
@@ -700,7 +700,7 @@ nav a.active::after {
   box-shadow:
     0 24px 64px rgba(0, 0, 0, 0.55),
     0 0 0 1px rgba(255, 255, 255, 0.04);
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
 }
 
 /* ---- Titlebar (macOS dots) ---- */
@@ -731,7 +731,7 @@ nav a.active::after {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   color: rgba(244, 244, 244, 0.4);
   letter-spacing: 0.05em;
@@ -741,7 +741,7 @@ nav a.active::after {
 
 .ide-status {
   margin-left: auto;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   color: rgba(40, 200, 64, 0.75);
   letter-spacing: 0.05em;
@@ -772,7 +772,7 @@ nav a.active::after {
   border: none;
   border-right: 1px solid rgba(255, 255, 255, 0.05);
   cursor: pointer;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.9rem;
   color: rgba(244, 244, 244, 0.5);
   white-space: nowrap;
@@ -786,7 +786,7 @@ nav a.active::after {
 }
 
 .ide-tab.active {
-  background: rgba(0, 216, 255, 0.04);
+  background: rgba(196, 244, 66, 0.04);
   color: var(--text);
 }
 
@@ -797,7 +797,7 @@ nav a.active::after {
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, var(--primary), #00d8ff);
+  background: linear-gradient(90deg, var(--primary), #c4f442);
 }
 
 .ide-tab-icon {
@@ -817,7 +817,7 @@ nav a.active::after {
 }
 
 .ide-tab-ext {
-  color: rgba(0, 216, 255, 0.7);
+  color: rgba(196, 244, 66, 0.7);
   opacity: 0.85;
 }
 
@@ -837,7 +837,7 @@ nav a.active::after {
 }
 
 .ide-tab.active .ide-tab-count {
-  background: rgba(0, 216, 255, 0.18);
+  background: rgba(196, 244, 66, 0.18);
   color: var(--primary);
 }
 
@@ -877,7 +877,7 @@ nav a.active::after {
 }
 
 .ide-terminal-line {
-  font-family: 'Courier New', 'Consolas', monospace;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
   font-size: 0.85rem;
   display: flex;
   align-items: center;
@@ -893,7 +893,7 @@ nav a.active::after {
   color: rgba(244, 244, 244, 0.45);
 }
 .ide-terminal-line .term-flag {
-  color: rgba(0, 216, 255, 0.7);
+  color: rgba(196, 244, 66, 0.7);
   margin-left: 4px;
 }
 .ide-terminal-line .term-cursor {
@@ -917,7 +917,7 @@ nav a.active::after {
 }
 
 .ide-panel-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 1.85rem;
   color: var(--text);
   margin: 0 0 8px;
@@ -940,7 +940,7 @@ nav a.active::after {
 }
 
 .ide-panel-stack span {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   padding: 3px 10px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -982,14 +982,14 @@ nav a.active::after {
   bottom: 0;
   left: 0;
   width: 3px;
-  background: linear-gradient(180deg, var(--primary), #00d8ff);
+  background: linear-gradient(180deg, var(--primary), #c4f442);
   opacity: 0;
   transition: opacity 0.3s;
 }
 
 .ide-file-row:hover {
-  background: rgba(0, 216, 255, 0.04);
-  border-color: rgba(0, 216, 255, 0.25);
+  background: rgba(196, 244, 66, 0.04);
+  border-color: rgba(196, 244, 66, 0.25);
   transform: translateX(2px);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
 }
@@ -1001,7 +1001,7 @@ nav a.active::after {
 /* Row number (line-number style) */
 .ide-file-num {
   flex-shrink: 0;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
   color: rgba(244, 244, 244, 0.25);
   width: 28px;
@@ -1048,8 +1048,8 @@ nav a.active::after {
     repeating-linear-gradient(0deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 12px),
     repeating-linear-gradient(90deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 12px),
     rgba(0, 0, 0, 0.4);
-  color: rgba(0, 216, 255, 0.4);
-  font-family: 'Courier New', monospace;
+  color: rgba(196, 244, 66, 0.4);
+  font-family: 'JetBrains Mono', monospace;
   font-size: 1rem;
   letter-spacing: 0.1em;
 }
@@ -1068,7 +1068,7 @@ nav a.active::after {
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.85rem;
   margin-bottom: 4px;
 }
@@ -1078,7 +1078,7 @@ nav a.active::after {
 }
 
 .ide-file-ext {
-  color: rgba(0, 216, 255, 0.75);
+  color: rgba(196, 244, 66, 0.75);
 }
 
 .ide-file-step {
@@ -1102,11 +1102,11 @@ nav a.active::after {
 }
 
 .ide-file-right .badge {
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
 }
 
 .ide-file-display {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 1.35rem;
   color: var(--text);
   margin: 0;
@@ -1135,11 +1135,11 @@ nav a.active::after {
 .ide-file-tags .tag {
   font-size: 0.75rem;
   padding: 2px 8px;
-  background: rgba(0, 216, 255, 0.06);
-  border: 1px solid rgba(0, 216, 255, 0.18);
+  background: rgba(196, 244, 66, 0.06);
+  border: 1px solid rgba(196, 244, 66, 0.18);
   border-radius: 4px;
   color: rgba(244, 244, 244, 0.7);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   letter-spacing: 0.02em;
 }
 
@@ -1148,7 +1148,7 @@ nav a.active::after {
   flex-shrink: 0;
   font-size: 1.3rem;
   color: rgba(244, 244, 244, 0.25);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   width: 24px;
   text-align: center;
   transition: color 0.25s, transform 0.25s;
@@ -1167,7 +1167,7 @@ nav a.active::after {
   padding: 8px 16px;
   background: rgba(0, 0, 0, 0.25);
   border-top: 1px solid rgba(255, 255, 255, 0.05);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   color: rgba(244, 244, 244, 0.45);
   letter-spacing: 0.04em;
@@ -1213,13 +1213,13 @@ nav a.active::after {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-bottom: 1px solid rgba(0, 216, 255, 0.08);
+  border-bottom: 1px solid rgba(196, 244, 66, 0.08);
 }
 
 .placeholder-icon {
-  font-family: 'Courier New', 'Consolas', monospace;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
   font-size: 0.95rem;
-  color: rgba(0, 216, 255, 0.45);
+  color: rgba(196, 244, 66, 0.45);
   letter-spacing: 0.08em;
   user-select: none;
 }
@@ -1231,7 +1231,7 @@ nav a.active::after {
   gap: 14px;
   margin-top: 18px;
   flex-wrap: wrap;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
 }
 
 .ide-arch-node {
@@ -1240,8 +1240,8 @@ nav a.active::after {
   justify-content: center;
   gap: 3px;
   padding: 10px 16px;
-  background: rgba(0, 216, 255, 0.05);
-  border: 1px solid rgba(0, 216, 255, 0.18);
+  background: rgba(196, 244, 66, 0.05);
+  border: 1px solid rgba(196, 244, 66, 0.18);
   border-radius: 6px;
   min-width: 150px;
   position: relative;
@@ -1254,7 +1254,7 @@ nav a.active::after {
   position: absolute;
   inset: 0;
   border-radius: 6px;
-  background: linear-gradient(135deg, rgba(0, 216, 255, 0.06), transparent 70%);
+  background: linear-gradient(135deg, rgba(196, 244, 66, 0.06), transparent 70%);
   pointer-events: none;
 }
 
@@ -1266,7 +1266,7 @@ nav a.active::after {
   top: 0;
   bottom: 0;
   width: 2px;
-  background: linear-gradient(180deg, var(--primary), #00d8ff);
+  background: linear-gradient(180deg, var(--primary), #c4f442);
   opacity: 0.7;
 }
 
@@ -1294,9 +1294,9 @@ nav a.active::after {
 
 .ide-arch-connector {
   font-size: 1.05rem;
-  color: rgba(0, 216, 255, 0.6);
+  color: rgba(196, 244, 66, 0.6);
   letter-spacing: -0.05em;
-  text-shadow: 0 0 8px rgba(0, 216, 255, 0.3);
+  text-shadow: 0 0 8px rgba(196, 244, 66, 0.3);
   user-select: none;
   align-self: center;
 }
@@ -1315,7 +1315,7 @@ nav a.active::after {
   display: inline-flex;
   align-items: baseline;
   gap: 8px;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
 }
 
@@ -1333,27 +1333,27 @@ nav a.active::after {
 
 /* ---- Featured tab star icon (golden glow) ---- */
 .ide-tab-icon-star {
-  color: #00d8ff;
+  color: #c4f442;
   font-size: 0.78rem;
-  text-shadow: 0 0 6px rgba(0, 216, 255, 0.5);
+  text-shadow: 0 0 6px rgba(196, 244, 66, 0.5);
 }
 
 .ide-tab[data-bundle="featured"].active .ide-tab-icon-star {
-  color: #fbcd7c;
-  text-shadow: 0 0 10px rgba(0, 216, 255, 0.7);
+  color: #9ff1ff;
+  text-shadow: 0 0 10px rgba(196, 244, 66, 0.7);
 }
 
 .ide-tab[data-bundle="featured"] .ide-tab-ext {
-  color: rgba(0, 216, 255, 0.7);
+  color: rgba(196, 244, 66, 0.7);
 }
 
 .ide-tab[data-bundle="featured"].active::after {
-  background: linear-gradient(90deg, #00d8ff, #00d8ff);
+  background: linear-gradient(90deg, #c4f442, #c4f442);
 }
 
 .ide-tab[data-bundle="featured"].active .ide-tab-count {
-  background: rgba(0, 216, 255, 0.18);
-  color: #00d8ff;
+  background: rgba(196, 244, 66, 0.18);
+  color: #c4f442;
 }
 
 /* ---- Placeholder file row (coming soon) ---- */
@@ -1518,7 +1518,7 @@ nav a.active::after {
 }
 
 .other-label {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
   color: rgba(244, 244, 244, 0.3);
   letter-spacing: 0.1em;
@@ -1575,7 +1575,7 @@ a.project-card {
   bottom: 0;
   border-radius: 12px;
   border: 2px solid transparent;
-  background: linear-gradient(90deg, var(--primary), #00d8ff) border-box;
+  background: linear-gradient(90deg, var(--primary), #c4f442) border-box;
   -webkit-mask:
      linear-gradient(#fff 0 0) padding-box, 
      linear-gradient(#fff 0 0);
@@ -1608,25 +1608,25 @@ a.project-card {
   border-radius: 20px;
   font-size: 0.75rem;
   font-weight: bold;
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   pointer-events: auto;
 }
 .date-badge {
-  background-color: #05291a; /* #00d8ff */
+  background-color: #05291a; /* #c4f442 */
   color: var(--text);
 }
 .wip-badge {
-  background-color: #ffbb00;
+  background-color: #5ee7ff;
   color: #1a1a1a;
 }
 .duration-badge {
-  background-color: #a78528;
+  background-color: #2a8fa3;
   color: white;
 }
 .done-badge {
   background-color: #002d3a;
-  color: #00d8ff;
-  border: 1px solid rgba(0, 216, 255, 0.3);
+  color: #c4f442;
+  border: 1px solid rgba(196, 244, 66, 0.3);
 }
 .project-card img {
   width: 100%;
@@ -1634,7 +1634,7 @@ a.project-card {
   object-fit: cover;
   display: block;
   transition: transform 0.4s ease;
-  border-bottom: 1px solid rgba(0, 216, 255, 0.2);
+  border-bottom: 1px solid rgba(196, 244, 66, 0.2);
 }
 .project-card:hover img {
   transform: scale(1.05);
@@ -1658,7 +1658,7 @@ a.project-card {
   padding: 3px 8px;
   border-radius: 5px;
   font-size: 0.75rem;
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   white-space: nowrap;
   border: 1px solid rgba(255, 255, 255, 0.15);
 }
@@ -1667,7 +1667,7 @@ a.project-card {
   margin-bottom: 0;
   color: var(--primary);
   font-size: 1.4rem;
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
 }
 .project-content p {
   font-size: 0.95rem;
@@ -1684,13 +1684,13 @@ a.project-card {
   gap: 8px; /* Space between tags */
 }
 .project-tags .tag {
-  background-color: rgba(0, 216, 255, 0.1);
-  color: #b3f0ff;
+  background-color: rgba(196, 244, 66, 0.1);
+  color: #e6ffb0;
   padding: 6px 14px;
   border-radius: 20px; /* Pill shape */
   font-size: 0.9rem; /* Increased font size */
-  font-family: 'Internet', sans-serif;
-  border: 1px solid rgba(0, 216, 255, 0.3);
+  font-family: 'Space Grotesk', sans-serif;
+  border: 1px solid rgba(196, 244, 66, 0.3);
   box-shadow: none;
   transition: all 0.3s ease;
   font-weight: 500;
@@ -1760,7 +1760,7 @@ a.project-card {
   cursor: pointer;
   font-size: 1rem;
   font-weight: bold;
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   letter-spacing: 1px;
   transition: all 0.3s ease;
 }
@@ -1768,7 +1768,7 @@ a.project-card {
   background-color: var(--primary);
   color: var(--text);
   transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(0, 216, 255, 0.25);
+  box-shadow: 0 6px 20px rgba(196, 244, 66, 0.25);
 }
 
 /* ============================================================
@@ -1793,7 +1793,7 @@ a.project-card {
 }
 
 .other-file-block-label {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
   color: rgba(244, 244, 244, 0.3);
   letter-spacing: 0.05em;
@@ -1801,15 +1801,15 @@ a.project-card {
 
 .other-file-block-label::before {
   content: '~/';
-  color: rgba(0, 216, 255, 0.4);
+  color: rgba(196, 244, 66, 0.4);
 }
 
 .other-file-block-count {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
-  color: rgba(0, 216, 255, 0.5);
-  background: rgba(0, 216, 255, 0.06);
-  border: 1px solid rgba(0, 216, 255, 0.14);
+  color: rgba(196, 244, 66, 0.5);
+  background: rgba(196, 244, 66, 0.06);
+  border: 1px solid rgba(196, 244, 66, 0.14);
   border-radius: 10px;
   padding: 1px 9px;
 }
@@ -1857,7 +1857,7 @@ a.project-card {
 }
 
 .skills-strip-label {
-  font-family: 'Courier New', 'Consolas', monospace;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
   font-size: 0.92rem;
   color: var(--primary);
   letter-spacing: 0.04em;
@@ -1875,7 +1875,7 @@ a.project-card {
   background: rgba(255, 255, 255, 0.025);
   border: 1px solid var(--border);
   border-radius: 999px;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
   color: var(--text-dim);
   cursor: pointer;
@@ -1884,8 +1884,8 @@ a.project-card {
 }
 
 .skills-strip-toggle:hover {
-  background: rgba(0, 216, 255, 0.08);
-  border-color: rgba(0, 216, 255, 0.3);
+  background: rgba(196, 244, 66, 0.08);
+  border-color: rgba(196, 244, 66, 0.3);
   color: var(--text);
 }
 
@@ -1912,7 +1912,7 @@ a.project-card {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   color: var(--accent-warm);
   letter-spacing: 0.06em;
@@ -1938,35 +1938,35 @@ a.project-card {
   border: 1px solid var(--border);
   border-radius: 8px;
   color: var(--text-dim);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.83rem;
   letter-spacing: 0.01em;
   transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
 }
 
 .sk-chip:hover {
-  background: rgba(0, 216, 255, 0.08);
-  border-color: rgba(0, 216, 255, 0.3);
+  background: rgba(196, 244, 66, 0.08);
+  border-color: rgba(196, 244, 66, 0.3);
   color: var(--text);
   transform: translateY(-1px);
 }
 
 .sk-chip.is-core {
-  background: rgba(245, 178, 91, 0.06);
-  border-color: rgba(245, 178, 91, 0.25);
+  background: rgba(94, 231, 255, 0.06);
+  border-color: rgba(94, 231, 255, 0.25);
   color: var(--accent-warm-soft);
 }
 
 .sk-chip.is-core:hover {
-  background: rgba(245, 178, 91, 0.13);
-  border-color: rgba(245, 178, 91, 0.45);
-  color: #ffeec9;
+  background: rgba(94, 231, 255, 0.13);
+  border-color: rgba(94, 231, 255, 0.45);
+  color: #d6faff;
 }
 
 .sk-chip-star {
   color: var(--accent-warm);
   font-size: 0.78rem;
-  text-shadow: 0 0 6px rgba(245, 178, 91, 0.5);
+  text-shadow: 0 0 6px rgba(94, 231, 255, 0.5);
 }
 
 /* ---- Collapsible cloud ---- */
@@ -2000,7 +2000,7 @@ a.project-card {
 }
 
 .skills-cat-label {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   color: var(--text-dim);
   letter-spacing: 0.06em;
@@ -2054,11 +2054,11 @@ a.project-card {
   width: 100%;
   max-width: 900px;
   margin: 0 auto;
-  background: #111316;
+  background: #0b0c0e;
   border: 1px solid var(--border);
   border-radius: 14px;
   overflow: hidden;
-  font-family: 'Courier New', 'Consolas', monospace;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
   position: relative;
 }
 
@@ -2066,7 +2066,7 @@ a.project-card {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(700px circle at 0% 0%, rgba(0, 216, 255, 0.04), transparent 60%);
+  background: radial-gradient(700px circle at 0% 0%, rgba(196, 244, 66, 0.04), transparent 60%);
   pointer-events: none;
 }
 
@@ -2122,7 +2122,7 @@ a.project-card {
 }
 
 .git-commit:hover {
-  background: rgba(0, 216, 255, 0.025);
+  background: rgba(196, 244, 66, 0.025);
 }
 
 /* ---- Graph column ---- */
@@ -2139,7 +2139,7 @@ a.project-card {
   bottom: -18px;
   left: 50%;
   width: 2px;
-  background: linear-gradient(180deg, rgba(0, 216, 255, 0.4), rgba(0, 216, 255, 0.15));
+  background: linear-gradient(180deg, rgba(196, 244, 66, 0.4), rgba(196, 244, 66, 0.15));
   transform: translateX(-50%);
   z-index: 0;
 }
@@ -2158,41 +2158,41 @@ a.project-card {
   margin-top: 8px;
   background: var(--accent);
   border: 2px solid var(--primary);
-  box-shadow: 0 0 0 4px rgba(0, 216, 255, 0.08);
+  box-shadow: 0 0 0 4px rgba(196, 244, 66, 0.08);
   transition: transform 0.25s, box-shadow 0.25s;
 }
 
 .git-commit:hover .git-commit-node {
   transform: scale(1.2);
-  box-shadow: 0 0 0 6px rgba(0, 216, 255, 0.12);
+  box-shadow: 0 0 0 6px rgba(196, 244, 66, 0.12);
 }
 
 /* HEAD commit (current) — pulsing */
 .git-commit[data-current="true"] .git-commit-node {
   background: var(--primary);
-  box-shadow: 0 0 0 4px rgba(0, 216, 255, 0.18), 0 0 14px rgba(0, 216, 255, 0.5);
+  box-shadow: 0 0 0 4px rgba(196, 244, 66, 0.18), 0 0 14px rgba(196, 244, 66, 0.5);
   animation: gitPulse 2.5s ease-in-out infinite;
 }
 
 @keyframes gitPulse {
-  0%, 100% { box-shadow: 0 0 0 4px rgba(0, 216, 255, 0.18), 0 0 14px rgba(0, 216, 255, 0.5); }
-  50%      { box-shadow: 0 0 0 7px rgba(0, 216, 255, 0.06), 0 0 22px rgba(0, 216, 255, 0.7); }
+  0%, 100% { box-shadow: 0 0 0 4px rgba(196, 244, 66, 0.18), 0 0 14px rgba(196, 244, 66, 0.5); }
+  50%      { box-shadow: 0 0 0 7px rgba(196, 244, 66, 0.06), 0 0 22px rgba(196, 244, 66, 0.7); }
 }
 
 /* Work branch — amber dots, branched off */
 .git-commit[data-branch="work"] .git-commit-node {
   border-color: var(--accent-warm);
-  box-shadow: 0 0 0 4px rgba(0, 216, 255, 0.1);
+  box-shadow: 0 0 0 4px rgba(196, 244, 66, 0.1);
 }
 .git-commit[data-branch="work"] .git-commit-line {
-  background: linear-gradient(180deg, rgba(0, 216, 255, 0.4), rgba(0, 216, 255, 0.15));
+  background: linear-gradient(180deg, rgba(196, 244, 66, 0.4), rgba(196, 244, 66, 0.15));
 }
 
 /* Initial commit — distinct */
 .git-commit-initial .git-commit-node {
   background: var(--accent-warm);
   border-color: var(--accent-warm);
-  box-shadow: 0 0 0 4px rgba(0, 216, 255, 0.18);
+  box-shadow: 0 0 0 4px rgba(196, 244, 66, 0.18);
 }
 
 /* ---- Body ---- */
@@ -2215,14 +2215,14 @@ a.project-card {
 .git-commit-date-tag {
   display: inline-flex;
   align-items: center;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   color: var(--accent-warm);
   font-weight: 600;
   letter-spacing: 0.04em;
   font-size: 0.78rem;
   padding: 2px 10px;
-  background: rgba(245, 178, 91, 0.08);
-  border: 1px solid rgba(245, 178, 91, 0.25);
+  background: rgba(94, 231, 255, 0.08);
+  border: 1px solid rgba(94, 231, 255, 0.25);
   border-radius: 4px;
   white-space: nowrap;
 }
@@ -2238,14 +2238,14 @@ a.project-card {
 }
 
 .git-branch-school {
-  background: rgba(0, 216, 255, 0.1);
-  border: 1px solid rgba(0, 216, 255, 0.3);
+  background: rgba(196, 244, 66, 0.1);
+  border: 1px solid rgba(196, 244, 66, 0.3);
   color: var(--primary);
 }
 
 .git-branch-work {
-  background: rgba(0, 216, 255, 0.08);
-  border: 1px solid rgba(0, 216, 255, 0.3);
+  background: rgba(196, 244, 66, 0.08);
+  border: 1px solid rgba(196, 244, 66, 0.3);
   color: var(--accent-warm);
 }
 
@@ -2259,9 +2259,9 @@ a.project-card {
   padding: 2px 8px;
   border-radius: 4px;
   font-size: 0.7rem;
-  background: rgba(0, 216, 255, 0.12);
+  background: rgba(196, 244, 66, 0.12);
   color: var(--primary);
-  border: 1px solid rgba(0, 216, 255, 0.3);
+  border: 1px solid rgba(196, 244, 66, 0.3);
   letter-spacing: 0.04em;
 }
 
@@ -2272,13 +2272,13 @@ a.project-card {
 }
 
 .git-commit-tag-init {
-  background: rgba(0, 216, 255, 0.1);
+  background: rgba(196, 244, 66, 0.1);
   color: var(--accent-warm);
-  border-color: rgba(0, 216, 255, 0.3);
+  border-color: rgba(196, 244, 66, 0.3);
 }
 
 .git-commit-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 1.2rem;
   margin: 4px 0 0;
   color: var(--text);
@@ -2286,7 +2286,7 @@ a.project-card {
 }
 
 .git-commit-message {
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 0.92rem;
   color: var(--text-dim);
   margin: 4px 0 0;
@@ -2376,7 +2376,7 @@ a.project-card {
   padding: 28px 32px 22px;
   position: relative;
   margin-top: 60px;
-  font-family: 'Courier New', 'Consolas', monospace;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
   border-top: 1px solid rgba(255, 255, 255, 0.04);
 }
 
@@ -2387,7 +2387,7 @@ a.project-card {
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(0, 216, 255, 0.4) 30%, rgba(245, 178, 91, 0.4) 70%, transparent);
+  background: linear-gradient(90deg, transparent, rgba(196, 244, 66, 0.4) 30%, rgba(94, 231, 255, 0.4) 70%, transparent);
   pointer-events: none;
 }
 
@@ -2476,7 +2476,7 @@ a.project-card {
 
 .ft-link:hover .ft-link-val {
   color: #94ffcb;
-  text-shadow: 0 0 8px rgba(0, 216, 255, 0.4);
+  text-shadow: 0 0 8px rgba(196, 244, 66, 0.4);
 }
 
 .ft-sep {
@@ -2506,7 +2506,7 @@ a.project-card {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: rgba(245, 178, 91, 0.85);
+  color: rgba(94, 231, 255, 0.85);
 }
 
 .ft-status-dot {
@@ -2684,13 +2684,13 @@ a.project-card {
 }
 
 #modal-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   color: var(--primary);
   font-size: 2rem;
   margin-bottom: 15px;
 }
 #modal-description {
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 1.1rem;
   line-height: 1.7;
   color: #c8ffe0;
@@ -2702,7 +2702,7 @@ a.project-card {
    ============================================================ */
 
 body.project-page {
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
 }
 
 .project-page main {
@@ -2717,7 +2717,7 @@ body.project-page {
   align-items: center;
   gap: 10px;
   margin-bottom: 28px;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.85rem;
   color: rgba(244, 244, 244, 0.5);
   flex-wrap: wrap;
@@ -2751,8 +2751,8 @@ body.project-page {
   border-radius: 18px;
   padding: 36px 40px;
   background:
-    radial-gradient(800px circle at 0% 0%, rgba(0, 216, 255, 0.06), transparent 60%),
-    radial-gradient(800px circle at 100% 100%, rgba(0, 216, 255, 0.05), transparent 60%),
+    radial-gradient(800px circle at 0% 0%, rgba(196, 244, 66, 0.06), transparent 60%),
+    radial-gradient(800px circle at 100% 100%, rgba(196, 244, 66, 0.05), transparent 60%),
     rgba(16, 14, 17, 0.7);
   margin-bottom: 36px;
   position: relative;
@@ -2766,7 +2766,7 @@ body.project-page {
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(0, 216, 255, 0.4), transparent);
+  background: linear-gradient(90deg, transparent, rgba(196, 244, 66, 0.4), transparent);
 }
 
 .pd-hero-meta {
@@ -2779,7 +2779,7 @@ body.project-page {
 }
 
 .pd-hero-id {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.8rem;
   color: var(--primary);
   opacity: 0.75;
@@ -2793,7 +2793,7 @@ body.project-page {
 }
 
 .pd-hero h1 {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   color: var(--text);
   font-size: 2.6rem;
   margin: 0 0 14px;
@@ -2901,11 +2901,11 @@ body.project-page {
   position: absolute;
   top: 12px;
   left: 12px;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.74rem;
   color: rgba(244, 244, 244, 0.85);
   background: rgba(12, 17, 23, 0.78);
-  border: 1px solid rgba(0, 216, 255, 0.25);
+  border: 1px solid rgba(196, 244, 66, 0.25);
   border-radius: 4px;
   padding: 3px 10px;
   letter-spacing: 0.04em;
@@ -2944,7 +2944,7 @@ body.project-page {
   background: transparent;
   transition: background 0.2s, border-bottom-color 0.2s;
   position: relative;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   text-align: left;
   white-space: nowrap;
   flex-shrink: 0;
@@ -2954,11 +2954,11 @@ body.project-page {
 }
 
 .media-gallery-tab:hover {
-  background: rgba(0, 216, 255, 0.04);
+  background: rgba(196, 244, 66, 0.04);
 }
 
 .media-gallery-tab.active {
-  background: rgba(0, 216, 255, 0.06);
+  background: rgba(196, 244, 66, 0.06);
   border-bottom-color: var(--primary);
 }
 
@@ -3007,7 +3007,7 @@ body.project-page {
 }
 
 .media-gallery-tab.active .media-gallery-tab-thumb {
-  border-color: rgba(0, 216, 255, 0.35);
+  border-color: rgba(196, 244, 66, 0.35);
 }
 
 .media-gallery-tab.active .media-gallery-tab-thumb::after {
@@ -3031,7 +3031,7 @@ body.project-page {
 
 .media-gallery-tab-num {
   font-size: 0.65rem;
-  color: rgba(0, 216, 255, 0.45);
+  color: rgba(196, 244, 66, 0.45);
   letter-spacing: 0.04em;
 }
 
@@ -3048,10 +3048,10 @@ body.project-page {
   width: 36px;
   height: 36px;
   background: rgba(12, 17, 23, 0.75);
-  border: 1px solid rgba(0, 216, 255, 0.3);
+  border: 1px solid rgba(196, 244, 66, 0.3);
   border-radius: 50%;
   color: var(--primary);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.85rem;
   cursor: pointer;
   backdrop-filter: blur(6px);
@@ -3063,7 +3063,7 @@ body.project-page {
 
 .media-gallery-prev:hover,
 .media-gallery-next:hover {
-  background: rgba(0, 216, 255, 0.15);
+  background: rgba(196, 244, 66, 0.15);
   transform: translateY(-50%) scale(1.08);
 }
 
@@ -3118,24 +3118,24 @@ body.project-page {
 }
 
 .pd-content {
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   color: rgba(244, 244, 244, 0.88);
   line-height: 1.85;
   font-size: 1.07rem;
 }
 
 .pd-content h4 {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   color: var(--primary);
   font-size: 1.3rem;
   margin: 36px 0 18px;
   padding-bottom: 8px;
-  border-bottom: 1px solid rgba(0, 216, 255, 0.15);
+  border-bottom: 1px solid rgba(196, 244, 66, 0.15);
 }
 
 .pd-content h4::before {
   content: '// ';
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.76em;
   letter-spacing: 0.04em;
   opacity: 0.5;
@@ -3146,12 +3146,12 @@ body.project-page {
 }
 
 .pd-content h5 {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 0.98rem;
   color: var(--text);
   margin: 22px 0 10px;
   padding-left: 12px;
-  border-left: 2px solid rgba(0, 216, 255, 0.45);
+  border-left: 2px solid rgba(196, 244, 66, 0.45);
   line-height: 1.4;
 }
 
@@ -3160,13 +3160,13 @@ body.project-page {
 }
 
 .pd-content code {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.84em;
-  background: rgba(0, 216, 255, 0.07);
-  color: #b3f0ff;
+  background: rgba(196, 244, 66, 0.07);
+  color: #e6ffb0;
   padding: 2px 7px;
   border-radius: 4px;
-  border: 1px solid rgba(0, 216, 255, 0.14);
+  border: 1px solid rgba(196, 244, 66, 0.14);
   letter-spacing: 0.02em;
 }
 
@@ -3204,7 +3204,7 @@ body.project-page {
 }
 
 .pd-content ul li strong {
-  color: #b3f0ff;
+  color: #e6ffb0;
   font-weight: 600;
 }
 
@@ -3227,20 +3227,20 @@ body.project-page {
 }
 
 .pd-section-num {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.6rem;
   color: var(--primary);
   letter-spacing: 0.14em;
   line-height: 1;
   padding: 3px 7px;
-  background: rgba(0, 216, 255, 0.07);
+  background: rgba(196, 244, 66, 0.07);
   border-radius: 3px;
-  border: 1px solid rgba(0, 216, 255, 0.15);
+  border: 1px solid rgba(196, 244, 66, 0.15);
   flex-shrink: 0;
 }
 
 .pd-section-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 0.98rem;
   color: var(--text);
   margin: 0;
@@ -3276,7 +3276,7 @@ body.project-page {
 }
 
 .pd-info-card h5 {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   color: var(--primary);
   letter-spacing: 0.1em;
@@ -3300,7 +3300,7 @@ body.project-page {
 
 .pd-info-row .pd-info-label {
   color: rgba(244, 244, 244, 0.5);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.78rem;
   letter-spacing: 0.04em;
 }
@@ -3318,13 +3318,13 @@ body.project-page {
 }
 
 .pd-stack-list span {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   padding: 3px 9px;
-  border: 1px solid rgba(0, 216, 255, 0.25);
+  border: 1px solid rgba(196, 244, 66, 0.25);
   border-radius: 4px;
-  background: rgba(0, 216, 255, 0.06);
-  color: #b3f0ff;
+  background: rgba(196, 244, 66, 0.06);
+  color: #e6ffb0;
   letter-spacing: 0.03em;
 }
 
@@ -3337,7 +3337,7 @@ body.project-page {
 }
 
 .pd-chain h5 {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   color: var(--primary);
   letter-spacing: 0.1em;
@@ -3369,30 +3369,30 @@ body.project-page {
   top: 100%;
   height: 4px;
   width: 1px;
-  background: rgba(0, 216, 255, 0.3);
+  background: rgba(196, 244, 66, 0.3);
 }
 
 .pd-chain-item:hover {
-  background: rgba(0, 216, 255, 0.06);
+  background: rgba(196, 244, 66, 0.06);
   transform: translateX(3px);
 }
 
 .pd-chain-item.current {
-  background: rgba(0, 216, 255, 0.1);
-  border: 1px solid rgba(0, 216, 255, 0.25);
+  background: rgba(196, 244, 66, 0.1);
+  border: 1px solid rgba(196, 244, 66, 0.25);
 }
 
 .pd-chain-num {
   flex: 0 0 24px;
   height: 24px;
   border-radius: 50%;
-  background: rgba(0, 216, 255, 0.15);
-  border: 1px solid rgba(0, 216, 255, 0.4);
+  background: rgba(196, 244, 66, 0.15);
+  border: 1px solid rgba(196, 244, 66, 0.4);
   color: var(--primary);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   font-weight: bold;
   margin-top: 2px;
@@ -3409,16 +3409,16 @@ body.project-page {
 }
 
 .pd-chain-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 0.95rem;
   color: var(--text);
   margin: 0 0 2px;
 }
 
 .pd-chain-step {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.68rem;
-  color: rgba(0, 216, 255, 0.7);
+  color: rgba(196, 244, 66, 0.7);
   letter-spacing: 0.04em;
 }
 
@@ -3449,8 +3449,8 @@ body.project-page {
 }
 
 .pd-nav-btn:hover {
-  border-color: rgba(0, 216, 255, 0.35);
-  background: rgba(0, 216, 255, 0.05);
+  border-color: rgba(196, 244, 66, 0.35);
+  background: rgba(196, 244, 66, 0.05);
   transform: translateY(-2px);
 }
 
@@ -3464,7 +3464,7 @@ body.project-page {
 }
 
 .pd-nav-btn .pd-nav-dir {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   color: var(--primary);
   letter-spacing: 0.1em;
@@ -3473,7 +3473,7 @@ body.project-page {
 }
 
 .pd-nav-btn .pd-nav-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   color: var(--text);
   font-size: 1.05rem;
 }
@@ -3533,10 +3533,10 @@ body.project-page {
 .pd-demo-note {
   margin-top: 24px;
   padding: 12px 16px;
-  background: rgba(0, 216, 255, 0.05);
-  border: 1px solid rgba(0, 216, 255, 0.18);
+  background: rgba(196, 244, 66, 0.05);
+  border: 1px solid rgba(196, 244, 66, 0.18);
   border-radius: 8px;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.82rem;
   color: var(--text-dim);
 }
@@ -3563,25 +3563,25 @@ body.project-page {
 }
 
 .pd-video-gallery-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   color: var(--primary);
   font-size: 1.35rem;
   margin: 0;
 }
 
 .pd-video-gallery-count {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   color: var(--accent-warm);
-  background: rgba(0, 216, 255, 0.08);
+  background: rgba(196, 244, 66, 0.08);
   padding: 3px 9px;
   border-radius: 4px;
-  border: 1px solid rgba(0, 216, 255, 0.2);
+  border: 1px solid rgba(196, 244, 66, 0.2);
   letter-spacing: 0.05em;
 }
 
 .pd-video-gallery-intro {
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 0.88rem;
   color: var(--text-dim);
   margin: 0 0 28px;
@@ -3603,7 +3603,7 @@ body.project-page {
 }
 
 .pd-video-card:hover {
-  border-color: rgba(0, 216, 255, 0.22);
+  border-color: rgba(196, 244, 66, 0.22);
   transform: translateY(-2px);
 }
 
@@ -3639,7 +3639,7 @@ body.project-page {
 }
 
 .pd-photo-card:hover {
-  border-color: rgba(0, 216, 255, 0.25);
+  border-color: rgba(196, 244, 66, 0.25);
   transform: translateY(-2px);
 }
 
@@ -3659,7 +3659,7 @@ body.project-page {
   position: absolute;
   bottom: 8px;
   left: 10px;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.6rem;
   color: var(--primary);
   background: rgba(0, 0, 0, 0.65);
@@ -3682,7 +3682,7 @@ body.project-page {
   transition: opacity 0.2s;
   pointer-events: none;
   letter-spacing: 0.06em;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
 }
 
 .pd-photo-card:hover .pd-photo-card-expand {
@@ -3731,7 +3731,7 @@ body.project-page {
   padding: 4px 10px;
   transition: color 0.2s;
   line-height: 1;
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
 }
 
 .lightbox-close:hover {
@@ -3759,8 +3759,8 @@ body.project-page {
 }
 
 .lightbox-arrow:hover {
-  background: rgba(0, 216, 255, 0.15);
-  border-color: rgba(0, 216, 255, 0.35);
+  background: rgba(196, 244, 66, 0.15);
+  border-color: rgba(196, 244, 66, 0.35);
   color: white;
 }
 
@@ -3778,7 +3778,7 @@ body.project-page {
   bottom: 18px;
   left: 50%;
   transform: translateX(-50%);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
   color: rgba(255, 255, 255, 0.4);
   letter-spacing: 0.1em;
@@ -3794,7 +3794,7 @@ body.project-page {
   width: 100%;
   height: 120px;
   color: rgba(240, 240, 240, 0.18);
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -3810,7 +3810,7 @@ body.project-page {
 }
 
 .pd-video-card-num {
-  font-family: 'Courier New', monospace;
+  font-family: 'JetBrains Mono', monospace;
   font-size: 0.65rem;
   color: var(--primary);
   letter-spacing: 0.12em;
@@ -3819,14 +3819,14 @@ body.project-page {
 }
 
 .pd-video-card-title {
-  font-family: 'Gitaluevo', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-size: 0.95rem;
   color: var(--text);
   margin: 0 0 6px;
 }
 
 .pd-video-card-desc {
-  font-family: 'Internet', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 0.8rem;
   color: var(--text-dim);
   line-height: 1.5;

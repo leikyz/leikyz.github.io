@@ -1,15 +1,12 @@
 # Tools
 
-## generate_project_pages.py
+## build_routes.py
 
-Regenerates all HTML files in `projects/` from the `PROJECTS` dict at the top of the script.
+The home page is one page with clean addresses (`/about`, `/projects`, `/stack`, `/experience`, `/contact`).
+GitHub Pages only serves files, so each address needs a copy of `index.html` in its own folder.
 
-To add or edit a project:
-1. Edit the `PROJECTS` list in the script (or add a new entry).
-2. Run: `python3 _tools/generate_project_pages.py`
-3. Output goes to `projects/`.
+Run after every change to `index.html`:
 
-To wire a new project into the homepage IDE workspace, edit `index.html`:
-- Add an entry inside one of the `<ul class="ide-file-list">` panels (or to the Featured panel).
-- Update the `ide-tab-count` number on the corresponding tab.
-- Update the statusbar count at the bottom of the workspace.
+    python _tools/build_routes.py
+
+The git pre-commit hook runs it for you (see `_tools/pre-commit`).

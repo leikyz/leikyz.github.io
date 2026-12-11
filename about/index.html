@@ -1,0 +1,674 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="canonical" href="https://leikyz.github.io/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mateo Scarpetta — Game Programmer</title>
+  <meta name="description" content="Portfolio de Mateo Scarpetta, programmeur jeu vidéo : réseau et multijoueur, gameplay, Unreal Engine 5, Unity, C++ et C#." />
+  <link rel="stylesheet" href="/style/style.css?v=20261211" />
+  <link rel="stylesheet" href="/style/theme.css?v=20261224" />
+  <link rel="stylesheet" href="/style/header-c.css?v=20261211" />
+  <script>
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fx-on');
+    // Opened on /about, /stack…: hide the page until routes.js has jumped to the section.
+    if (/^\/(about|projects|stack|experience|contact)\/?$/.test(location.pathname)) document.documentElement.classList.add('route-jump');
+  </script>
+  <style>html.route-jump body { visibility: hidden; }</style>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#08090b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mateo Scarpetta" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Mateo Scarpetta — Game Programmer" />
+  <meta property="og:description" content="Portfolio de Mateo Scarpetta, programmeur jeu vidéo : réseau et multijoueur, gameplay, Unreal Engine 5, Unity, C++ et C#." />
+  <meta property="og:url" content="https://leikyz.github.io/" />
+  <meta property="og:image" content="https://leikyz.github.io/assets/images/og/home.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+
+  <header class="hdr-c">
+  <div class="container">
+    <a href="#about" class="nav-logo">
+      <i class="logo-diamond"></i>MS<b>//</b><span class="logo-cmt">SCARPETTA</span>
+    </a>
+
+    <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="main-nav">
+      <a href="#about"><span class="nav-num">01</span><span data-lang-fr="Profil" data-lang-en="Profile">Profil</span></a>
+      <a href="#projects"><span class="nav-num">02</span><span data-lang-fr="Projets" data-lang-en="Projects">Projets</span></a>
+      <a href="#skills"><span class="nav-num">03</span><span data-lang-fr="Stack" data-lang-en="Stack">Stack</span></a>
+      <a href="#experience"><span class="nav-num">04</span><span data-lang-fr="Parcours" data-lang-en="Experience">Parcours</span></a>
+      <a href="#contact"><span class="nav-num">05</span><span data-lang-fr="Contact" data-lang-en="Contact">Contact</span></a>
+      <!-- Mobile only -->
+      <div class="mobile-only-container"></div>
+    </nav>
+
+    <div class="header-right">
+      <div class="lang-toggle" aria-label="Switch language" role="button">
+        <span class="lang-option">EN</span>
+        <span class="lang-option">FR</span>
+        <span class="lang-slider"></span>
+      </div>
+      <div class="social-icons">
+        <a href="https://github.com/leikyz" target="_blank" title="GitHub">
+          <img src="/assets/images/icon/github.png" alt="GitHub Icon">
+        </a>
+        <a href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" title="LinkedIn">
+          <img src="/assets/images/icon/linkedin.png" alt="LinkedIn Icon">
+        </a>
+        <a href="/assets/CV%20FR.pdf" target="_blank" title="CV" class="cv-link" data-cv-fr="/assets/CV%20FR.pdf" data-cv-en="/assets/CV%20EN.pdf">
+          <img src="/assets/images/icon/cv.png" alt="CV Icon" class="cv-icon-img">
+        </a>
+        <a href="mailto:leikyz17@outlook.com" title="Email">
+          <img src="/assets/images/icon/email.png" alt="Mail Icon">
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  <main>
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="hero">
+        <div class="hero-text">
+          <h1 class="hero-name"><span class="n1">Mateo</span><span class="n2" data-t="Scarpetta">Scarpetta</span></h1>
+          <p class="hero-lead" data-lang-fr="Programmeur polyvalent, de l'architecture au gameplay, passionné par les jeux &lt;b&gt;online&lt;/b&gt;." data-lang-en="Versatile French programmer working from architecture to gameplay, with a passion for &lt;b&gt;online&lt;/b&gt; games.">Programmeur polyvalent, de l'architecture au gameplay, passionné par les jeux <b>online</b>.</p>
+          <div class="hero-stack" aria-label="Stack">
+            <div class="hs-node"><small>Gameplay</small><b>Unreal · Unity</b></div>
+            <span class="hs-link" aria-hidden="true"><i></i></span>
+            <div class="hs-node main"><small data-lang-fr="Réseau ★" data-lang-en="Network ★">Réseau ★</small><b>Netcode · UDP/TCP</b></div>
+            <span class="hs-link" aria-hidden="true"><i></i></span>
+            <div class="hs-node"><small data-lang-fr="Langages" data-lang-en="Languages">Langages</small><b>C++ · C#</b></div>
+          </div>
+          <div class="hero-ctas">
+            <a class="hero-btn primary cut" href="#projects"><span data-lang-fr="Voir les projets" data-lang-en="See projects">Voir les projets</span> <kbd>↵</kbd></a>
+            <a class="hero-btn cut cv-link ghost" href="/assets/CV%20FR.pdf" target="_blank" data-cv-fr="/assets/CV%20FR.pdf" data-cv-en="/assets/CV%20EN.pdf">CV <kbd>PDF</kbd></a>
+          </div>
+        </div>
+
+        <div class="player-wrap">
+        <div class="player-card">
+          <span class="player-glow" aria-hidden="true"></span>
+          <div class="player-photo">
+            <img src="/assets/images/profile.webp" alt="Mateo Scarpetta" />
+          </div>
+          <span class="vf tl" aria-hidden="true"></span><span class="vf tr" aria-hidden="true"></span>
+          <span class="vf bl" aria-hidden="true"></span><span class="vf br" aria-hidden="true"></span>
+          <div class="hero-status player-status"><i></i><span data-lang-fr="Ouvert aux opportunités en &lt;b&gt;2027&lt;/b&gt;" data-lang-en="Open to opportunities in &lt;b&gt;2027&lt;/b&gt;">Ouvert aux opportunités en <b>2027</b></span></div>
+          <div class="player-meters">
+            <div class="meter hud-lbl"><label>Unity</label><i style="--v:90%"></i></div>
+            <div class="meter hud-lbl"><label>C#</label><i style="--v:90%"></i></div>
+            <div class="meter hud-lbl alt"><label>Unreal</label><i style="--v:85%"></i></div>
+            <div class="meter hud-lbl alt"><label>C++</label><i style="--v:85%"></i></div>
+          </div>
+        </div>
+          <p class="hero-role player-role"><span class="hero-typed" id="hero-typed"></span></p>
+        </div>
+      </div>
+
+
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="sec-head">
+        <h2 data-lang-fr="Projets" data-lang-en="Projects">Projets</h2>
+      </div>
+
+      <!-- Featured projects -->
+      <div class="feat-list">
+        <article class="feat" data-n="01">
+          <a class="feat-media cut" href="/projects/lkz-system/" aria-label="LKZ Multiplayer System">
+            <img src="/assets/images/projects/lkz-demo.png" alt="LKZ Multiplayer System" loading="lazy">
+            <span class="feat-scan"></span>
+          </a>
+          <div class="feat-info">
+            <span class="feat-num">01</span>
+            <span class="hud-lbl feat-kicker"><span class="feat-year">2026</span> · <span data-lang-fr="projet perso" data-lang-en="personal project">projet perso</span></span>
+            <h3>LKZ Multiplayer<br>System</h3>
+            <p data-lang-fr="Un système multijoueur complet : moteur réseau C++ multithreadé, backend Go pour les sessions et le matchmaking, et un TPS de démo sous Unity." data-lang-en="A complete multiplayer system: a multithreaded C++ network engine, a Go backend for sessions and matchmaking, and a demo TPS in Unity.">Un système multijoueur complet : moteur réseau C++ multithreadé, backend Go pour les sessions et le matchmaking, et un TPS de démo sous Unity.</p>
+            <dl class="feat-stats">
+              <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd data-lang-fr="Solo" data-lang-en="Solo">Solo</dd></div>
+              <div><dt data-lang-fr="Briques" data-lang-en="Parts">Briques</dt><dd>3</dd></div>
+              <div><dt data-lang-fr="Réseau" data-lang-en="Network">Réseau</dt><dd>UDP · IOCP</dd></div>
+            </dl>
+            <div class="chips"><span>C++</span><span>Go</span><span>Unity</span><span>UDP</span></div>
+            <a class="hero-btn cut feat-cta" href="/projects/lkz-system/"><span data-lang-fr="Voir le projet" data-lang-en="View project">Voir le projet</span> →</a>
+          </div>
+        </article>
+
+        <article class="feat flip" data-n="02">
+          <a class="feat-media cut" href="/projects/heist-day/" aria-label="Heist Day">
+            <img src="/assets/images/projects/heist-day/In%20Game/Screenshot_19.png" alt="Heist Day" loading="lazy">
+            <span class="feat-scan"></span>
+          </a>
+          <div class="feat-info">
+            <span class="feat-num">02</span>
+            <span class="hud-lbl feat-kicker"><span class="feat-year">2026</span> · <span data-lang-fr="projet d'école" data-lang-en="school project">projet d'école</span></span>
+            <h3>Heist Day</h3>
+            <p data-lang-fr="Shooter 2v2 dans un musée parisien fictif : voleurs contre sécurité, objets à lancer, environnement destructible. Lead developer d'une équipe de 6." data-lang-en="2v2 shooter in a fictional Paris museum: thieves versus security, throwable objects, destructible environment. Lead developer of a team of 6.">Shooter 2v2 dans un musée parisien fictif : voleurs contre sécurité, objets à lancer, environnement destructible. Lead developer d'une équipe de 6.</p>
+            <dl class="feat-stats">
+              <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd>6</dd></div>
+              <div><dt data-lang-fr="Durée" data-lang-en="Length">Durée</dt><dd data-lang-fr="2,5 mois" data-lang-en="2.5 months">2,5 mois</dd></div>
+              <div><dt data-lang-fr="Rôle" data-lang-en="Role">Rôle</dt><dd>Lead dev</dd></div>
+            </dl>
+            <div class="chips"><span>UE5</span><span>C++</span><span>EOS</span><span>Go</span></div>
+            <a class="hero-btn cut feat-cta" href="/projects/heist-day/"><span data-lang-fr="Voir le projet" data-lang-en="View project">Voir le projet</span> →</a>
+          </div>
+        </article>
+        <article class="feat" data-n="03">
+          <a class="feat-media cut" href="/projects/extraction-z/" aria-label="Extraction Z">
+            <img src="/assets/images/projects/extractionz/4.png" alt="Extraction Z" loading="lazy">
+            <span class="feat-scan"></span>
+          </a>
+          <div class="feat-info">
+            <span class="feat-num">03</span>
+            <span class="hud-lbl feat-kicker"><span class="feat-year">2025</span> · <span data-lang-fr="projet d'école" data-lang-en="school project">projet d'école</span></span>
+            <h3>Extraction Z</h3>
+            <p data-lang-fr="FPS compétitif en 3v3 : trouver un artefact et le ramener à sa base en survivant aux hordes de zombies. Contrôleur FPS, armes et synchronisation réseau sous Unity ECS." data-lang-en="Competitive 3v3 FPS: find an artifact and bring it back to base while surviving zombie hordes. FPS controller, weapons and network sync with Unity ECS.">FPS compétitif en 3v3 : trouver un artefact et le ramener à sa base en survivant aux hordes de zombies. Contrôleur FPS, armes et synchronisation réseau sous Unity ECS.</p>
+            <dl class="feat-stats">
+              <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd>8</dd></div>
+              <div><dt data-lang-fr="Durée" data-lang-en="Length">Durée</dt><dd data-lang-fr="8 semaines" data-lang-en="8 weeks">8 semaines</dd></div>
+              <div><dt data-lang-fr="Rôle" data-lang-en="Role">Rôle</dt><dd data-lang-fr="Gameplay / Réseau" data-lang-en="Gameplay / Network">Gameplay / Réseau</dd></div>
+            </dl>
+            <div class="chips"><span>Unity</span><span>C#</span><span>ECS</span><span>Netcode</span></div>
+            <a class="hero-btn cut feat-cta" href="/projects/extraction-z/"><span data-lang-fr="Voir le projet" data-lang-en="View project">Voir le projet</span> →</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Other projects -->
+      <div class="others-head">
+        <span class="hud-lbl" data-lang-fr="// autres projets" data-lang-en="// other projects">// autres projets</span>
+      </div>
+      <div class="pgrid">
+        <a class="pcard" href="/projects/devil-pact/" data-tags="sbox">
+          <div class="pcard-media"><img src="/assets/images/projects/devil-pact/cover.webp" alt="Devil Pact" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_04 · <b class="pyear">2026</b></span><span class="pteam team" data-lang-fr="Équipe" data-lang-en="Team">Équipe</span></div>
+            <h4>Devil Pact</h4>
+            <p data-lang-fr="Survival shooter multijoueur fait en 2 semaines pour la Game Jam s&amp;box." data-lang-en="Multiplayer survival shooter built in 2 weeks for the s&amp;box Game Jam.">Survival shooter multijoueur fait en 2 semaines pour la Game Jam s&amp;box.</p>
+            <div class="chips"><span>s&amp;box</span><span>C#</span><span>Jam</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+        <a class="pcard" href="/projects/iron-diver/" data-tags="cpp">
+          <div class="pcard-media"><img src="/assets/images/projects/irondiver.png" alt="Iron Diver" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_05 · <b class="pyear">2024</b></span><span class="pteam team" data-lang-fr="Équipe" data-lang-en="Team">Équipe</span></div>
+            <h4>Iron Diver</h4>
+            <p data-lang-fr="Exploration 2D avec combats et gestion de boutique." data-lang-en="2D exploration with battles and shop management.">Exploration 2D avec combats et gestion de boutique.</p>
+            <div class="chips"><span>C++</span><span>2D</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+        <a class="pcard" href="/projects/dungeonscape/" data-tags="cpp">
+          <div class="pcard-media"><img src="/assets/images/projects/dungeonscape.png" alt="DungeonScape" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_06 · <b class="pyear">2023</b></span><span class="pteam team" data-lang-fr="Équipe" data-lang-en="Team">Équipe</span></div>
+            <h4>DungeonScape</h4>
+            <p data-lang-fr="Jeu de cartes et d'exploration de donjon en 2D." data-lang-en="2D dungeon-crawling card game.">Jeu de cartes et d'exploration de donjon en 2D.</p>
+            <div class="chips"><span>C++</span><span>SFML</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+        <a class="pcard" href="/projects/ullo-prototype/" data-tags="unity">
+          <div class="pcard-media"><img src="/assets/images/projects/proto.png" alt="Prototype VR Ullo" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_07 · <b class="pyear">2021</b></span><span class="pteam" data-lang-fr="Solo" data-lang-en="Solo">Solo</span></div>
+            <h4>Prototype VR — Ullo</h4>
+            <p data-lang-fr="Jeu VR en neurofeedback, développé en stage chez Ullo." data-lang-en="Neurofeedback VR game, built during an internship at Ullo.">Jeu VR en neurofeedback, développé en stage chez Ullo.</p>
+            <div class="chips"><span>Unity</span><span>VR</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SKILLS — boot sequence -->
+    <section id="skills" class="section stack">
+      <h2 data-lang-fr="Stack" data-lang-en="Stack">Stack</h2>
+      <div class="boot" id="boot">
+        <div class="boot-bar hud-lbl">
+          <span class="boot-cmd">&gt; load --modules</span>
+          <span class="boot-track" aria-hidden="true"><i></i></span>
+          <span class="boot-count"><b id="boot-n">0</b>/6</span>
+          <span class="boot-legend"><i class="sk core"></i><span data-lang-fr="spécialité" data-lang-en="core skill">spécialité</span></span>
+        </div>
+        <div class="mods">
+        <div class="mod" style="--m:0">
+          <div class="mod-head"><span class="mod-id hud-lbl">[01] LANG</span><span class="mod-name" data-lang-fr="Langages" data-lang-en="Languages">Langages</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core">C++</span><span class="sk core">C#</span><span class="sk">Blueprint</span><span class="sk">Go</span><span class="sk">PHP</span><span class="sk">SQL</span></div>
+        </div>
+        <div class="mod" style="--m:1">
+          <div class="mod-head"><span class="mod-id hud-lbl">[02] ENGN</span><span class="mod-name" data-lang-fr="Moteurs" data-lang-en="Engines">Moteurs</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core">Unreal</span><span class="sk core">Unity</span><span class="sk">s&amp;box</span><span class="sk">SFML</span></div>
+        </div>
+        <div class="mod" style="--m:2">
+          <div class="mod-head"><span class="mod-id hud-lbl">[03] NET</span><span class="mod-name" data-lang-fr="Réseau &amp; multi" data-lang-en="Networking">Réseau &amp; multi</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core" data-lang-fr="Prédiction" data-lang-en="Prediction">Prédiction</span><span class="sk core">UDP/TCP</span><span class="sk" data-lang-fr="Client-serveur" data-lang-en="Client-server">Client-serveur</span><span class="sk">Lobby</span></div>
+        </div>
+        <div class="mod" style="--m:3">
+          <div class="mod-head"><span class="mod-id hud-lbl">[04] GAME</span><span class="mod-name" data-lang-fr="Gameplay" data-lang-en="Gameplay">Gameplay</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core" data-lang-fr="Systèmes gameplay" data-lang-en="Gameplay systems">Systèmes gameplay</span><span class="sk" data-lang-fr="Physique" data-lang-en="Physics">Physique</span><span class="sk">ECS</span><span class="sk">Anim</span></div>
+        </div>
+        <div class="mod" style="--m:4">
+          <div class="mod-head"><span class="mod-id hud-lbl">[05] TOOL</span><span class="mod-name" data-lang-fr="Outils" data-lang-en="Tools">Outils</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk">Git</span><span class="sk">SVN</span><span class="sk">Visual Studio</span><span class="sk">Wwise</span></div>
+        </div>
+        <div class="mod" style="--m:5">
+          <div class="mod-head"><span class="mod-id hud-lbl">[06] HUMN</span><span class="mod-name" data-lang-fr="Humain" data-lang-en="Soft skills">Humain</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk" data-lang-fr="Français" data-lang-en="French">Français</span><span class="sk" data-lang-fr="Anglais B2" data-lang-en="English B2">Anglais B2</span><span class="sk" data-lang-fr="Lead projet" data-lang-en="Project lead">Lead projet</span></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER PATH — git log timeline -->
+    <section id="experience" class="section parcours">
+      <h2 data-lang-fr="Parcours & Expériences" data-lang-en="Experience & Education">Parcours & Expériences</h2>
+
+      <div class="route" id="route">
+        <div class="route-line" aria-hidden="true"><span class="route-fill"></span><span class="route-packet"></span></div>
+        <ol class="route-list">
+          <li class="hop" data-kind="school">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year">2018 — 2020</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Formation" data-lang-en="Education">Formation</span><span class="hop-org">@ Lycée Léonce Vieljeux</span></div>
+                <h3 data-lang-fr="Bac technologique, mention bien" data-lang-en="Technology Baccalaureate, with honours">Bac technologique, mention bien</h3>
+                <p class="hop-desc" data-lang-fr="Spécialité architecture et construction, premiers pas en modélisation 3D sous Revit." data-lang-en="Architecture and construction track, first steps in 3D modelling with Revit.">Spécialité architecture et construction, premiers pas en modélisation 3D sous Revit.</p>
+              </div>
+            </div>
+          </li>
+          <li class="hop" data-kind="school">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year">2020 — 2022</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Formation" data-lang-en="Education">Formation</span><span class="hop-org">@ Lycée de la Venise Verte</span></div>
+                <h3 data-lang-fr="BTS SIO – SLAM" data-lang-en="Two-year degree in software development">BTS SIO – SLAM</h3>
+                <p class="hop-desc" data-lang-fr="Développement d'applications web et logicielles, bases de données SQL." data-lang-en="Web and software application development, SQL databases.">Développement d'applications web et logicielles, bases de données SQL.</p>
+              </div>
+            </div>
+          </li>
+          <li class="hop" data-kind="work">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year" data-lang-fr="2021 · 5 sem." data-lang-en="2021 · 5 wk">2021 · 5 sem.</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Expérience" data-lang-en="Experience">Expérience</span><span class="hop-org">@ Ullo</span></div>
+                <h3 data-lang-fr="Stagiaire Programmeur de Jeux" data-lang-en="Game Programmer Intern">Stagiaire Programmeur de Jeux</h3>
+                <p class="hop-desc" data-lang-fr="Conception et développement d'un prototype de jeu VR en neurofeedback, sous Unity." data-lang-en="Designed and built a neurofeedback VR game prototype in Unity.">Conception et développement d'un prototype de jeu VR en neurofeedback, sous Unity.</p>
+              </div>
+            </div>
+          </li>
+          <li class="hop" data-kind="school">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year">2023 — 2026</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Formation" data-lang-en="Education">Formation</span><span class="hop-org">@ Creajeux</span><span class="hop-live hop-done" data-lang-fr="✓ terminé" data-lang-en="✓ completed">✓ terminé</span></div>
+                <h3 data-lang-fr="Bachelor Programmation de Jeux Vidéo" data-lang-en="Bachelor in Game Programming">Bachelor Programmation de Jeux Vidéo</h3>
+                <p class="hop-desc" data-lang-fr="Programmation de jeux en C++, C#, Unity et Unreal, en équipe avec des artistes. Projets : DungeonScape, Iron Diver, Extraction Z, Heist Day." data-lang-en="Game programming in C++, C#, Unity and Unreal, in teams with artists. Projects: DungeonScape, Iron Diver, Extraction Z, Heist Day.">Programmation de jeux en C++, C#, Unity et Unreal, en équipe avec des artistes. Projets : DungeonScape, Iron Diver, Extraction Z, Heist Day.</p>
+              </div>
+            </div>
+          </li>
+          <li class="hop is-current" data-kind="work">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year" data-lang-fr="2026 · 6 mois" data-lang-en="2026 · 6 mo">2026 · 6 mois</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Expérience" data-lang-en="Experience">Expérience</span><span class="hop-org">@ Pinpin Studio · <span data-lang-fr="à distance" data-lang-en="remote">à distance</span></span><span class="hop-live" data-lang-fr="● en cours" data-lang-en="● ongoing">● en cours</span></div>
+                <h3 data-lang-fr="Stagiaire Unity Programmer" data-lang-en="Unity Programmer Intern">Stagiaire Unity Programmer</h3>
+                <p class="hop-desc" data-lang-fr="Portage de jeux Unity vers le web (HTML5) avec des agents IA (Claude Code). Je dirige chaque projet de bout en bout : game design, découpage des tâches, tests et validation de chaque version livrée." data-lang-en="Porting Unity games to the web (HTML5) with AI agents (Claude Code). I run each project end to end: game design, task planning, testing and sign-off on every build we ship.">Portage de jeux Unity vers le web (HTML5) avec des agents IA (Claude Code). Je dirige chaque projet de bout en bout : game design, découpage des tâches, tests et validation de chaque version livrée.</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer id="contact" class="footer-x fx-center">
+    <div class="fx-inner">
+      <span class="hud-lbl fx-pre">// 05 — contact</span>
+      <div class="fx-title">
+        <span class="fx-l1" data-lang-fr="Établissons" data-lang-en="Let's establish">Établissons</span>
+        <span class="fx-l2" data-lang-fr="la connexion." data-lang-en="a connection.">la connexion.</span>
+      </div>
+      <div class="fx-links">
+        <a class="fx-tile cut" href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" rel="noopener"><small>01</small><b>LinkedIn</b><span>↗</span></a>
+        <a class="fx-tile cut" href="https://github.com/leikyz" target="_blank" rel="noopener"><small>02</small><b>GitHub</b><span>↗</span></a>
+        <a class="fx-tile cut" href="mailto:leikyz17@outlook.com"><small>03</small><b>Mail</b><span>→</span></a>
+      </div>
+      <div class="fx-bottom hud-lbl">
+        <span>© 2026 Mateo Scarpetta · France</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page XP bar (fills with scroll, levels up per section) -->
+  <div class="xp-hud" id="xp-hud" aria-hidden="true">
+    <div class="xp-hud-bar"><i id="xp-fill"></i></div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top" title="Retour en haut" data-lang-fr-title="Retour en haut" data-lang-en-title="Back to top">&#8679;</a>
+
+  <script>
+    // Back to Top Button Logic
+    const backToTopButton = document.querySelector(".back-to-top");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        backToTopButton.classList.add("visible");
+      } else {
+        backToTopButton.classList.remove("visible");
+      }
+    });
+  </script>
+  
+  <!-- Main Application Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+
+      // --- Responsive Menu ---
+      const menuToggle = document.getElementById('menu-toggle');
+      const mainNav = document.getElementById('main-nav');
+
+      // Clone social icons and lang switcher for mobile menu
+      const mobileOnlyContainer = document.querySelector('.mobile-only-container');
+      if (mobileOnlyContainer) {
+        const socialIcons = document.querySelector('header .social-icons').cloneNode(true);
+        const langToggle = document.querySelector('header .lang-toggle').cloneNode(true);
+        mobileOnlyContainer.appendChild(langToggle);
+        mobileOnlyContainer.appendChild(socialIcons);
+      }
+
+      menuToggle.addEventListener('click', function () {
+        const isActive = mainNav.classList.toggle('active');
+        this.setAttribute('aria-expanded', isActive);
+      });
+
+      // Close menu when a navigation link (not a language button) is clicked
+      mainNav.addEventListener('click', (e) => {
+        // Only close if a navigation link is clicked, not the language toggle
+        if (e.target.closest('a') && !e.target.closest('.lang-toggle')) {
+          mainNav.classList.remove('active');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // --- Language Switcher ---
+      (function setupLangSwitcher() {
+        const translatableElements = document.querySelectorAll('[data-lang-fr], [data-lang-en]');
+        const viewMoreButton = document.getElementById('view-more-projects');
+        const langToggles = document.querySelectorAll('.lang-toggle');
+
+        const setLanguage = (lang) => {
+          translatableElements.forEach(el => {
+            const key = 'lang' + lang.charAt(0).toUpperCase() + lang.slice(1);
+            if (el.dataset[key]) {
+              el.innerHTML = el.dataset[key];
+            }
+            if (el.dataset[key.toLowerCase() + 'Title']) {
+              el.title = el.dataset[key + 'Title'];
+            }
+          });
+
+          if (viewMoreButton) {
+            const isShowingMore = viewMoreButton.classList.contains('showing-less');
+            const textKey = isShowingMore ? `lang${lang.charAt(0).toUpperCase() + lang.slice(1)}Text` : `lang${lang.charAt(0).toUpperCase() + lang.slice(1)}`;
+            viewMoreButton.textContent = viewMoreButton.dataset[textKey];
+          }
+
+          document.documentElement.lang = lang;
+
+          localStorage.setItem('language', lang);
+          
+          // Update toggle state — class only when FR is active (EN is the default)
+          langToggles.forEach(toggle => {
+            if (lang === 'fr') {
+              toggle.classList.add('lang-fr');
+            } else {
+              toggle.classList.remove('lang-fr');
+            }
+          });
+        };
+
+        document.body.addEventListener('click', function(e) {
+            if (e.target.closest('.lang-toggle')) {
+                const currentLang = localStorage.getItem('language') || 'en';
+                const newLang = currentLang === 'fr' ? 'en' : 'fr';
+                setLanguage(newLang);
+            }
+        });
+
+        const initialLang = localStorage.getItem('language') || 'en';
+        setLanguage(initialLang);
+      })();
+
+      // --- View More/Less Projects ---
+      (function setupViewMore() {
+        const viewMoreBtn = document.getElementById('view-more-projects');
+        const hiddenProjects = document.querySelectorAll('.project-hidden');
+        if (!viewMoreBtn) return;
+
+        viewMoreBtn.addEventListener('click', function () {
+          this.classList.toggle('showing-less');
+          // The language switcher will handle updating the button text
+          const currentLang = localStorage.getItem('language') || 'fr';
+          const isShowingMore = this.classList.contains('showing-less');
+          const textKey = isShowingMore ? `lang${currentLang.charAt(0).toUpperCase() + currentLang.slice(1)}Text` : `lang${currentLang.charAt(0).toUpperCase() + currentLang.slice(1)}`;
+          this.textContent = this.dataset[textKey];
+
+          hiddenProjects.forEach(project => {
+            project.classList.toggle('visible');
+          });
+        });
+      })();
+
+      // --- Active Nav Link on Scroll ---
+      (function setupScrollSpy() {
+        const navLinks = document.querySelectorAll('#main-nav a[href^="#"]');
+        // Build list from nav links (catches #skills div too), sorted by page position
+        const trackedEls = [...navLinks]
+          .map(l => document.getElementById(l.getAttribute('href').slice(1)))
+          .filter(Boolean)
+          .sort((a, b) => (a.getBoundingClientRect().top + window.scrollY) - (b.getBoundingClientRect().top + window.scrollY));
+
+        const onScroll = () => {
+          let currentSectionId = '';
+          const scrollY = window.scrollY;
+          const windowHeight = window.innerHeight;
+          const bodyHeight = document.body.offsetHeight;
+
+          if ((scrollY + windowHeight) >= bodyHeight - 2) {
+            currentSectionId = 'contact';
+          } else {
+            for (let i = trackedEls.length - 1; i >= 0; i--) {
+              const el = trackedEls[i];
+              const top = el.getBoundingClientRect().top + scrollY;
+              if (scrollY >= top - 150) {
+                currentSectionId = el.id;
+                break;
+              }
+            }
+          }
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + currentSectionId);
+          });
+        };
+
+        window.addEventListener('scroll', onScroll);
+        onScroll(); // Initial check
+      })();
+
+      // --- IDE Workspace tab switching ---
+      (function setupIdeTabs() {
+        const tabs = document.querySelectorAll('.ide-tab');
+        const panels = document.querySelectorAll('.ide-panel');
+        if (!tabs.length || !panels.length) return;
+
+        tabs.forEach(tab => {
+          tab.addEventListener('click', () => {
+            const target = tab.dataset.bundle;
+            tabs.forEach(t => {
+              const isActive = t === tab;
+              t.classList.toggle('active', isActive);
+              t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            });
+            panels.forEach(p => {
+              p.classList.toggle('active', p.dataset.bundle === target);
+            });
+          });
+        });
+
+        // Keyboard navigation between tabs
+        const tabBar = document.querySelector('.ide-tabs');
+        if (tabBar) {
+          tabBar.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            const activeTab = document.querySelector('.ide-tab.active');
+            if (!activeTab) return;
+            const arr = [...tabs];
+            const idx = arr.indexOf(activeTab);
+            const next = e.key === 'ArrowRight'
+              ? arr[(idx + 1) % arr.length]
+              : arr[(idx - 1 + arr.length) % arr.length];
+            next.click();
+            next.focus();
+          });
+        }
+      })();
+
+      // --- Skills strip toggle (collapsible chip cloud under About) ---
+      (function setupSkillsStrip() {
+        const toggle = document.querySelector('.skills-strip-toggle');
+        const cloud = document.querySelector('.skills-strip-cloud');
+        const toggleText = document.querySelector('.skills-strip-toggle-text');
+        if (!toggle || !cloud) return;
+
+        function setExpanded(expanded) {
+          toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+          if (expanded) {
+            cloud.removeAttribute('hidden');
+            // Smooth height transition: read scroll height, set it, then clear after transition
+            cloud.style.maxHeight = cloud.scrollHeight + 'px';
+            cloud.style.opacity = '1';
+          } else {
+            cloud.style.maxHeight = '0px';
+            cloud.style.opacity = '0';
+            // Hide after the transition so it leaves the layout
+            setTimeout(() => {
+              if (toggle.getAttribute('aria-expanded') === 'false') {
+                cloud.setAttribute('hidden', '');
+              }
+            }, 350);
+          }
+          // Update label text using data-lang attrs that are language-aware
+          if (toggleText) {
+            const labelKey = expanded ? 'expanded' : 'collapsed';
+            const fr = expanded ? 'masquer' : 'tout afficher';
+            const en = expanded ? 'hide' : 'show all';
+            toggleText.dataset.langFr = fr;
+            toggleText.dataset.langEn = en;
+            const currentLang = (function(){ try { return localStorage.getItem('language'); } catch(e) { return null; }})() || 'en';
+            toggleText.textContent = currentLang === 'fr' ? fr : en;
+          }
+        }
+
+        toggle.addEventListener('click', () => {
+          const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+          setExpanded(!isExpanded);
+        });
+      })();
+
+      // --- Hero: role line under the photo, a 3D prism that spins between titles ---
+      (function setupHeroRoles() {
+        const el = document.getElementById('hero-typed');
+        if (!el) return;
+        const words = ['Gameplay Programmer', 'Network Programmer', 'Unreal Programmer', 'Unity Programmer'];
+        el.classList.add('role-prism');
+        el.innerHTML = words.map((w, i) =>
+          '<span class="role-face" style="--i:' + i + '">' + w + '</span>').join('');
+        const faces = el.querySelectorAll('.role-face');
+        let step = 0;
+        faces[0].classList.add('on');
+        setInterval(() => {
+          faces[step % words.length].classList.remove('on');
+          step++;
+          el.style.setProperty('--step', step);
+          faces[step % words.length].classList.add('on');
+          el.classList.remove('spin'); void el.offsetWidth; el.classList.add('spin');
+        }, 2400);
+      })();
+
+      // --- Hero photo: a light arc on the frame + a soft glow that follow the cursor with inertia ---
+      (function setupPlayerHover() {
+        const wrap = document.querySelector('.player-wrap');
+        if (!wrap || window.matchMedia('(hover: none), (prefers-reduced-motion: reduce)').matches) return;
+        const photo = wrap.querySelector('.player-photo');
+        let tx = 0, ty = 0, th = 0, x = 0, y = 0, h = 0, raf = 0;
+        const tick = () => {
+          x += (tx - x) * 0.08; y += (ty - y) * 0.08; h += (th - h) * 0.07;
+          wrap.style.setProperty('--px', x.toFixed(4));
+          wrap.style.setProperty('--py', y.toFixed(4));
+          wrap.style.setProperty('--h', h.toFixed(4));
+          if (Math.abs(x) + Math.abs(y) > 0.02) wrap.style.setProperty('--ang', (Math.atan2(x, -y) * 180 / Math.PI).toFixed(1) + 'deg');
+          if (Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(th - h) > 0.001) raf = requestAnimationFrame(tick);
+          else raf = 0;
+        };
+        const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
+        wrap.addEventListener('pointermove', (e) => {
+          const r = photo.getBoundingClientRect();
+          tx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+          ty = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+          th = 1; kick();
+        });
+        wrap.addEventListener('pointerleave', () => { tx = 0; ty = 0; th = 0; kick(); });
+      })();
+
+      // --- "All projects" toggle under the bento grid ---
+      (function setupAllProjects() {
+        const btn = document.getElementById('all-projects-toggle');
+        const list = document.getElementById('more-projects');
+        if (!btn || !list) return;
+        btn.addEventListener('click', () => {
+          const open = list.hasAttribute('hidden');
+          list.toggleAttribute('hidden', !open);
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          const fr = open ? 'masquer ↑' : 'tous les projets →';
+          const en = open ? 'hide ↑' : 'all projects →';
+          btn.dataset.langFr = fr;
+          btn.dataset.langEn = en;
+          btn.textContent = document.documentElement.lang === 'fr' ? fr : en;
+        });
+      })();
+
+      // --- Project cards are now links to separate pages, no modal needed ---
+    });
+  </script>
+  <script src="/assets/js/cv-geo.js"></script>
+
+  <script src="/assets/js/net-bg.js?v=20261211"></script>
+  <script src="/assets/js/scroll-fx.js?v=20261211"></script>
+  <script src="/assets/js/routes.js?v=20261211"></script>
+</body>
+</html>

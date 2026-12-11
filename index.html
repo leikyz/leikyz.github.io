@@ -2,15 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <link rel="canonical" href="https://leikyz.github.io/" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mateo Scarpetta - Portfolio</title>
-  <link rel="stylesheet" href="style/style.css" />
+  <title>Mateo Scarpetta — Game Programmer</title>
+  <meta name="description" content="Portfolio de Mateo Scarpetta, programmeur jeu vidéo : réseau et multijoueur, gameplay, Unreal Engine 5, Unity, C++ et C#." />
+  <link rel="stylesheet" href="/style/style.css?v=20261211" />
+  <link rel="stylesheet" href="/style/theme.css?v=20261224" />
+  <link rel="stylesheet" href="/style/header-c.css?v=20261211" />
+  <script>
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fx-on');
+    // Opened on /about, /stack…: hide the page until routes.js has jumped to the section.
+    if (/^\/(about|projects|stack|experience|contact)\/?$/.test(location.pathname)) document.documentElement.classList.add('route-jump');
+  </script>
+  <style>html.route-jump body { visibility: hidden; }</style>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#08090b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mateo Scarpetta" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Mateo Scarpetta — Game Programmer" />
+  <meta property="og:description" content="Portfolio de Mateo Scarpetta, programmeur jeu vidéo : réseau et multijoueur, gameplay, Unreal Engine 5, Unity, C++ et C#." />
+  <meta property="og:url" content="https://leikyz.github.io/" />
+  <meta property="og:image" content="https://leikyz.github.io/assets/images/og/home.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body>
-  <header>
+
+  <header class="hdr-c">
   <div class="container">
     <a href="#about" class="nav-logo">
-      <span class="logo-bracket">&lt;</span>MS<span class="logo-slash"> /</span><span class="logo-bracket">&gt;</span>
+      <i class="logo-diamond"></i>MS<b>//</b><span class="logo-cmt">SCARPETTA</span>
     </a>
 
     <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
@@ -20,11 +45,11 @@
     </button>
 
     <nav id="main-nav">
-      <a href="#about"><span class="nav-num">01.</span><span data-lang-fr="À propos" data-lang-en="About">À propos</span></a>
-      <a href="#projects"><span class="nav-num">02.</span><span data-lang-fr="Projets" data-lang-en="Projects">Projets</span></a>
-      <a href="#skills"><span class="nav-num">03.</span><span data-lang-fr="Compétences" data-lang-en="Skills">Compétences</span></a>
-      <a href="#experience"><span class="nav-num">04.</span><span data-lang-fr="Parcours" data-lang-en="Experience">Parcours</span></a>
-      <a href="#contact"><span class="nav-num">05.</span><span data-lang-fr="Contact" data-lang-en="Contact">Contact</span></a>
+      <a href="#about"><span class="nav-num">01</span><span data-lang-fr="Profil" data-lang-en="Profile">Profil</span></a>
+      <a href="#projects"><span class="nav-num">02</span><span data-lang-fr="Projets" data-lang-en="Projects">Projets</span></a>
+      <a href="#skills"><span class="nav-num">03</span><span data-lang-fr="Stack" data-lang-en="Stack">Stack</span></a>
+      <a href="#experience"><span class="nav-num">04</span><span data-lang-fr="Parcours" data-lang-en="Experience">Parcours</span></a>
+      <a href="#contact"><span class="nav-num">05</span><span data-lang-fr="Contact" data-lang-en="Contact">Contact</span></a>
       <!-- Mobile only -->
       <div class="mobile-only-container"></div>
     </nav>
@@ -37,16 +62,16 @@
       </div>
       <div class="social-icons">
         <a href="https://github.com/leikyz" target="_blank" title="GitHub">
-          <img src="assets/images/icon/github.png" alt="GitHub Icon">
+          <img src="/assets/images/icon/github.png" alt="GitHub Icon">
         </a>
         <a href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" title="LinkedIn">
-          <img src="assets/images/icon/linkedin.png" alt="LinkedIn Icon">
+          <img src="/assets/images/icon/linkedin.png" alt="LinkedIn Icon">
         </a>
-        <a href="assets/CV%20FR.pdf" target="_blank" title="CV" class="cv-link" data-cv-fr="assets/CV%20FR.pdf" data-cv-en="assets/CV%20EN.pdf">
-          <img src="assets/images/icon/cv.png" alt="CV Icon" class="cv-icon-img">
+        <a href="/assets/CV%20FR.pdf" target="_blank" title="CV" class="cv-link" data-cv-fr="/assets/CV%20FR.pdf" data-cv-en="/assets/CV%20EN.pdf">
+          <img src="/assets/images/icon/cv.png" alt="CV Icon" class="cv-icon-img">
         </a>
         <a href="mailto:leikyz17@outlook.com" title="Email">
-          <img src="assets/images/icon/email.png" alt="Mail Icon">
+          <img src="/assets/images/icon/email.png" alt="Mail Icon">
         </a>
       </div>
     </div>
@@ -57,949 +82,296 @@
   <main>
     <!-- ABOUT -->
     <section id="about" class="section about">
-      <div class="about-terminal-line">
-        <span class="terminal-path">~/portfolio</span><span class="terminal-cmd"> $ ./about.sh</span><span class="terminal-cursor">_</span>
-      </div>
-
-      <div class="about-layout">
-        <div class="about-left">
-          <div class="profile-wrapper">
-            <div class="macos-window">
-              <div class="macos-titlebar">
-                <div class="macos-dots">
-                  <span class="dot dot-red"></span>
-                  <span class="dot dot-yellow"></span>
-                  <span class="dot dot-green"></span>
-                </div>
-                <span class="macos-title">mateo.jpg</span>
-              </div>
-              <div class="macos-content">
-                <img src="assets/images/me.png" alt="Mateo Scarpetta" class="profile-pic" />
-              </div>
-            </div>
-            <div class="profile-badge">
-              <span class="badge-dot"></span>
-              <span data-lang-fr="Open to work" data-lang-en="Open to work">Open to work</span>
-            </div>
+      <div class="hero">
+        <div class="hero-text">
+          <h1 class="hero-name"><span class="n1">Mateo</span><span class="n2" data-t="Scarpetta">Scarpetta</span></h1>
+          <p class="hero-lead" data-lang-fr="Programmeur polyvalent, de l'architecture au gameplay, passionné par les jeux &lt;b&gt;online&lt;/b&gt;." data-lang-en="Versatile French programmer working from architecture to gameplay, with a passion for &lt;b&gt;online&lt;/b&gt; games.">Programmeur polyvalent, de l'architecture au gameplay, passionné par les jeux <b>online</b>.</p>
+          <div class="hero-stack" aria-label="Stack">
+            <div class="hs-node"><small>Gameplay</small><b>Unreal · Unity</b></div>
+            <span class="hs-link" aria-hidden="true"><i></i></span>
+            <div class="hs-node main"><small data-lang-fr="Réseau ★" data-lang-en="Network ★">Réseau ★</small><b>Netcode · UDP/TCP</b></div>
+            <span class="hs-link" aria-hidden="true"><i></i></span>
+            <div class="hs-node"><small data-lang-fr="Langages" data-lang-en="Languages">Langages</small><b>C++ · C#</b></div>
+          </div>
+          <div class="hero-ctas">
+            <a class="hero-btn primary cut" href="#projects"><span data-lang-fr="Voir les projets" data-lang-en="See projects">Voir les projets</span> <kbd>↵</kbd></a>
+            <a class="hero-btn cut cv-link ghost" href="/assets/CV%20FR.pdf" target="_blank" data-cv-fr="/assets/CV%20FR.pdf" data-cv-en="/assets/CV%20EN.pdf">CV <kbd>PDF</kbd></a>
           </div>
         </div>
 
-        <div class="about-right">
-          <h1 class="about-name">Mateo Scarpetta</h1>
-          <p class="about-role" data-lang-fr="Développeur Gameplay &amp; Réseau" data-lang-en="Gameplay &amp; Network Developer">Développeur Gameplay &amp; Réseau</p>
-
-          <div class="about-divider"></div>
-
-          <p class="about-bio" data-lang-fr="Programmeur passionné, je me spécialise dans la programmation <strong>gameplay</strong> et les <strong>systèmes réseau</strong>. À l'aise en C++ comme en C#, je conçois des solutions robustes, de l'architecture de code haute performance à l'optimisation de la synchronisation temps réel. Mon approche consiste à transformer des défis techniques complexes en code propre, performant et fiable." data-lang-en="As a passionate programmer, I specialize in <strong>gameplay</strong> and <strong>network systems</strong> programming. Comfortable with both C++ and C#, I design robust solutions, from high-performance code architecture to real-time synchronization optimization. My approach is to turn complex technical challenges into clean, high-performance, and reliable code.">
-            Programmeur passionné, je me spécialise dans la programmation <strong>gameplay</strong> et les <strong>systèmes réseau</strong>. À l'aise en C++ comme en C#, je conçois des solutions robustes, de l'architecture de code haute performance à l'optimisation de la synchronisation temps réel. Mon approche consiste à transformer des défis techniques complexes en code propre, performant et fiable.
-          </p>
-
-          <div class="about-tags">
-            <span class="dev-tag">C++</span>
-            <span class="dev-tag">C#</span>
-            <span class="dev-tag">Go</span>
-            <span class="dev-tag">Unreal Engine 5</span>
-            <span class="dev-tag">Unity</span>
-            <span class="dev-tag" data-lang-fr="Réseau" data-lang-en="Network">Réseau</span>
+        <div class="player-wrap">
+        <div class="player-card">
+          <span class="player-glow" aria-hidden="true"></span>
+          <div class="player-photo">
+            <img src="/assets/images/profile.webp" alt="Mateo Scarpetta" />
           </div>
+          <span class="vf tl" aria-hidden="true"></span><span class="vf tr" aria-hidden="true"></span>
+          <span class="vf bl" aria-hidden="true"></span><span class="vf br" aria-hidden="true"></span>
+          <div class="hero-status player-status"><i></i><span data-lang-fr="Ouvert aux opportunités en &lt;b&gt;2027&lt;/b&gt;" data-lang-en="Open to opportunities in &lt;b&gt;2027&lt;/b&gt;">Ouvert aux opportunités en <b>2027</b></span></div>
+          <div class="player-meters">
+            <div class="meter hud-lbl"><label>Unity</label><i style="--v:90%"></i></div>
+            <div class="meter hud-lbl"><label>C#</label><i style="--v:90%"></i></div>
+            <div class="meter hud-lbl alt"><label>Unreal</label><i style="--v:85%"></i></div>
+            <div class="meter hud-lbl alt"><label>C++</label><i style="--v:85%"></i></div>
+          </div>
+        </div>
+          <p class="hero-role player-role"><span class="hero-typed" id="hero-typed"></span></p>
         </div>
       </div>
 
-      <div class="about-stats">
-        <div class="about-stat">
-          <span class="stat-num">Unity</span>
-          <span class="stat-label" data-lang-fr="depuis 2020" data-lang-en="since 2020">depuis 2020</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="about-stat">
-          <span class="stat-num">Unreal</span>
-          <span class="stat-label" data-lang-fr="depuis 2025" data-lang-en="since 2025">depuis 2025</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="about-stat">
-          <span class="stat-num">5+</span>
-          <span class="stat-label" data-lang-fr="projets réalisés" data-lang-en="projects shipped">projets réalisés</span>
-        </div>
-      </div>
 
-      <!-- ===== Skills strip (was a separate section, now anchored under About) ===== -->
-      <div id="skills" class="skills-strip">
-        <div class="skills-strip-header">
-          <span class="skills-strip-label">
-            <span class="skills-strip-prefix">~/</span><span data-lang-fr="compétences" data-lang-en="skills">compétences</span>
-          </span>
-          <button class="skills-strip-toggle" type="button" aria-expanded="false" aria-controls="skills-cloud">
-            <span class="skills-strip-toggle-text" data-lang-fr="tout afficher" data-lang-en="show all">tout afficher</span>
-            <span class="skills-strip-toggle-icon">▾</span>
-          </button>
-        </div>
-
-        <!-- Core specialties row — always visible -->
-        <div class="skills-strip-core">
-          <span class="skills-strip-core-label">
-            <span class="sk-chip-star">★</span>
-            <span data-lang-fr="spécialités" data-lang-en="core specialties">spécialités</span>
-          </span>
-          <div class="skills-strip-core-chips">
-            <span class="sk-chip is-core" data-lang-fr="Réseau" data-lang-en="Networking">Réseau</span>
-            <span class="sk-chip is-core" data-lang-fr="Multijoueur" data-lang-en="Multiplayer">Multijoueur</span>
-            <span class="sk-chip is-core">Gameplay</span>
-            <span class="sk-chip is-core">C++</span>
-            <span class="sk-chip is-core">C#</span>
-            <span class="sk-chip is-core">Unreal</span>
-            <span class="sk-chip is-core">Unity</span>
-          </div>
-        </div>
-
-        <!-- Full chip cloud — collapsed by default -->
-        <div class="skills-strip-cloud" id="skills-cloud" hidden>
-          <div class="skills-strip-categories">
-
-            <div class="skills-cat">
-              <span class="skills-cat-label" data-lang-fr="// langages" data-lang-en="// languages">// langages</span>
-              <div class="skills-cat-chips">
-                <span class="sk-chip">C++</span>
-                <span class="sk-chip">C#</span>
-                <span class="sk-chip">Go</span>
-                <span class="sk-chip">Java</span>
-                <span class="sk-chip">PHP</span>
-                <span class="sk-chip">MySQL</span>
-              </div>
-            </div>
-
-            <div class="skills-cat">
-              <span class="skills-cat-label" data-lang-fr="// moteurs" data-lang-en="// engines">// moteurs</span>
-              <div class="skills-cat-chips">
-                <span class="sk-chip">Unreal Engine</span>
-                <span class="sk-chip">Unity</span>
-                <span class="sk-chip">SFML</span>
-                <span class="sk-chip">WPF</span>
-              </div>
-            </div>
-
-            <div class="skills-cat">
-              <span class="skills-cat-label" data-lang-fr="// réseau · multijoueur" data-lang-en="// networking · multiplayer">// réseau · multijoueur</span>
-              <div class="skills-cat-chips">
-                <span class="sk-chip">UDP/TCP</span>
-                <span class="sk-chip">Client/Server</span>
-                <span class="sk-chip">Server Authority</span>
-                <span class="sk-chip">Serialization</span>
-                <span class="sk-chip">Netcode</span>
-                <span class="sk-chip">Lobby</span>
-                <span class="sk-chip">Prediction</span>
-                <span class="sk-chip">Matchmaking</span>
-                <span class="sk-chip">Multithreading</span>
-              </div>
-            </div>
-
-            <div class="skills-cat">
-              <span class="skills-cat-label" data-lang-fr="// gameplay" data-lang-en="// gameplay">// gameplay</span>
-              <div class="skills-cat-chips">
-                <span class="sk-chip" data-lang-fr="Architecture moteur" data-lang-en="Engine Architecture">Architecture moteur</span>
-                <span class="sk-chip">Physics</span>
-                <span class="sk-chip">ECS</span>
-                <span class="sk-chip" data-lang-fr="Anim. procédurale" data-lang-en="Procedural Animation">Anim. procédurale</span>
-              </div>
-            </div>
-
-            <div class="skills-cat">
-              <span class="skills-cat-label" data-lang-fr="// outils" data-lang-en="// tools">// outils</span>
-              <div class="skills-cat-chips">
-                <span class="sk-chip">Git</span>
-                <span class="sk-chip">SVN</span>
-                <span class="sk-chip">Wwise</span>
-                <span class="sk-chip">Visual Studio</span>
-              </div>
-            </div>
-
-            <div class="skills-cat">
-              <span class="skills-cat-label" data-lang-fr="// humain" data-lang-en="// soft skills">// humain</span>
-              <div class="skills-cat-chips">
-                <span class="sk-chip" data-lang-fr="Français — Natif" data-lang-en="French — Native">Français — Natif</span>
-                <span class="sk-chip" data-lang-fr="Anglais — B2" data-lang-en="English — B2">Anglais — B2</span>
-                <span class="sk-chip" data-lang-fr="Travail d'équipe" data-lang-en="Teamwork">Travail d'équipe</span>
-                <span class="sk-chip" data-lang-fr="Méthodes Agiles" data-lang-en="Agile">Méthodes Agiles</span>
-                <span class="sk-chip" data-lang-fr="Auto-formation" data-lang-en="Self-taught">Auto-formation</span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
     </section>
 
     <section id="projects" class="section projects">
-      <h2 data-lang-fr="Projets" data-lang-en="Projects">Projets</h2>
-
-      <!-- ===== IDE WORKSPACE: All bundles as tabs in one macOS-style window ===== -->
-      <div class="ide-workspace">
-        <!-- macOS titlebar -->
-        <div class="ide-titlebar">
-          <div class="ide-dots">
-            <span class="dot dot-red"></span>
-            <span class="dot dot-yellow"></span>
-            <span class="dot dot-green"></span>
-          </div>
-          <span class="ide-title">workspace.code</span>
-          <span class="ide-status" data-lang-fr="● en cours" data-lang-en="● live">● en cours</span>
-        </div>
-
-        <!-- Tab bar -->
-        <div class="ide-tabs" role="tablist">
-          <button class="ide-tab active"
-                  role="tab"
-                  data-bundle="multiplayer-ecosystem"
-                  aria-selected="true">
-            <span class="ide-tab-icon">●</span>
-            <span class="ide-tab-name">multiplayer-ecosystem</span>
-            <span class="ide-tab-ext">.bundle</span>
-            <span class="ide-tab-count">3</span>
-          </button>
-          <button class="ide-tab"
-                  role="tab"
-                  data-bundle="heist-day"
-                  aria-selected="false">
-            <span class="ide-tab-icon">●</span>
-            <span class="ide-tab-name">heist-day</span>
-            <span class="ide-tab-ext">.bundle</span>
-            <span class="ide-tab-count">2</span>
-          </button>
-          <button class="ide-tab"
-                  role="tab"
-                  data-bundle="featured"
-                  aria-selected="false">
-            <span class="ide-tab-icon ide-tab-icon-star">★</span>
-            <span class="ide-tab-name" data-lang-fr="featured" data-lang-en="featured">featured</span>
-            <span class="ide-tab-ext">.featured</span>
-            <span class="ide-tab-count">1</span>
-          </button>
-          <div class="ide-tabs-spacer"></div>
-        </div>
-
-        <!-- Tab panels -->
-        <div class="ide-panels">
-
-          <!-- Panel: Multiplayer Ecosystem -->
-          <div class="ide-panel active"
-               role="tabpanel"
-               data-bundle="multiplayer-ecosystem">
-            <div class="ide-panel-header">
-              <div class="ide-terminal-line">
-                <span class="term-path">~/projects/multiplayer-ecosystem</span><span class="term-cmd"> $ ls </span><span class="term-flag">--story</span><span class="term-cursor">_</span>
-              </div>
-              <div class="ide-panel-meta">
-                <div class="ide-panel-title-block">
-                  <h3 class="ide-panel-title"
-                      data-lang-fr="LKZ Multiplayer Ecosystem"
-                      data-lang-en="LKZ Multiplayer Ecosystem">LKZ Multiplayer Ecosystem</h3>
-                  <p class="ide-panel-desc"
-                     data-lang-fr="Trois projets, un seul système, en solo. Un moteur réseau C++ multithread (TCP/UDP), un backend Go pour les services en ligne, et un TPS multijoueur qui fait tourner le tout — chaque pièce conçue de zéro, toutes connectées."
-                     data-lang-en="Three projects, one system, built solo. A multithreaded C++ network engine (TCP/UDP), a Go backend for online services, and a multiplayer TPS that ties it all together — each piece built from scratch, all connected.">
-                    Trois projets, un seul système, en solo. Un moteur réseau C++ multithread (TCP/UDP), un backend Go pour les services en ligne, et un TPS multijoueur qui fait tourner le tout — chaque pièce conçue de zéro, toutes connectées.
-                  </p>
-                  <!-- Architecture sketch -->
-                  <div class="ide-arch-flow" aria-label="Architecture flow">
-                    <div class="ide-arch-node">
-                      <span class="ide-arch-label">LKZ Network</span>
-                      <span class="ide-arch-sub" data-lang-fr="moteur" data-lang-en="engine">moteur</span>
-                    </div>
-                    <span class="ide-arch-connector" aria-hidden="true">━━▶</span>
-                    <div class="ide-arch-node">
-                      <span class="ide-arch-label">LKZ Services</span>
-                      <span class="ide-arch-sub" data-lang-fr="backend Go" data-lang-en="Go backend">backend Go</span>
-                    </div>
-                    <span class="ide-arch-connector" aria-hidden="true">━━▶</span>
-                    <div class="ide-arch-node">
-                      <span class="ide-arch-label">LKZ Demo</span>
-                      <span class="ide-arch-sub" data-lang-fr="démo" data-lang-en="demo">démo</span>
-                    </div>
-                  </div>
-                  <!-- Role / Team / Year strip -->
-                  <div class="ide-panel-meta-row">
-                    <span class="ide-panel-meta-tag">
-                      <span class="ide-panel-meta-key" data-lang-fr="rôle" data-lang-en="role">rôle</span>
-                      <span class="ide-panel-meta-val" data-lang-fr="solo · architecte" data-lang-en="solo · architect">solo · architecte</span>
-                    </span>
-                    <span class="ide-panel-meta-tag">
-                      <span class="ide-panel-meta-key" data-lang-fr="équipe" data-lang-en="team">équipe</span>
-                      <span class="ide-panel-meta-val" data-lang-fr="1 personne" data-lang-en="1 person">1 personne</span>
-                    </span>
-                    <span class="ide-panel-meta-tag">
-                      <span class="ide-panel-meta-key" data-lang-fr="démarré" data-lang-en="started">démarré</span>
-                      <span class="ide-panel-meta-val">2025</span>
-                    </span>
-                  </div>
-                </div>
-                <div class="ide-panel-stack">
-                  <span>C++</span><span>C#</span><span>Go</span><span>Unity</span><span>UDP</span><span>TCP</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- File rows -->
-            <ul class="ide-file-list">
-              <li>
-                <a class="ide-file-row" href="projects/lkz-network">
-                  <span class="ide-file-num">01</span>
-                  <div class="ide-file-thumb">
-                    <img src="assets/images/projects/lkznetwork.png" alt="LKZ Network Engine">
-                  </div>
-                  <div class="ide-file-info">
-                    <div class="ide-file-titleline">
-                      <span class="ide-file-name">lkz_network</span><span class="ide-file-ext">.cpp</span>
-                      <span class="ide-file-step">step_01 // engine</span>
-                    </div>
-                    <h4 class="ide-file-display"
-                        data-lang-fr="LKZ Network Engine"
-                        data-lang-en="LKZ Network Engine">LKZ Network Engine</h4>
-                    <p class="ide-file-desc"
-                       data-lang-fr="Moteur réseau C++ multithread — synchronisation d'entités en temps réel, UDP+TCP, IOCP, ECS et navigation Recast."
-                       data-lang-en="Multithreaded C++ network engine — real-time entity sync, UDP+TCP, IOCP, ECS and Recast navigation.">
-                      Moteur réseau C++ multithread — synchronisation d'entités en temps réel, UDP+TCP, IOCP, ECS et navigation Recast.
-                    </p>
-                    <div class="ide-file-tags">
-                      <span class="tag">C++</span><span class="tag">TCP</span><span class="tag">UDP</span><span class="tag" data-lang-fr="Multithread" data-lang-en="Multithreaded">Multithread</span>
-                    </div>
-                  </div>
-                  <div class="ide-file-right">
-                    <span class="badge wip-badge">WIP</span>
-                    <div class="ide-file-arrow" aria-hidden="true">→</div>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a class="ide-file-row" href="projects/lkz-online-services">
-                  <span class="ide-file-num">02</span>
-                  <div class="ide-file-thumb">
-                    <img src="assets/images/projects/lkznetwork2.png" alt="LKZ Online Services">
-                  </div>
-                  <div class="ide-file-info">
-                    <div class="ide-file-titleline">
-                      <span class="ide-file-name">online_services</span><span class="ide-file-ext">.go</span>
-                      <span class="ide-file-step">step_02 // services</span>
-                    </div>
-                    <h4 class="ide-file-display"
-                        data-lang-fr="LKZ Online Services"
-                        data-lang-en="LKZ Online Services">LKZ Online Services</h4>
-                    <p class="ide-file-desc"
-                       data-lang-fr="Backend Go TCP/SSL — sessions, matchmaking et pont entre le jeu et LKZ Network Engine."
-                       data-lang-en="Go TCP/SSL backend — sessions, matchmaking and bridge between the game and LKZ Network Engine.">
-                      Backend Go TCP/SSL — sessions, matchmaking et pont entre le jeu et LKZ Network Engine.
-                    </p>
-                    <div class="ide-file-tags">
-                      <span class="tag">Go</span><span class="tag">REST API</span><span class="tag" data-lang-fr="Backend" data-lang-en="Backend">Backend</span>
-                    </div>
-                  </div>
-                  <div class="ide-file-right">
-                    <span class="badge wip-badge">WIP</span>
-                    <div class="ide-file-arrow" aria-hidden="true">→</div>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a class="ide-file-row" href="projects/lkz-demo">
-                  <span class="ide-file-num">03</span>
-                  <div class="ide-file-thumb">
-                    <img src="assets/images/projects/lkz-demo.png" alt="LKZ Demo">
-                  </div>
-                  <div class="ide-file-info">
-                    <div class="ide-file-titleline">
-                      <span class="ide-file-name">lkz_demo</span><span class="ide-file-ext">.unity</span>
-                      <span class="ide-file-step">step_03 // demo</span>
-                    </div>
-                    <h4 class="ide-file-display"
-                        data-lang-fr="LKZ Demo"
-                        data-lang-en="LKZ Demo">LKZ Demo</h4>
-                    <p class="ide-file-desc"
-                       data-lang-fr="Sandbox TPS Unity — carte playground avec console complète affichant les métriques du moteur réseau en temps réel."
-                       data-lang-en="Unity TPS sandbox — playground map with full console displaying real-time network engine metrics.">
-                      Sandbox TPS Unity — carte playground avec console complète affichant les métriques du moteur réseau en temps réel.
-                    </p>
-                    <div class="ide-file-tags">
-                      <span class="tag">C#</span><span class="tag">Unity</span><span class="tag">Networking</span>
-                    </div>
-                  </div>
-                  <div class="ide-file-right">
-                    <span class="badge wip-badge">WIP</span>
-                    <div class="ide-file-arrow" aria-hidden="true">→</div>
-                  </div>
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Panel: Heist Day -->
-          <div class="ide-panel"
-               role="tabpanel"
-               data-bundle="heist-day">
-            <div class="ide-panel-header">
-              <div class="ide-terminal-line">
-                <span class="term-path">~/projects/heist-day</span><span class="term-cmd"> $ ls </span><span class="term-flag">--story</span><span class="term-cursor">_</span>
-              </div>
-              <div class="ide-panel-meta">
-                <div class="ide-panel-title-block">
-                  <h3 class="ide-panel-title">Heist Day</h3>
-                  <p class="ide-panel-desc"
-                     data-lang-fr="Shooter 2v2 dans un musée à Paris, utilisant un backend externe en Go pour le matchmaking et le management des serveurs de jeu. 6 membres (4 développeurs, 2 artistes) — 2,5 mois de développement."
-                     data-lang-en="2v2 shooter set in a Paris museum, with a Go matchmaking backend. 6 members (4 developers, 2 artists) — 2.5 months of development.">
-                    Shooter 2v2 dans un musée à Paris, utilisant un backend externe en Go pour le matchmaking et le management des serveurs de jeu. 6 membres (4 développeurs, 2 artistes) — 2,5 mois de développement.
-                  </p>
-                  <!-- Role / Team / Year strip -->
-                  <div class="ide-panel-meta-row">
-                    <span class="ide-panel-meta-tag">
-                      <span class="ide-panel-meta-key" data-lang-fr="rôle" data-lang-en="role">rôle</span>
-                      <span class="ide-panel-meta-val" data-lang-fr="Lead Dev · Réseau · Gameplay" data-lang-en="Lead Dev · Network · Gameplay">Lead Dev · Réseau · Gameplay</span>
-                    </span>
-                    <span class="ide-panel-meta-tag">
-                      <span class="ide-panel-meta-key" data-lang-fr="équipe" data-lang-en="team">équipe</span>
-                      <span class="ide-panel-meta-val" data-lang-fr="4 dev. · 2 artistes" data-lang-en="4 dev · 2 artists">4 dev. · 2 artistes</span>
-                    </span>
-                    <span class="ide-panel-meta-tag">
-                      <span class="ide-panel-meta-key" data-lang-fr="durée" data-lang-en="duration">durée</span>
-                      <span class="ide-panel-meta-val" data-lang-fr="2,5 mois" data-lang-en="2.5 months">2,5 mois</span>
-                    </span>
-                  </div>
-                </div>
-                <div class="ide-panel-stack">
-                  <span>C++</span><span>UE5</span><span>EOS</span><span>Go</span>
-                </div>
-              </div>
-            </div>
-
-            <ul class="ide-file-list">
-              <li>
-                <a class="ide-file-row" href="projects/heist-day">
-                  <span class="ide-file-num">01</span>
-                  <div class="ide-file-thumb">
-                    <img src="assets/images/projects/heist-day/Editor/presentation.png" alt="Heist Day">
-                  </div>
-                  <div class="ide-file-info">
-                    <div class="ide-file-titleline">
-                      <span class="ide-file-name">heist_day</span><span class="ide-file-ext">.uproject</span>
-                      <span class="ide-file-step">step_01 // game</span>
-                    </div>
-                    <h4 class="ide-file-display">Heist Day</h4>
-                    <p class="ide-file-desc"
-                       data-lang-fr="Shooter 2v2 en UE5 — réseau complet, EOS, destruction environnementale et matchmaking via backend Go custom."
-                       data-lang-en="2v2 UE5 shooter — full network, EOS, environmental destruction and matchmaking via custom Go backend.">
-                      Shooter 2v2 en UE5 — réseau complet, EOS, destruction environnementale et matchmaking via backend Go custom.
-                    </p>
-                    <div class="ide-file-tags">
-                      <span class="tag">C++</span><span class="tag">UE5</span><span class="tag">EOS</span><span class="tag">Multiplayer</span>
-                    </div>
-                  </div>
-                  <div class="ide-file-right">
-                    <span class="badge done-badge">Done</span>
-                    <div class="ide-file-arrow" aria-hidden="true">→</div>
-                  </div>
-                </a>
-              </li>
-              <li>
-                <a class="ide-file-row" href="projects/heist-day-matchmaker">
-                  <span class="ide-file-num">02</span>
-                  <div class="ide-file-thumb">
-                    <img src="assets/images/projects/heist-day-matchmaker.png" alt="heist-day-matchmaker">
-                  </div>
-                  <div class="ide-file-info">
-                    <div class="ide-file-titleline">
-                      <span class="ide-file-name">matchmaker</span><span class="ide-file-ext">.go</span>
-                      <span class="ide-file-step">step_02 // backend</span>
-                    </div>
-                    <h4 class="ide-file-display">heist-day-matchmaker</h4>
-                    <p class="ide-file-desc"
-                       data-lang-fr="Backend Go concurrent pour le matchmaking et l'orchestration des serveurs — REST API, Goroutines, Channels et Mutex."
-                       data-lang-en="Concurrent Go backend for matchmaking and server orchestration — REST API, Goroutines, Channels and Mutex.">
-                      Backend Go concurrent pour le matchmaking et l'orchestration des serveurs — REST API, Goroutines, Channels et Mutex.
-                    </p>
-                    <div class="ide-file-tags">
-                      <span class="tag">Go</span><span class="tag">REST API</span><span class="tag">Backend</span><span class="tag">Goroutines</span>
-                    </div>
-                  </div>
-                  <div class="ide-file-right">
-                    <span class="badge done-badge">Done</span>
-                    <div class="ide-file-arrow" aria-hidden="true">→</div>
-                  </div>
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Panel: Featured (standalone projects) -->
-          <div class="ide-panel"
-               role="tabpanel"
-               data-bundle="featured">
-            <div class="ide-panel-header">
-              <div class="ide-terminal-line">
-                <span class="term-path">~/projects/featured</span><span class="term-cmd"> $ ls </span><span class="term-flag">--featured</span><span class="term-cursor">_</span>
-              </div>
-              <div class="ide-panel-meta">
-                <div class="ide-panel-title-block">
-                  <h3 class="ide-panel-title"
-                      data-lang-fr="Projets Phares"
-                      data-lang-en="Featured Projects">Projets Phares</h3>
-                  <p class="ide-panel-desc"
-                     data-lang-fr="Mes projets les plus aboutis — toutes catégories confondues. Des productions complètes qui méritent leur propre vitrine."
-                     data-lang-en="My most polished projects — across all categories. Complete productions that deserve their own spotlight.">
-                    Mes projets les plus aboutis — toutes catégories confondues. Des productions complètes qui méritent leur propre vitrine.
-                  </p>
-                </div>
-                <div class="ide-panel-stack">
-                  <span>C#</span><span>Unity</span><span>ECS</span><span>Netcode for Entities</span><span>Wwise</span>
-                </div>
-              </div>
-            </div>
-
-            <ul class="ide-file-list">
-              <li>
-                <a class="ide-file-row" href="projects/extraction-z">
-                  <span class="ide-file-num">01</span>
-                  <div class="ide-file-thumb">
-                    <img src="assets/images/projects/extractionz/4.png" alt="Extraction Z">
-                  </div>
-                  <div class="ide-file-info">
-                    <div class="ide-file-titleline">
-                      <span class="ide-file-name">extraction_z</span><span class="ide-file-ext">.unity</span>
-                      <span class="ide-file-step">// featured</span>
-                    </div>
-                    <h4 class="ide-file-display"
-                        data-lang-fr="Extraction Z"
-                        data-lang-en="Extraction Z">Extraction Z</h4>
-                    <p class="ide-file-desc"
-                       data-lang-fr="FPS compétitif 3v3, mêlant jeu d'équipe et survie face aux zombies."
-                       data-lang-en="Competitive 3v3 FPS, blending team play and zombie survival.">
-                      FPS compétitif 3v3, mêlant jeu d'équipe et survie face aux zombies.
-                    </p>
-                    <div class="ide-file-tags">
-                      <span class="tag">C#</span><span class="tag">Unity</span><span class="tag">Multiplayer</span><span class="tag">ECS</span>
-                    </div>
-                  </div>
-                  <div class="ide-file-right">
-                    <span class="badge date-badge">2025</span>
-                    <div class="ide-file-arrow" aria-hidden="true">→</div>
-                  </div>
-                </a>
-              </li>
-            </ul>
-          </div>
-
-        </div><!-- /.ide-panels -->
-
-        <!-- Statusbar -->
-        <div class="ide-statusbar">
-          <span class="ide-statusbar-left">
-            <span class="ide-status-item">
-              <span class="ide-status-dot"></span>
-              <span data-lang-fr="prêt" data-lang-en="ready">prêt</span>
-            </span>
-            <span class="ide-status-item">UTF-8</span>
-            <span class="ide-status-item" data-lang-fr="2 bundles · 1 featured · 6 projets" data-lang-en="2 bundles · 1 featured · 6 projects">2 bundles · 1 featured · 6 projets</span>
-          </span>
-          <span class="ide-statusbar-right">
-            <span class="ide-status-item">
-              <span data-lang-fr="cliquez sur un fichier pour ouvrir" data-lang-en="click a file to open">cliquez sur un fichier pour ouvrir</span>
-            </span>
-          </span>
-        </div>
+      <div class="sec-head">
+        <h2 data-lang-fr="Projets" data-lang-en="Projects">Projets</h2>
       </div>
 
-
-      <!-- ===== OTHER PROJECTS ===== -->
-      <div class="other-projects">
-        <div class="other-projects-header">
-          <div class="other-line"></div>
-          <span class="other-label" data-lang-fr="// Autres Projets" data-lang-en="// Other Projects">// Autres Projets</span>
-          <div class="other-line"></div>
-        </div>
-
-        <div class="other-file-block">
-          <div class="other-file-block-bar">
-            <span class="other-file-block-label" data-lang-fr="autres_projets" data-lang-en="other_projects">autres_projets</span>
-            <span class="other-file-block-count">4</span>
+      <!-- Featured projects -->
+      <div class="feat-list">
+        <article class="feat" data-n="01">
+          <a class="feat-media cut" href="/projects/lkz-system/" aria-label="LKZ Multiplayer System">
+            <img src="/assets/images/projects/lkz-demo.png" alt="LKZ Multiplayer System" loading="lazy">
+            <span class="feat-scan"></span>
+          </a>
+          <div class="feat-info">
+            <span class="feat-num">01</span>
+            <span class="hud-lbl feat-kicker"><span class="feat-year">2026</span> · <span data-lang-fr="projet perso" data-lang-en="personal project">projet perso</span></span>
+            <h3>LKZ Multiplayer<br>System</h3>
+            <p data-lang-fr="Un système multijoueur complet : moteur réseau C++ multithreadé, backend Go pour les sessions et le matchmaking, et un TPS de démo sous Unity." data-lang-en="A complete multiplayer system: a multithreaded C++ network engine, a Go backend for sessions and matchmaking, and a demo TPS in Unity.">Un système multijoueur complet : moteur réseau C++ multithreadé, backend Go pour les sessions et le matchmaking, et un TPS de démo sous Unity.</p>
+            <dl class="feat-stats">
+              <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd data-lang-fr="Solo" data-lang-en="Solo">Solo</dd></div>
+              <div><dt data-lang-fr="Briques" data-lang-en="Parts">Briques</dt><dd>3</dd></div>
+              <div><dt data-lang-fr="Réseau" data-lang-en="Network">Réseau</dt><dd>UDP · IOCP</dd></div>
+            </dl>
+            <div class="chips"><span>C++</span><span>Go</span><span>Unity</span><span>UDP</span></div>
+            <a class="hero-btn cut feat-cta" href="/projects/lkz-system/"><span data-lang-fr="Voir le projet" data-lang-en="View project">Voir le projet</span> →</a>
           </div>
-          <ul class="ide-file-list other-file-list">
+        </article>
 
-            <li>
-              <a class="ide-file-row" href="projects/iron-diver">
-                <span class="ide-file-num">01</span>
-                <div class="ide-file-thumb">
-                  <img src="assets/images/projects/irondiver.png" alt="Iron Diver">
-                </div>
-                <div class="ide-file-info">
-                  <div class="ide-file-titleline">
-                    <span class="ide-file-name">iron_diver</span><span class="ide-file-ext">.cpp</span>
-                    <span class="ide-file-step" data-lang-fr="// 10 personnes" data-lang-en="// 10 persons">// 10 personnes</span>
-                  </div>
-                  <h4 class="ide-file-display">Iron Diver</h4>
-                  <p class="ide-file-desc"
-                     data-lang-fr="Jeu d'exploration 2D avec combats et gestion de boutique."
-                     data-lang-en="2D exploration game with battles and shop management.">
-                    Jeu d'exploration 2D avec combats et gestion de boutique.
-                  </p>
-                  <div class="ide-file-tags">
-                    <span class="tag">C++</span><span class="tag">SFML</span>
-                  </div>
-                </div>
-                <div class="ide-file-right">
-                  <span class="badge date-badge">2024</span>
-                  <div class="ide-file-arrow">→</div>
-                </div>
-              </a>
-            </li>
-
-            <li>
-              <a class="ide-file-row" href="projects/dungeonscape">
-                <span class="ide-file-num">02</span>
-                <div class="ide-file-thumb">
-                  <img src="assets/images/projects/dungeonscape.png" alt="DungeonScape">
-                </div>
-                <div class="ide-file-info">
-                  <div class="ide-file-titleline">
-                    <span class="ide-file-name">dungeonscape</span><span class="ide-file-ext">.cpp</span>
-                    <span class="ide-file-step" data-lang-fr="// 1 personne" data-lang-en="// 1 person">// 1 personne</span>
-                  </div>
-                  <h4 class="ide-file-display">DungeonScape</h4>
-                  <p class="ide-file-desc"
-                     data-lang-fr="Jeu de cartes en 2D."
-                     data-lang-en="2D card game built with C++ and SFML.">
-                    Jeu de cartes en 2D.
-                  </p>
-                  <div class="ide-file-tags">
-                    <span class="tag">C++</span><span class="tag">SFML</span>
-                  </div>
-                </div>
-                <div class="ide-file-right">
-                  <span class="badge date-badge">2024</span>
-                  <div class="ide-file-arrow">→</div>
-                </div>
-              </a>
-            </li>
-
-            <li>
-              <a class="ide-file-row" href="projects/game-launcher">
-                <span class="ide-file-num">03</span>
-                <div class="ide-file-thumb">
-                  <img src="assets/images/projects/launcher.png" alt="Game Launcher">
-                </div>
-                <div class="ide-file-info">
-                  <div class="ide-file-titleline">
-                    <span class="ide-file-name">game_launcher</span><span class="ide-file-ext">.cs</span>
-                    <span class="ide-file-step" data-lang-fr="// 1 personne" data-lang-en="// 1 person">// 1 personne</span>
-                  </div>
-                  <h4 class="ide-file-display">Game Launcher</h4>
-                  <p class="ide-file-desc"
-                     data-lang-fr="Lanceur de jeux utilisant WPF."
-                     data-lang-en="Game launcher using WPF.">
-                    Lanceur de jeux utilisant WPF.
-                  </p>
-                  <div class="ide-file-tags">
-                    <span class="tag">C#</span><span class="tag">WPF</span>
-                  </div>
-                </div>
-                <div class="ide-file-right">
-                  <span class="badge date-badge">2023</span>
-                  <div class="ide-file-arrow">→</div>
-                </div>
-              </a>
-            </li>
-
-            <li>
-              <a class="ide-file-row" href="projects/ullo-prototype">
-                <span class="ide-file-num">04</span>
-                <div class="ide-file-thumb">
-                  <img src="assets/images/projects/proto.png" alt="Internship Prototype">
-                </div>
-                <div class="ide-file-info">
-                  <div class="ide-file-titleline">
-                    <span class="ide-file-name">proto_vr</span><span class="ide-file-ext">.cs</span>
-                    <span class="ide-file-step" data-lang-fr="// 1 personne" data-lang-en="// 1 person">// 1 personne</span>
-                  </div>
-                  <h4 class="ide-file-display"
-                      data-lang-fr="Prototype de Jeu — Stage"
-                      data-lang-en="Game Prototype — Intern">Prototype de Jeu — Stage</h4>
-                  <p class="ide-file-desc"
-                     data-lang-fr="Prototype développé lors d'un stage chez Ullo."
-                     data-lang-en="Prototype developed during internship at Ullo.">
-                    Prototype développé lors d'un stage chez Ullo.
-                  </p>
-                  <div class="ide-file-tags">
-                    <span class="tag">C#</span><span class="tag">Unity</span><span class="tag">VR</span>
-                  </div>
-                </div>
-                <div class="ide-file-right">
-                  <span class="badge date-badge">2021</span>
-                  <div class="ide-file-arrow">→</div>
-                </div>
-              </a>
-            </li>
-
-          </ul>
-        </div>
+        <article class="feat flip" data-n="02">
+          <a class="feat-media cut" href="/projects/heist-day/" aria-label="Heist Day">
+            <img src="/assets/images/projects/heist-day/In%20Game/Screenshot_19.png" alt="Heist Day" loading="lazy">
+            <span class="feat-scan"></span>
+          </a>
+          <div class="feat-info">
+            <span class="feat-num">02</span>
+            <span class="hud-lbl feat-kicker"><span class="feat-year">2026</span> · <span data-lang-fr="projet d'école" data-lang-en="school project">projet d'école</span></span>
+            <h3>Heist Day</h3>
+            <p data-lang-fr="Shooter 2v2 dans un musée parisien fictif : voleurs contre sécurité, objets à lancer, environnement destructible. Lead developer d'une équipe de 6." data-lang-en="2v2 shooter in a fictional Paris museum: thieves versus security, throwable objects, destructible environment. Lead developer of a team of 6.">Shooter 2v2 dans un musée parisien fictif : voleurs contre sécurité, objets à lancer, environnement destructible. Lead developer d'une équipe de 6.</p>
+            <dl class="feat-stats">
+              <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd>6</dd></div>
+              <div><dt data-lang-fr="Durée" data-lang-en="Length">Durée</dt><dd data-lang-fr="2,5 mois" data-lang-en="2.5 months">2,5 mois</dd></div>
+              <div><dt data-lang-fr="Rôle" data-lang-en="Role">Rôle</dt><dd>Lead dev</dd></div>
+            </dl>
+            <div class="chips"><span>UE5</span><span>C++</span><span>EOS</span><span>Go</span></div>
+            <a class="hero-btn cut feat-cta" href="/projects/heist-day/"><span data-lang-fr="Voir le projet" data-lang-en="View project">Voir le projet</span> →</a>
+          </div>
+        </article>
+        <article class="feat" data-n="03">
+          <a class="feat-media cut" href="/projects/extraction-z/" aria-label="Extraction Z">
+            <img src="/assets/images/projects/extractionz/4.png" alt="Extraction Z" loading="lazy">
+            <span class="feat-scan"></span>
+          </a>
+          <div class="feat-info">
+            <span class="feat-num">03</span>
+            <span class="hud-lbl feat-kicker"><span class="feat-year">2025</span> · <span data-lang-fr="projet d'école" data-lang-en="school project">projet d'école</span></span>
+            <h3>Extraction Z</h3>
+            <p data-lang-fr="FPS compétitif en 3v3 : trouver un artefact et le ramener à sa base en survivant aux hordes de zombies. Contrôleur FPS, armes et synchronisation réseau sous Unity ECS." data-lang-en="Competitive 3v3 FPS: find an artifact and bring it back to base while surviving zombie hordes. FPS controller, weapons and network sync with Unity ECS.">FPS compétitif en 3v3 : trouver un artefact et le ramener à sa base en survivant aux hordes de zombies. Contrôleur FPS, armes et synchronisation réseau sous Unity ECS.</p>
+            <dl class="feat-stats">
+              <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd>8</dd></div>
+              <div><dt data-lang-fr="Durée" data-lang-en="Length">Durée</dt><dd data-lang-fr="8 semaines" data-lang-en="8 weeks">8 semaines</dd></div>
+              <div><dt data-lang-fr="Rôle" data-lang-en="Role">Rôle</dt><dd data-lang-fr="Gameplay / Réseau" data-lang-en="Gameplay / Network">Gameplay / Réseau</dd></div>
+            </dl>
+            <div class="chips"><span>Unity</span><span>C#</span><span>ECS</span><span>Netcode</span></div>
+            <a class="hero-btn cut feat-cta" href="/projects/extraction-z/"><span data-lang-fr="Voir le projet" data-lang-en="View project">Voir le projet</span> →</a>
+          </div>
+        </article>
       </div>
 
+      <!-- Other projects -->
+      <div class="others-head">
+        <span class="hud-lbl" data-lang-fr="// autres projets" data-lang-en="// other projects">// autres projets</span>
+      </div>
+      <div class="pgrid">
+        <a class="pcard" href="/projects/devil-pact/" data-tags="sbox">
+          <div class="pcard-media"><img src="/assets/images/projects/devil-pact/cover.webp" alt="Devil Pact" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_04 · <b class="pyear">2026</b></span><span class="pteam team" data-lang-fr="Équipe" data-lang-en="Team">Équipe</span></div>
+            <h4>Devil Pact</h4>
+            <p data-lang-fr="Survival shooter multijoueur fait en 2 semaines pour la Game Jam s&amp;box." data-lang-en="Multiplayer survival shooter built in 2 weeks for the s&amp;box Game Jam.">Survival shooter multijoueur fait en 2 semaines pour la Game Jam s&amp;box.</p>
+            <div class="chips"><span>s&amp;box</span><span>C#</span><span>Jam</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+        <a class="pcard" href="/projects/iron-diver/" data-tags="cpp">
+          <div class="pcard-media"><img src="/assets/images/projects/irondiver.png" alt="Iron Diver" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_05 · <b class="pyear">2024</b></span><span class="pteam team" data-lang-fr="Équipe" data-lang-en="Team">Équipe</span></div>
+            <h4>Iron Diver</h4>
+            <p data-lang-fr="Exploration 2D avec combats et gestion de boutique." data-lang-en="2D exploration with battles and shop management.">Exploration 2D avec combats et gestion de boutique.</p>
+            <div class="chips"><span>C++</span><span>2D</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+        <a class="pcard" href="/projects/dungeonscape/" data-tags="cpp">
+          <div class="pcard-media"><img src="/assets/images/projects/dungeonscape.png" alt="DungeonScape" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_06 · <b class="pyear">2023</b></span><span class="pteam team" data-lang-fr="Équipe" data-lang-en="Team">Équipe</span></div>
+            <h4>DungeonScape</h4>
+            <p data-lang-fr="Jeu de cartes et d'exploration de donjon en 2D." data-lang-en="2D dungeon-crawling card game.">Jeu de cartes et d'exploration de donjon en 2D.</p>
+            <div class="chips"><span>C++</span><span>SFML</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+        <a class="pcard" href="/projects/ullo-prototype/" data-tags="unity">
+          <div class="pcard-media"><img src="/assets/images/projects/proto.png" alt="Prototype VR Ullo" loading="lazy"></div>
+          <div class="pcard-body">
+            <div class="pcard-meta"><span class="hud-lbl">P_07 · <b class="pyear">2021</b></span><span class="pteam" data-lang-fr="Solo" data-lang-en="Solo">Solo</span></div>
+            <h4>Prototype VR — Ullo</h4>
+            <p data-lang-fr="Jeu VR en neurofeedback, développé en stage chez Ullo." data-lang-en="Neurofeedback VR game, built during an internship at Ullo.">Jeu VR en neurofeedback, développé en stage chez Ullo.</p>
+            <div class="chips"><span>Unity</span><span>VR</span></div>
+          </div>
+          <span class="pcard-arrow"><i>→</i></span>
+        </a>
+      </div>
+    </section>
 
+    <!-- SKILLS — boot sequence -->
+    <section id="skills" class="section stack">
+      <h2 data-lang-fr="Stack" data-lang-en="Stack">Stack</h2>
+      <div class="boot" id="boot">
+        <div class="boot-bar hud-lbl">
+          <span class="boot-cmd">&gt; load --modules</span>
+          <span class="boot-track" aria-hidden="true"><i></i></span>
+          <span class="boot-count"><b id="boot-n">0</b>/6</span>
+          <span class="boot-legend"><i class="sk core"></i><span data-lang-fr="spécialité" data-lang-en="core skill">spécialité</span></span>
+        </div>
+        <div class="mods">
+        <div class="mod" style="--m:0">
+          <div class="mod-head"><span class="mod-id hud-lbl">[01] LANG</span><span class="mod-name" data-lang-fr="Langages" data-lang-en="Languages">Langages</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core">C++</span><span class="sk core">C#</span><span class="sk">Blueprint</span><span class="sk">Go</span><span class="sk">PHP</span><span class="sk">SQL</span></div>
+        </div>
+        <div class="mod" style="--m:1">
+          <div class="mod-head"><span class="mod-id hud-lbl">[02] ENGN</span><span class="mod-name" data-lang-fr="Moteurs" data-lang-en="Engines">Moteurs</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core">Unreal</span><span class="sk core">Unity</span><span class="sk">s&amp;box</span><span class="sk">SFML</span></div>
+        </div>
+        <div class="mod" style="--m:2">
+          <div class="mod-head"><span class="mod-id hud-lbl">[03] NET</span><span class="mod-name" data-lang-fr="Réseau &amp; multi" data-lang-en="Networking">Réseau &amp; multi</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core" data-lang-fr="Prédiction" data-lang-en="Prediction">Prédiction</span><span class="sk core">UDP/TCP</span><span class="sk" data-lang-fr="Client-serveur" data-lang-en="Client-server">Client-serveur</span><span class="sk">Lobby</span></div>
+        </div>
+        <div class="mod" style="--m:3">
+          <div class="mod-head"><span class="mod-id hud-lbl">[04] GAME</span><span class="mod-name" data-lang-fr="Gameplay" data-lang-en="Gameplay">Gameplay</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk core" data-lang-fr="Systèmes gameplay" data-lang-en="Gameplay systems">Systèmes gameplay</span><span class="sk" data-lang-fr="Physique" data-lang-en="Physics">Physique</span><span class="sk">ECS</span><span class="sk">Anim</span></div>
+        </div>
+        <div class="mod" style="--m:4">
+          <div class="mod-head"><span class="mod-id hud-lbl">[05] TOOL</span><span class="mod-name" data-lang-fr="Outils" data-lang-en="Tools">Outils</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk">Git</span><span class="sk">SVN</span><span class="sk">Visual Studio</span><span class="sk">Wwise</span></div>
+        </div>
+        <div class="mod" style="--m:5">
+          <div class="mod-head"><span class="mod-id hud-lbl">[06] HUMN</span><span class="mod-name" data-lang-fr="Humain" data-lang-en="Soft skills">Humain</span><i class="mod-led" aria-hidden="true"></i></div>
+          <div class="mod-chips"><span class="sk" data-lang-fr="Français" data-lang-en="French">Français</span><span class="sk" data-lang-fr="Anglais B2" data-lang-en="English B2">Anglais B2</span><span class="sk" data-lang-fr="Lead projet" data-lang-en="Project lead">Lead projet</span></div>
+        </div>
+        </div>
+      </div>
     </section>
 
     <!-- CAREER PATH — git log timeline -->
     <section id="experience" class="section parcours">
       <h2 data-lang-fr="Parcours & Expériences" data-lang-en="Experience & Education">Parcours & Expériences</h2>
 
-      <div class="git-log">
-        <!-- Header bar -->
-        <div class="git-log-header">
-          <span class="git-log-prompt">
-            <span class="git-log-prompt-user">mateo</span><span class="git-log-prompt-at">@</span><span class="git-log-prompt-host">portfolio</span><span class="git-log-prompt-tilde">:~$</span>
-          </span>
-          <span class="git-log-cmd">git log</span>
-          <span class="git-log-flag">--branches=*</span>
-          <span class="git-log-flag">--graph</span>
-          <span class="git-log-flag">--oneline</span>
-        </div>
-
-        <!-- Commit list -->
-        <ol class="git-log-commits">
-
-          <!-- Bachelor — current -->
-          <li class="git-commit" data-branch="school" data-current="true">
-            <div class="git-commit-graph">
-              <span class="git-commit-node"></span>
-              <span class="git-commit-line"></span>
-            </div>
-            <div class="git-commit-body">
-              <div class="git-commit-meta">
-                <span class="git-commit-date-tag">2023 — 2026</span>
-                <span class="git-commit-branch git-branch-school">
-                  <span class="git-branch-icon">⎇</span> school/creajeux
-                </span>
-                <span class="git-commit-tag" data-lang-fr="HEAD → en cours" data-lang-en="HEAD → ongoing">HEAD → en cours</span>
-              </div>
-              <h3 class="git-commit-title"
-                  data-lang-fr="Bachelor en Programmation de Jeux Vidéo"
-                  data-lang-en="Bachelor in Game Programming">Bachelor en Programmation de Jeux Vidéo</h3>
-              <div class="git-commit-info">
-                <span class="git-commit-author">
-                  <span class="git-commit-info-key">@</span>Creajeux
-                </span>
-                <span class="git-commit-location">
-                  <span class="git-commit-info-key">📍</span>Nîmes, France
-                </span>
+      <div class="route" id="route">
+        <div class="route-line" aria-hidden="true"><span class="route-fill"></span><span class="route-packet"></span></div>
+        <ol class="route-list">
+          <li class="hop" data-kind="school">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year">2018 — 2020</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Formation" data-lang-en="Education">Formation</span><span class="hop-org">@ Lycée Léonce Vieljeux</span></div>
+                <h3 data-lang-fr="Bac technologique, mention bien" data-lang-en="Technology Baccalaureate, with honours">Bac technologique, mention bien</h3>
+                <p class="hop-desc" data-lang-fr="Spécialité architecture et construction, premiers pas en modélisation 3D sous Revit." data-lang-en="Architecture and construction track, first steps in 3D modelling with Revit.">Spécialité architecture et construction, premiers pas en modélisation 3D sous Revit.</p>
               </div>
             </div>
           </li>
-
-          <!-- Internship — Ullo -->
-          <li class="git-commit" data-branch="work">
-            <div class="git-commit-graph">
-              <span class="git-commit-node"></span>
-              <span class="git-commit-line"></span>
-            </div>
-            <div class="git-commit-body">
-              <div class="git-commit-meta">
-                <span class="git-commit-date-tag" data-lang-fr="2021 · 5 sem." data-lang-en="2021 · 5 wk">2021 · 5 sem.</span>
-                <span class="git-commit-branch git-branch-work">
-                  <span class="git-branch-icon">⎇</span> work/ullo
-                </span>
-                <span class="git-commit-tag git-commit-tag-merged" data-lang-fr="merged" data-lang-en="merged">merged</span>
-              </div>
-              <h3 class="git-commit-title"
-                  data-lang-fr="Stagiaire Programmeur de Jeux"
-                  data-lang-en="Game Programmer Intern">Stagiaire Programmeur de Jeux</h3>
-              <p class="git-commit-message"
-                 data-lang-fr="Développement d'un prototype VR sur Unity utilisant un bandeau Muse, une montre connectée et un Oculus Quest."
-                 data-lang-en="Developed a VR prototype in Unity using a Muse headband, a smartwatch, and an Oculus Quest.">
-                Développement d'un prototype VR sur Unity utilisant un bandeau Muse, une montre connectée et un Oculus Quest.
-              </p>
-              <div class="git-commit-info">
-                <span class="git-commit-author">
-                  <span class="git-commit-info-key">@</span>Ullo
-                </span>
-                <span class="git-commit-location">
-                  <span class="git-commit-info-key">📍</span>La Rochelle, France
-                </span>
+          <li class="hop" data-kind="school">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year">2020 — 2022</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Formation" data-lang-en="Education">Formation</span><span class="hop-org">@ Lycée de la Venise Verte</span></div>
+                <h3 data-lang-fr="BTS SIO – SLAM" data-lang-en="Two-year degree in software development">BTS SIO – SLAM</h3>
+                <p class="hop-desc" data-lang-fr="Développement d'applications web et logicielles, bases de données SQL." data-lang-en="Web and software application development, SQL databases.">Développement d'applications web et logicielles, bases de données SQL.</p>
               </div>
             </div>
           </li>
-
-          <!-- BTS SIO -->
-          <li class="git-commit" data-branch="school">
-            <div class="git-commit-graph">
-              <span class="git-commit-node"></span>
-              <span class="git-commit-line"></span>
-            </div>
-            <div class="git-commit-body">
-              <div class="git-commit-meta">
-                <span class="git-commit-date-tag">2020 — 2022</span>
-                <span class="git-commit-branch git-branch-school">
-                  <span class="git-branch-icon">⎇</span> school/bts
-                </span>
-              </div>
-              <h3 class="git-commit-title"
-                  data-lang-fr="BTS SIO – SLAM"
-                  data-lang-en="Two-year Technical Degree in IT (BTS SIO – SLAM)">BTS SIO – SLAM</h3>
-              <div class="git-commit-info">
-                <span class="git-commit-author">
-                  <span class="git-commit-info-key">@</span>Lycée de la Venise Verte
-                </span>
-                <span class="git-commit-location">
-                  <span class="git-commit-info-key">📍</span>Niort, France
-                </span>
+          <li class="hop" data-kind="work">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year" data-lang-fr="2021 · 5 sem." data-lang-en="2021 · 5 wk">2021 · 5 sem.</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Expérience" data-lang-en="Experience">Expérience</span><span class="hop-org">@ Ullo</span></div>
+                <h3 data-lang-fr="Stagiaire Programmeur de Jeux" data-lang-en="Game Programmer Intern">Stagiaire Programmeur de Jeux</h3>
+                <p class="hop-desc" data-lang-fr="Conception et développement d'un prototype de jeu VR en neurofeedback, sous Unity." data-lang-en="Designed and built a neurofeedback VR game prototype in Unity.">Conception et développement d'un prototype de jeu VR en neurofeedback, sous Unity.</p>
               </div>
             </div>
           </li>
-
-          <!-- Baccalauréat — root commit -->
-          <li class="git-commit git-commit-initial" data-branch="school">
-            <div class="git-commit-graph">
-              <span class="git-commit-node"></span>
-            </div>
-            <div class="git-commit-body">
-              <div class="git-commit-meta">
-                <span class="git-commit-date-tag">2018 — 2020</span>
-                <span class="git-commit-branch git-branch-school">
-                  <span class="git-branch-icon">⎇</span> school/bac
-                </span>
-                <span class="git-commit-tag git-commit-tag-init" data-lang-fr="initial commit" data-lang-en="initial commit">initial commit</span>
+          <li class="hop" data-kind="school">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year">2023 — 2026</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Formation" data-lang-en="Education">Formation</span><span class="hop-org">@ Creajeux</span><span class="hop-live hop-done" data-lang-fr="✓ terminé" data-lang-en="✓ completed">✓ terminé</span></div>
+                <h3 data-lang-fr="Bachelor Programmation de Jeux Vidéo" data-lang-en="Bachelor in Game Programming">Bachelor Programmation de Jeux Vidéo</h3>
+                <p class="hop-desc" data-lang-fr="Programmation de jeux en C++, C#, Unity et Unreal, en équipe avec des artistes. Projets : DungeonScape, Iron Diver, Extraction Z, Heist Day." data-lang-en="Game programming in C++, C#, Unity and Unreal, in teams with artists. Projects: DungeonScape, Iron Diver, Extraction Z, Heist Day.">Programmation de jeux en C++, C#, Unity et Unreal, en équipe avec des artistes. Projets : DungeonScape, Iron Diver, Extraction Z, Heist Day.</p>
               </div>
-              <h3 class="git-commit-title"
-                  data-lang-fr="Baccalauréat Français, mention bien"
-                  data-lang-en="French Baccalaureate, with honours">Baccalauréat Français, mention bien</h3>
-              <div class="git-commit-info">
-                <span class="git-commit-author">
-                  <span class="git-commit-info-key">@</span>Lycée Léonce Vieljeux
-                </span>
-                <span class="git-commit-location">
-                  <span class="git-commit-info-key">📍</span>La Rochelle, France
-                </span>
+            </div>
+          </li>
+          <li class="hop is-current" data-kind="work">
+            <span class="hop-node" aria-hidden="true"></span>
+            <div class="hop-card">
+              <span class="hop-year" data-lang-fr="2026 · 6 mois" data-lang-en="2026 · 6 mo">2026 · 6 mois</span>
+              <div class="hop-main">
+                <div class="hop-top"><span class="hop-kind" data-lang-fr="Expérience" data-lang-en="Experience">Expérience</span><span class="hop-org">@ Pinpin Studio · <span data-lang-fr="à distance" data-lang-en="remote">à distance</span></span><span class="hop-live" data-lang-fr="● en cours" data-lang-en="● ongoing">● en cours</span></div>
+                <h3 data-lang-fr="Stagiaire Unity Programmer" data-lang-en="Unity Programmer Intern">Stagiaire Unity Programmer</h3>
+                <p class="hop-desc" data-lang-fr="Portage de jeux Unity vers le web (HTML5) avec des agents IA (Claude Code). Je dirige chaque projet de bout en bout : game design, découpage des tâches, tests et validation de chaque version livrée." data-lang-en="Porting Unity games to the web (HTML5) with AI agents (Claude Code). I run each project end to end: game design, task planning, testing and sign-off on every build we ship.">Portage de jeux Unity vers le web (HTML5) avec des agents IA (Claude Code). Je dirige chaque projet de bout en bout : game design, découpage des tâches, tests et validation de chaque version livrée.</p>
               </div>
             </div>
           </li>
         </ol>
-
-        <!-- Footer hint -->
-        <div class="git-log-footer">
-          <span class="git-log-footer-prompt">$</span>
-          <span class="git-log-footer-msg" data-lang-fr="// fin de l'historique" data-lang-en="// end of history">// fin de l'historique</span>
-        </div>
       </div>
     </section>
 
 
   </main>
 
-  <!-- FOOTER — full-width terminal strip -->
-  <footer id="contact" class="footer">
-    <!-- Top accent line -->
-    <div class="ft-accent"></div>
-
-    <!-- Heading prompt: full width, centered command line -->
-    <div class="ft-prompt-bar">
-      <span class="ft-prompt">
-        <span class="ft-prompt-user">mateo</span><span class="ft-prompt-at">@</span><span class="ft-prompt-host">portfolio</span><span class="ft-prompt-tilde">:~$</span>
-      </span>
-      <span class="ft-cmd">cat</span>
-      <span class="ft-arg">contact.txt</span>
-      <span class="ft-cursor">_</span>
-    </div>
-
-    <!-- Contact row: horizontal compact links -->
-    <div class="ft-contact-row">
-      <a href="mailto:leikyz17@outlook.com" class="ft-link">
-        <span class="ft-link-key">email</span>
-        <span class="ft-link-val">leikyz17@outlook.com</span>
-      </a>
-      <span class="ft-sep" aria-hidden="true">·</span>
-      <a href="https://github.com/leikyz" target="_blank" rel="noopener" class="ft-link">
-        <span class="ft-link-key">github</span>
-        <span class="ft-link-val">@leikyz</span>
-      </a>
-      <span class="ft-sep" aria-hidden="true">·</span>
-      <a href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" rel="noopener" class="ft-link">
-        <span class="ft-link-key">linkedin</span>
-        <span class="ft-link-val">mateo-scarpetta</span>
-      </a>
-      <span class="ft-sep" aria-hidden="true">·</span>
-      <a href="assets/FR_CV_MATEO_SCARPETTA.pdf" target="_blank" class="ft-link cv-link" data-cv-fr="assets/FR_CV_MATEO_SCARPETTA.pdf" data-cv-en="assets/EN_CV_MATEO_SCARPETTA.pdf">
-        <span class="ft-link-key">cv</span>
-        <span class="ft-link-val" data-lang-fr="télécharger.pdf" data-lang-en="download.pdf">télécharger.pdf</span>
-      </a>
-    </div>
-
-    <!-- Bottom baseline: status + copyright -->
-    <div class="ft-baseline">
-      <span class="ft-baseline-status">
-        <span class="ft-status-dot"></span>
-        <span data-lang-fr="ouvert aux opportunités · Nîmes, France" data-lang-en="open to opportunities · Nîmes, France">ouvert aux opportunités · Nîmes, France</span>
-      </span>
-      <span class="ft-baseline-copy">
-        <span data-lang-fr="© 2025 Mateo Scarpetta · construit à la main" data-lang-en="© 2025 Mateo Scarpetta · hand-built">© 2025 Mateo Scarpetta · construit à la main</span>
-      </span>
+  <footer id="contact" class="footer-x fx-center">
+    <div class="fx-inner">
+      <span class="hud-lbl fx-pre">// 05 — contact</span>
+      <div class="fx-title">
+        <span class="fx-l1" data-lang-fr="Établissons" data-lang-en="Let's establish">Établissons</span>
+        <span class="fx-l2" data-lang-fr="la connexion." data-lang-en="a connection.">la connexion.</span>
+      </div>
+      <div class="fx-links">
+        <a class="fx-tile cut" href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" rel="noopener"><small>01</small><b>LinkedIn</b><span>↗</span></a>
+        <a class="fx-tile cut" href="https://github.com/leikyz" target="_blank" rel="noopener"><small>02</small><b>GitHub</b><span>↗</span></a>
+        <a class="fx-tile cut" href="mailto:leikyz17@outlook.com"><small>03</small><b>Mail</b><span>→</span></a>
+      </div>
+      <div class="fx-bottom hud-lbl">
+        <span>© 2026 Mateo Scarpetta · France</span>
+      </div>
     </div>
   </footer>
+
+  <!-- Page XP bar (fills with scroll, levels up per section) -->
+  <div class="xp-hud" id="xp-hud" aria-hidden="true">
+    <div class="xp-hud-bar"><i id="xp-fill"></i></div>
+  </div>
 
   <!-- Back to Top Button -->
   <a href="#" class="back-to-top" title="Retour en haut" data-lang-fr-title="Retour en haut" data-lang-en-title="Back to top">&#8679;</a>
 
-  <!-- Scroll Reveal Library -->
-  <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
-
-  <!-- Custom Scroll Reveal Script -->
   <script>
-    (function() {
-      const hash = window.location.hash;
-      const hasHashTarget = hash && hash.length > 1 && document.querySelector(hash);
-
-      // Determine which sections (if any) must be visible immediately on load.
-      // When the user lands here via back button or direct deep-link, the target
-      // section AND every section above it must skip the reveal animation —
-      // otherwise we get a flash of empty page while the browser scrolls to
-      // the anchor. Other sections still animate in when scrolled to.
-      let skipUntilIndex = -1;
-      const allSections = Array.from(document.querySelectorAll('.section'));
-      if (hasHashTarget) {
-        const target = document.querySelector(hash);
-        skipUntilIndex = allSections.indexOf(target);
-      }
-
-      // Pre-apply visible styles so there's never a frame where the section
-      // is hidden — this MUST happen before ScrollReveal runs.
-      if (skipUntilIndex !== -1) {
-        for (let i = 0; i <= skipUntilIndex; i++) {
-          const sec = allSections[i];
-          sec.dataset.srSkip = 'true';
-          sec.style.opacity = '1';
-          sec.style.transform = 'none';
-          sec.style.visibility = 'visible';
-        }
-      }
-
-      const sr = ScrollReveal();
-      sr.reveal('.section:not([data-sr-skip])', {
-        delay: 200,
-        duration: 1000,
-        distance: '50px',
-        origin: 'bottom',
-        easing: 'ease-in-out',
-        reset: false
-      });
-
-      // Force a clean scroll to the targeted section after layout settles.
-      if (hasHashTarget) {
-        const target = document.querySelector(hash);
-        // Use double rAF to wait for layout + paint
-        requestAnimationFrame(() => requestAnimationFrame(() => {
-          target.scrollIntoView({ behavior: 'instant', block: 'start' });
-        }));
-      }
-
-      // bfcache restore — when the page is shown from back/forward cache,
-      // ensure scroll position lands on the hash without any animation.
-      window.addEventListener('pageshow', (e) => {
-        if (e.persisted && hasHashTarget) {
-          const target = document.querySelector(hash);
-          if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' });
-        }
-      });
-    })();
-
     // Back to Top Button Logic
     const backToTopButton = document.querySelector(".back-to-top");
 
@@ -1228,10 +600,75 @@
         });
       })();
 
+      // --- Hero: role line under the photo, a 3D prism that spins between titles ---
+      (function setupHeroRoles() {
+        const el = document.getElementById('hero-typed');
+        if (!el) return;
+        const words = ['Gameplay Programmer', 'Network Programmer', 'Unreal Programmer', 'Unity Programmer'];
+        el.classList.add('role-prism');
+        el.innerHTML = words.map((w, i) =>
+          '<span class="role-face" style="--i:' + i + '">' + w + '</span>').join('');
+        const faces = el.querySelectorAll('.role-face');
+        let step = 0;
+        faces[0].classList.add('on');
+        setInterval(() => {
+          faces[step % words.length].classList.remove('on');
+          step++;
+          el.style.setProperty('--step', step);
+          faces[step % words.length].classList.add('on');
+          el.classList.remove('spin'); void el.offsetWidth; el.classList.add('spin');
+        }, 2400);
+      })();
+
+      // --- Hero photo: a light arc on the frame + a soft glow that follow the cursor with inertia ---
+      (function setupPlayerHover() {
+        const wrap = document.querySelector('.player-wrap');
+        if (!wrap || window.matchMedia('(hover: none), (prefers-reduced-motion: reduce)').matches) return;
+        const photo = wrap.querySelector('.player-photo');
+        let tx = 0, ty = 0, th = 0, x = 0, y = 0, h = 0, raf = 0;
+        const tick = () => {
+          x += (tx - x) * 0.08; y += (ty - y) * 0.08; h += (th - h) * 0.07;
+          wrap.style.setProperty('--px', x.toFixed(4));
+          wrap.style.setProperty('--py', y.toFixed(4));
+          wrap.style.setProperty('--h', h.toFixed(4));
+          if (Math.abs(x) + Math.abs(y) > 0.02) wrap.style.setProperty('--ang', (Math.atan2(x, -y) * 180 / Math.PI).toFixed(1) + 'deg');
+          if (Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(th - h) > 0.001) raf = requestAnimationFrame(tick);
+          else raf = 0;
+        };
+        const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
+        wrap.addEventListener('pointermove', (e) => {
+          const r = photo.getBoundingClientRect();
+          tx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+          ty = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+          th = 1; kick();
+        });
+        wrap.addEventListener('pointerleave', () => { tx = 0; ty = 0; th = 0; kick(); });
+      })();
+
+      // --- "All projects" toggle under the bento grid ---
+      (function setupAllProjects() {
+        const btn = document.getElementById('all-projects-toggle');
+        const list = document.getElementById('more-projects');
+        if (!btn || !list) return;
+        btn.addEventListener('click', () => {
+          const open = list.hasAttribute('hidden');
+          list.toggleAttribute('hidden', !open);
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          const fr = open ? 'masquer ↑' : 'tous les projets →';
+          const en = open ? 'hide ↑' : 'all projects →';
+          btn.dataset.langFr = fr;
+          btn.dataset.langEn = en;
+          btn.textContent = document.documentElement.lang === 'fr' ? fr : en;
+        });
+      })();
+
       // --- Project cards are now links to separate pages, no modal needed ---
     });
   </script>
-  <script src="assets/js/cv-geo.js"></script>
+  <script src="/assets/js/cv-geo.js"></script>
 
+  <script src="/assets/js/net-bg.js?v=20261211"></script>
+  <script src="/assets/js/scroll-fx.js?v=20261211"></script>
+  <script src="/assets/js/routes.js?v=20261211"></script>
 </body>
 </html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Extraction Z — Mateo Scarpetta</title>
+  <link rel="canonical" href="https://leikyz.github.io/projects/extraction-z/" />
+  <meta name="description" content="FPS compétitif en 3v3 sous Unity ECS et Netcode for Entities : contrôleur FPS, armes et synchronisation réseau.">
+  <link rel="stylesheet" href="/style/style.css?v=20261211" />
+  <link rel="stylesheet" href="/style/theme.css?v=20261224" />
+  <link rel="stylesheet" href="/style/header-c.css?v=20261211" />
+  <link rel="stylesheet" href="/style/project.css?v=20261214" />
+  <script>
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fx-on');
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#08090b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mateo Scarpetta" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Extraction Z — Mateo Scarpetta" />
+  <meta property="og:description" content="FPS compétitif en 3v3 sous Unity ECS et Netcode for Entities : contrôleur FPS, armes et synchronisation réseau." />
+  <meta property="og:url" content="https://leikyz.github.io/projects/extraction-z/" />
+  <meta property="og:image" content="https://leikyz.github.io/assets/images/og/extraction-z.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body class="pj-page">
+  <header class="hdr-c">
+    <div class="container">
+      <a href="/about" class="nav-logo">
+        <i class="logo-diamond"></i>MS<b>//</b><span class="logo-cmt">SCARPETTA</span>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="main-nav">
+        <a href="/about"><span class="nav-num">01</span><span data-lang-fr="Profil" data-lang-en="Profile">Profil</span></a>
+        <a href="/projects" class="active"><span class="nav-num">02</span><span data-lang-fr="Projets" data-lang-en="Projects">Projets</span></a>
+        <a href="/stack"><span class="nav-num">03</span><span data-lang-fr="Stack" data-lang-en="Stack">Stack</span></a>
+        <a href="/experience"><span class="nav-num">04</span><span data-lang-fr="Parcours" data-lang-en="Experience">Parcours</span></a>
+        <a href="/contact"><span class="nav-num">05</span><span data-lang-fr="Contact" data-lang-en="Contact">Contact</span></a>
+        <div class="mobile-only-container"></div>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-toggle" aria-label="Switch language" role="button">
+          <span class="lang-option">EN</span>
+          <span class="lang-option">FR</span>
+          <span class="lang-slider"></span>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com/leikyz" target="_blank" title="GitHub">
+            <img src="/assets/images/icon/github.png" alt="GitHub Icon">
+          </a>
+          <a href="https://www.linkedin.com/in/mateo-scarpetta-79a89328b" target="_blank" title="LinkedIn">
+            <img src="/assets/images/icon/linkedin.png" alt="LinkedIn Icon">
+          </a>
+          <a href="/assets/CV%20FR.pdf" target="_blank" title="CV" class="cv-link" data-cv-fr="/assets/CV%20FR.pdf" data-cv-en="/assets/CV%20EN.pdf">
+            <img src="/assets/images/icon/cv.png" alt="CV Icon" class="cv-icon-img">
+          </a>
+          <a href="mailto:leikyz17@outlook.com" title="Email">
+            <img src="/assets/images/icon/email.png" alt="Mail Icon">
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pj-main">
+    <div class="pj-wrap">
+      <a class="pj-back" href="/projects" data-lang-fr="← Tous les projets" data-lang-en="← All projects">← Tous les projets</a>
+
+      <!-- ===== Hero ===== -->
+      <section class="pj-hero">
+        <div class="pj-hero-text">
+        <span class="hud-lbl pj-kicker"><b>2025</b> · <span data-lang-fr="projet d'école · gameplay et réseau" data-lang-en="school project · gameplay and network">projet d'école · gameplay et réseau</span></span>
+        <h1 class="pj-title">Extraction<span class="o">Z</span></h1>
+        <p class="pj-lead"
+           data-lang-fr="Un &lt;b&gt;FPS compétitif en 3v3&lt;/b&gt; contre des hordes de zombies, développé sous &lt;b&gt;Unity ECS&lt;/b&gt; avec &lt;b&gt;Netcode for Entities&lt;/b&gt; et un serveur dédié."
+           data-lang-en="A &lt;b&gt;competitive 3v3 FPS&lt;/b&gt; against zombie hordes, built with &lt;b&gt;Unity ECS&lt;/b&gt; and &lt;b&gt;Netcode for Entities&lt;/b&gt; on a dedicated server.">Un <b>FPS compétitif en 3v3</b> contre des hordes de zombies, développé sous <b>Unity ECS</b> avec <b>Netcode for Entities</b> et un serveur dédié.</p>
+        <div class="pj-hero-row">
+          <dl class="feat-stats">
+            <div><dt data-lang-fr="Équipe" data-lang-en="Team">Équipe</dt><dd>8</dd></div>
+            <div><dt data-lang-fr="Durée" data-lang-en="Length">Durée</dt><dd data-lang-fr="8 semaines" data-lang-en="8 weeks">8 semaines</dd></div>
+            <div><dt>Mode</dt><dd>3v3</dd></div>
+            <div><dt data-lang-fr="Moteur" data-lang-en="Engine">Moteur</dt><dd>Unity ECS</dd></div>
+          </dl>
+          <div class="pj-ctas">
+            <a class="hero-btn primary cut" href="#captures"><span data-lang-fr="Voir les captures" data-lang-en="See the screenshots">Voir les captures</span> <kbd>▶</kbd></a>
+          </div>
+        </div>
+        </div>
+
+        <figure class="pj-cover cut pj-cover-video">
+          <div class="yt" role="button" tabindex="0" aria-label="Lire la vidéo"><video src="/assets/videos/extractionz.mp4" loop playsinline preload="none" poster="/assets/images/projects/posters/extractionz.jpg"></video><span class="yt-play"></span></div>
+        </figure>
+      </section>
+    </div>
+
+    <!-- ===== Sticky sub-nav ===== -->
+    <div class="pj-subnav" role="navigation" aria-label="Sections">
+      <div class="pj-wrap">
+        <a href="#architecture"><span>Architecture</span></a>
+        <a href="#role"><span data-lang-fr="Mon rôle" data-lang-en="My role">Mon rôle</span></a>
+        <a href="#captures"><span data-lang-fr="Captures" data-lang-en="Screenshots">Captures</span></a>
+      </div>
+    </div>
+
+    <div class="pj-wrap">
+      <!-- ===== Architecture ===== -->
+      <section id="architecture" class="pj-sec">
+        <div class="pj-sec-head pj-rv">
+          <span class="hud-lbl">Architecture</span>
+          <h2 data-lang-fr="Comment ça marche" data-lang-en="How it works">Comment ça marche</h2>
+        </div>
+        <p class="pj-intro pj-rv"
+           data-lang-fr="Tout se passe dans Unity : le serveur dédié simule la partie, les 6 joueurs envoient leurs inputs et reçoivent l'état du monde."
+           data-lang-en="Everything runs in Unity: the dedicated server simulates the match, the 6 players send their inputs and receive the world state.">Tout se passe dans Unity : le serveur dédié simule la partie, les 6 joueurs envoient leurs inputs et reçoivent l'état du monde.</p>
+
+        <div class="pj-arch pj-arch-2 pj-rv">
+          <div class="pj-node" style="--i:0">
+            <span class="n">×6</span><span class="lang">Unity · ECS</span>
+            <b data-lang-fr="Joueurs" data-lang-en="Players">Joueurs</b>
+            <small data-lang-fr="Prédiction locale" data-lang-en="Local prediction">Prédiction locale</small>
+          </div>
+          <div class="pj-link" style="--i:1">
+            <span class="proto">NETCODE FOR ENTITIES</span>
+            <span class="line"></span>
+            <span class="why" data-lang-fr="inputs · snapshots" data-lang-en="inputs · snapshots">inputs · snapshots</span>
+          </div>
+          <div class="pj-node core" style="--i:2">
+            <span class="n">×1</span><span class="lang">Unity · ECS</span>
+            <b data-lang-fr="Serveur" data-lang-en="Server">Serveur</b>
+            <small data-lang-fr="Dédié, autoritaire" data-lang-en="Dedicated, authoritative">Dédié, autoritaire</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Role ===== -->
+      <section id="role" class="pj-sec">
+        <div class="pj-brick">
+          <aside class="pj-brick-side pj-rv">
+            <span class="pj-num">3v3</span>
+            <span class="hud-lbl" data-lang-fr="Gameplay et réseau · C#" data-lang-en="Gameplay and network · C#">Gameplay et réseau · C#</span>
+            <h3 data-lang-fr="Mon rôle" data-lang-en="My role">Mon rôle</h3>
+            <div class="chips"><span>C#</span><span>Unity</span><span>ECS</span><span>Netcode</span></div>
+          </aside>
+          <div class="pj-brick-body pj-rv">
+            <p data-lang-fr="Deux équipes de 3 cherchent un artefact et doivent le ramener à leur base, entre les hordes de zombies et l'équipe adverse. Notre premier projet en ECS et Netcode for Entities, avec une équipe de 8 dont 3 développeurs." data-lang-en="Two teams of 3 hunt for an artifact and must bring it back to base, between zombie hordes and the other team. Our first project with ECS and Netcode for Entities, in a team of 8 including 3 developers.">Deux équipes de 3 cherchent un artefact et doivent le ramener à leur base, entre les hordes de zombies et l'équipe adverse. Notre premier projet en ECS et Netcode for Entities, avec une équipe de 8 dont 3 développeurs.</p>
+            <ul class="pj-feats" data-lang-content-fr><li>Contrôleur FPS et physique du joueur</li><li>Contrôleur de caméra</li><li>Full body awareness procédural</li><li>Système d'armes et tir</li><li>Mouvements et tirs synchronisés</li><li>VFX synchronisés</li></ul>
+            <ul class="pj-feats" data-lang-content-en style="display:none"><li>FPS controller and player physics</li><li>Camera controller</li><li>Procedural full body awareness</li><li>Weapon system and shooting</li><li>Synced movement and shots</li><li>Synced VFX</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Screenshots ===== -->
+      <section id="captures" class="pj-sec">
+        <div class="pj-sec-head pj-rv">
+          <span class="hud-lbl" data-lang-fr="Captures" data-lang-en="Screenshots">Captures</span>
+          <h2 data-lang-fr="En jeu" data-lang-en="In game">En jeu</h2>
+        </div>
+        <div class="pj-pics">
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/extractionz/2.png" alt="Extraction Z · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/extractionz/3.png" alt="Extraction Z · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/extractionz/4.png" alt="Extraction Z · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/extractionz/5.png" alt="Extraction Z · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/extractionz/7.png" alt="Extraction Z · capture en jeu" loading="lazy"></figure>
+          <figure class="pj-pic pj-rv"><img src="/assets/images/projects/extractionz/9.png" alt="Extraction Z · capture en jeu" loading="lazy"></figure>
+        </div>
+      </section>
+
+      <!-- ===== Footer nav ===== -->
+      <div class="pj-next" role="navigation" aria-label="Projets">
+        <a href="/projects/heist-day/"><span class="hud-lbl" data-lang-fr="← Projet précédent" data-lang-en="← Previous project">← Projet précédent</span><b>Heist Day</b></a>
+        <a class="r" href="/projects/devil-pact/"><span class="hud-lbl" data-lang-fr="Projet suivant →" data-lang-en="Next project →">Projet suivant →</span><b>Devil Pact</b></a>
+      </div>
+    </div>
+  </main>
+
+  <a href="#" class="back-to-top" title="Retour en haut" data-lang-fr-title="Retour en haut" data-lang-en-title="Back to top">&#8679;</a>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Responsive menu
+      const menuToggle = document.getElementById('menu-toggle');
+      const mainNav = document.getElementById('main-nav');
+      const mobileOnlyContainer = document.querySelector('.mobile-only-container');
+      if (mobileOnlyContainer) {
+        mobileOnlyContainer.appendChild(document.querySelector('header .lang-toggle').cloneNode(true));
+        mobileOnlyContainer.appendChild(document.querySelector('header .social-icons').cloneNode(true));
+      }
+      menuToggle.addEventListener('click', function () {
+        const isActive = mainNav.classList.toggle('active');
+        this.setAttribute('aria-expanded', isActive);
+      });
+      mainNav.addEventListener('click', (e) => {
+        if (e.target.closest('a') && !e.target.closest('.lang-toggle')) {
+          mainNav.classList.remove('active');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Language switcher (same conventions as index.html)
+      const translatable = document.querySelectorAll('[data-lang-fr], [data-lang-en]');
+      const getLang = () => { try { return localStorage.getItem('language'); } catch (e) { return null; } };
+      const setLanguage = (lang) => {
+        const key = 'lang' + lang.charAt(0).toUpperCase() + lang.slice(1);
+        translatable.forEach(el => {
+          if (el.dataset[key] !== undefined) el.innerHTML = el.dataset[key];
+          if (el.dataset[key + 'Title']) el.title = el.dataset[key + 'Title'];
+        });
+        document.querySelectorAll('[data-lang-content-fr]').forEach(el => { el.style.display = lang === 'fr' ? '' : 'none'; });
+        document.querySelectorAll('[data-lang-content-en]').forEach(el => { el.style.display = lang === 'en' ? '' : 'none'; });
+        document.documentElement.lang = lang;
+        try { localStorage.setItem('language', lang); } catch (e) {}
+        document.querySelectorAll('.lang-toggle').forEach(t => t.classList.toggle('lang-fr', lang === 'fr'));
+      };
+      document.body.addEventListener('click', (e) => {
+        if (e.target.closest('.lang-toggle')) setLanguage((getLang() || 'fr') === 'fr' ? 'en' : 'fr');
+      });
+      setLanguage(getLang() || 'fr');
+
+      // Back to top
+      const toTop = document.querySelector('.back-to-top');
+      addEventListener('scroll', () => toTop.classList.toggle('visible', scrollY > 300), { passive: true });
+
+      // Sub-nav: highlight the section in view
+      const links = [...document.querySelectorAll('.pj-subnav a')];
+      const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+      const syncNav = () => {
+        const y = innerHeight * 0.35;
+        let cur = -1;
+        secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < y) cur = i; });
+        links.forEach((a, i) => a.classList.toggle('on', i === cur));
+      };
+      addEventListener('scroll', syncNav, { passive: true });
+      syncNav();
+
+      // Screenshot viewer
+      const pics = [...document.querySelectorAll('.pj-pic img')];
+      if (pics.length) {
+        const lb = document.createElement('div');
+        lb.className = 'pj-lb';
+        lb.innerHTML = '<img alt=""><button class="x" aria-label="Fermer">✕</button><button class="prev" aria-label="Précédente">‹</button><button class="next" aria-label="Suivante">›</button><span class="count"></span>';
+        document.body.appendChild(lb);
+        const big = lb.querySelector('img'), count = lb.querySelector('.count');
+        let cur = 0;
+        const show = (i) => { cur = (i + pics.length) % pics.length; big.src = pics[cur].src; count.textContent = (cur + 1) + ' / ' + pics.length; };
+        const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; };
+        pics.forEach((img, i) => img.addEventListener('click', () => { show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }));
+        lb.addEventListener('click', (e) => {
+          if (e.target.closest('.prev')) show(cur - 1);
+          else if (e.target.closest('.next')) show(cur + 1);
+          else if (e.target !== big) close();
+        });
+        addEventListener('keydown', (e) => {
+          if (!lb.classList.contains('open')) return;
+          if (e.key === 'Escape') close();
+          if (e.key === 'ArrowLeft') show(cur - 1);
+          if (e.key === 'ArrowRight') show(cur + 1);
+        });
+      }
+
+      // Reveal on scroll
+      if (document.documentElement.classList.contains('fx-on')) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+        }, { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.pj-rv').forEach(el => io.observe(el));
+      }
+    });
+  </script>
+  <script src="/assets/js/media.js?v=20261214"></script>
+  <script src="/assets/js/cv-geo.js"></script>
+  <script src="/assets/js/net-bg.js?v=20261211"></script>
+</body>
+</html>

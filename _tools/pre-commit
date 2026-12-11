@@ -1,0 +1,7 @@
+#!/bin/sh
+# Keep the copies of the home page (/about, /projects, /stack, /experience, /contact) in step
+# with index.html. Install: cp _tools/pre-commit .git/hooks/pre-commit
+if git diff --cached --name-only | grep -qx 'index.html'; then
+  python _tools/build_routes.py >/dev/null || exit 1
+  git add about/index.html projects/index.html stack/index.html experience/index.html contact/index.html
+fi
