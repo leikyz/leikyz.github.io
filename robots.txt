@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leikyz.github.io/sitemap.xml
