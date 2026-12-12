@@ -1715,3 +1715,6 @@ section[id], footer[id] { scroll-margin-top: 10px; }
   header nav#main-nav .menu-info { display: none; }
   header nav#main-nav .mobile-only-container { margin-top: auto; }
 }
+
+/* Footer link arrows: SVG instead of the ↗ character (iOS drew it as an emoji) */
+.fx-tile span svg { display: block; }
