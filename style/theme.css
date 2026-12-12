@@ -1534,6 +1534,7 @@ section[id], footer[id] { scroll-margin-top: 10px; }
 @media (max-width: 600px) {
   .player-wrap { padding-top: 72px; }
   .player-status { top: -44px; transform: translate(-50%, -100%); }
+  .player-role { position: relative; top: 15px; }
   .hero .hero-ctas { display: none; }
 }
 
@@ -1573,4 +1574,144 @@ section[id], footer[id] { scroll-margin-top: 10px; }
 /* Phone: no back-to-top button (it covered the "next project" link) */
 @media (max-width: 600px) {
   .back-to-top { display: none !important; }
+}
+
+/* Desktop: status pill just above the photo frame, with a small gap */
+@media (min-width: 601px) {
+  .player-wrap { padding-top: 58px; margin-top: 5px; }
+  .player-status { top: -26px; transform: translate(-50%, -100%); }
+}
+
+/* =====================================================================
+   Header right side v2: text language switch, two icons, CV button
+   ===================================================================== */
+.lang-toggle { background: none; border: 0; padding: 0; gap: 0; border-radius: 0; }
+.lang-slider { display: none; }
+.lang-option { padding: 4px 5px; color: rgba(236, 238, 242, .4); transition: color .2s ease; }
+.lang-option + .lang-option::before { content: '/'; margin-right: 10px; color: rgba(236, 238, 242, .2); }
+.lang-toggle:not(.lang-fr) .lang-option:first-child,
+.lang-toggle.lang-fr .lang-option:nth-child(2) { color: var(--lime); }
+.lang-toggle:hover .lang-option { color: rgba(236, 238, 242, .7); }
+.lang-toggle:not(.lang-fr):hover .lang-option:first-child,
+.lang-toggle.lang-fr:hover .lang-option:nth-child(2) { color: var(--lime); }
+
+.social-icons { align-items: center; }
+.social-icons a { color: rgba(236, 238, 242, .55); transition: color .2s ease; }
+.social-icons a:hover { color: var(--lime); }
+.social-icons svg { display: block; width: 16px; height: 16px; fill: currentColor; }
+.social-icons .hdr-cv {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-left: 6px; padding: 6px 12px;
+  font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; letter-spacing: .12em;
+  color: var(--lime); border: 1px solid rgba(196, 244, 66, .45);
+  clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%);
+  white-space: nowrap; text-decoration: none;
+  transition: background .2s ease, color .2s ease;
+}
+.social-icons .hdr-cv:hover { background: var(--lime); color: #0a0b0d; }
+@media (min-width: 901px) {
+  header.hdr-c .header-right { gap: 14px; }
+  header.hdr-c .social-icons { gap: 2px; padding-left: 14px; border-left: 1px solid rgba(255, 255, 255, .07); }
+  header.hdr-c .social-icons a.hdr-cv { display: inline-flex; width: auto; height: auto; border-radius: 0; margin-left: 8px; }
+  header.hdr-c .social-icons a.hdr-cv:hover { background: var(--lime); }
+}
+/* Phone menu: bigger icons */
+.mobile-only-container .social-icons { gap: 22px; }
+.mobile-only-container .social-icons svg { width: 22px; height: 22px; }
+.mobile-only-container .lang-option { font-size: .85rem; }
+
+/* Stack chips: 1px less side padding so "Réseau & multi" stays on one line in French */
+.mod-chips .sk { padding-left: 8px; padding-right: 8px; }
+
+/* =====================================================================
+   Phone menu v2: full-screen list, big titles, settings bar at the bottom
+   ===================================================================== */
+@media (max-width: 900px) {
+  header nav#main-nav {
+    justify-content: flex-start; align-items: stretch; gap: 0;
+    height: 100dvh; padding: 92px 24px calc(24px + env(safe-area-inset-bottom));
+    background:
+      radial-gradient(120% 60% at 100% 0%, rgba(196, 244, 66, .08), transparent 60%),
+      radial-gradient(100% 50% at 0% 100%, rgba(94, 231, 255, .07), transparent 60%),
+      linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px) 0 0 / 100% 36px,
+      var(--bg);
+    transform: translateY(-100%);
+    transition: transform .45s cubic-bezier(.7, 0, .2, 1);
+  }
+  header nav#main-nav.active { transform: translateY(0); }
+
+  header nav#main-nav > a {
+    display: grid; grid-template-columns: 42px 1fr auto; align-items: center;
+    padding: 22px 2px; margin: 0;
+    border: 0; border-bottom: 1px solid var(--line); border-radius: 0;
+    background: none;
+    font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 34px; line-height: 1;
+    letter-spacing: .01em; text-transform: uppercase;
+    color: var(--text);
+  }
+  header nav#main-nav > a:first-child { border-top: 1px solid var(--line); }
+  header nav#main-nav > a .nav-num {
+    display: block; margin: 0; opacity: 1;
+    font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 400; letter-spacing: .1em;
+    color: #4a515b;
+  }
+  header nav#main-nav > a::before {
+    content: '→'; order: 3; display: block;
+    width: auto; height: auto; margin: 0; background: none; box-shadow: none; border-radius: 0;
+    font-family: 'JetBrains Mono', monospace; font-size: 18px; font-weight: 400;
+    color: #3a4048; transition: color .2s ease, transform .2s ease;
+  }
+  header nav#main-nav > a.active { color: var(--lime); background: none; }
+  header nav#main-nav > a.active .nav-num { color: var(--lime); opacity: .7; }
+  header nav#main-nav > a.active::before { color: var(--lime); transform: rotate(-45deg); }
+  header nav#main-nav > a:active { color: var(--lime); }
+
+  /* entrance: items slide in one after the other */
+  header nav#main-nav > a, header nav#main-nav .mobile-only-container { opacity: 0; translate: 0 14px; transition: opacity .4s ease, translate .5s cubic-bezier(.2, .8, .2, 1); }
+  header nav#main-nav.active > a, header nav#main-nav.active .mobile-only-container { opacity: 1; translate: 0 0; }
+  header nav#main-nav.active > a:nth-child(1) { transition-delay: .15s; }
+  header nav#main-nav.active > a:nth-child(2) { transition-delay: .2s; }
+  header nav#main-nav.active > a:nth-child(3) { transition-delay: .25s; }
+  header nav#main-nav.active > a:nth-child(4) { transition-delay: .3s; }
+  header nav#main-nav.active > a:nth-child(5) { transition-delay: .35s; }
+  header nav#main-nav.active .mobile-only-container { transition-delay: .42s; }
+
+  /* settings bar: language left, links + CV right */
+  header nav#main-nav .mobile-only-container {
+    margin-top: auto; padding-top: 18px;
+    flex-direction: row; justify-content: space-between; align-items: center; gap: 12px;
+    border-top: 1px solid var(--line);
+  }
+  header nav#main-nav .mobile-only-container .lang-option { font-size: 13px; }
+  header nav#main-nav .mobile-only-container .social-icons { gap: 18px; }
+  header nav#main-nav .mobile-only-container .social-icons svg { width: 20px; height: 20px; }
+  header nav#main-nav .mobile-only-container .hdr-cv { margin-left: 4px; padding: 8px 14px; font-size: 12px; }
+}
+@media (max-width: 900px) and (max-height: 620px) {
+  header nav#main-nav > a { padding: 12px 2px; font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  header nav#main-nav > a, header nav#main-nav .mobile-only-container { transition: none; }
+}
+.menu-info { display: none; }
+@media (max-width: 900px) {
+  header nav#main-nav .menu-info {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 10px;
+    margin-top: auto; padding: 0 2px 22px;
+  }
+  header nav#main-nav .menu-lbl { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .14em; color: var(--cyan); }
+  header nav#main-nav .menu-mail {
+    display: block; padding: 0; border: 0; background: none;
+    font-family: 'Chakra Petch', sans-serif; font-weight: 600; font-size: 19px; text-transform: none; letter-spacing: 0;
+    color: var(--text); text-decoration: underline; text-decoration-color: rgba(196, 244, 66, .5); text-underline-offset: 5px;
+  }
+  header nav#main-nav .menu-status { display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); }
+  header nav#main-nav .menu-status i { width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 10px var(--lime); }
+  header nav#main-nav .mobile-only-container { margin-top: 0; }
+  header nav#main-nav .menu-info { opacity: 0; translate: 0 14px; transition: opacity .4s ease, translate .5s cubic-bezier(.2, .8, .2, 1); }
+  header nav#main-nav.active .menu-info { opacity: 1; translate: 0 0; transition-delay: .4s; }
+}
+@media (max-width: 900px) and (max-height: 620px) {
+  header nav#main-nav .menu-info { display: none; }
+  header nav#main-nav .mobile-only-container { margin-top: auto; }
 }
